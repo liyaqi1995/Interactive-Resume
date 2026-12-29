@@ -1,0 +1,44 @@
+[
+  {
+    "name": "ai-story.mp4",
+    "parts": 5,
+    "bytes": 58273851,
+    "sha256": "c0115f9e9c844399f8dca5731f93ae4703f06dd29d9949d1fd038c125cbad185"
+  },
+  {
+    "name": "anthropology.m4a",
+    "parts": 4,
+    "bytes": 46200936,
+    "sha256": "bff56925bb04c6ee450a5dd4e52c1834f0e56e9e38a350a9bef151c9a9052060"
+  },
+  {
+    "name": "genie.mp4",
+    "parts": 9,
+    "bytes": 98766189,
+    "sha256": "80db6be0564c136495057f4031c669692bad7c1e32c895c6fbad43c63f424a8e"
+  },
+  {
+    "name": "gobi.mp4",
+    "parts": 7,
+    "bytes": 77719279,
+    "sha256": "f3ea232f568be867b53c5d12af460ddcf06cbdf9b43af50699d29aa9671285b9"
+  },
+  {
+    "name": "kindred.mp4",
+    "parts": 4,
+    "bytes": 39772630,
+    "sha256": "545e4aa4331d8a597c2262b4ee8d98deb425b79478951e6c97be6539844cf078"
+  },
+  {
+    "name": "machu.mp4",
+    "parts": 4,
+    "bytes": 44535858,
+    "sha256": "84d66efcb472413324be0b747178dda4f01f0d2450c7c937cfc73d876b39d1fd"
+  },
+  {
+    "name": "mara.mp4",
+    "parts": 9,
+    "bytes": 97553580,
+    "sha256": "6d44b7c03384067720358825c8c3ee21d45832b94644b28b683453db7e11f5a8"
+  }
+]

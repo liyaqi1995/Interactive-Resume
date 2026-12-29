@@ -1,1321 +1,732 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>李亚淇 · 简历</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@300;400;600&family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
-<style>
-/* ===== RESET ===== */
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-img{max-width:100%;display:block}
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffed00"><meta name="color-scheme" content="light">
+<title>李亚淇 Yaqi Li · AI时代的多面手</title>
+<meta name="description" content="从金融转向人类学的道家传承人，在AI时代探索人与科技的未来。">
+<link rel="icon" href="a/hand.svg">
+<link rel="preload" as="image" href="a/yaqi-portrait.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="a/silhouette.png" fetchpriority="high">
+<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="objects.css">
+<link rel="stylesheet" href="folio.css">
+<link rel="stylesheet" href="resume.css">
+<style id="fn-pair">
+#patch #freenote-cases.fn-duo{
+ --illustration:clamp(102px,9.4vw,136px);
+ --illustration-size:clamp(61px,5.2vw,75px);
+ --inset:clamp(21px,2.4vw,34px);
+ --info:clamp(294px,24vw,329px);
+ position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;gap:0;
+ border-radius:17px;margin:27px 0 0;box-shadow:inset 0 0 0 1px rgba(20,22,32,.035);
+ background:linear-gradient(110deg,#e7e8ec 0%,#eef0f3 22%,#f4f5f7 67%,#f1f2f4 100%);
+}
+#patch #freenote-cases.fn-duo .field-case{
+ margin:0;position:relative;padding:0 var(--inset) 0 0;overflow:visible;min-width:0;min-height:133px;gap:0;align-items:center;
+ display:grid;grid-template-columns:var(--illustration) var(--info) minmax(0,1fr);border:0;background:none;
+}
+#freenote-cases .field-case + .field-case::before{
+ content:"";position:absolute;height:1px;left:var(--illustration);top:0;right:var(--inset);background:rgba(54,56,65,.16)
+}
+#freenote-cases .fp-thread{display:block;pointer-events:none;position:absolute;left:0;width:var(--illustration);overflow:visible;top:calc(var(--mid,50%) + var(--illustration-size)*.44 + 2px);height:calc(100% - var(--illustration-size)*.12);z-index:-1}
+#freenote-cases .fp-decal{display:grid;align-items:center;justify-items:center}
+#freenote-cases .fp-decal svg{display:block;width:var(--illustration-size);height:auto;overflow:visible;filter:drop-shadow(0px 3px 3px rgba(26,27,35,.08))}
+#patch #freenote-cases.fn-duo .field-case p{padding:21px 0;font-size:15.5px;line-height:1.85;word-break:normal;line-break:strict;text-wrap:wrap;white-space:normal;color:#303138}
+#patch #freenote-cases.fn-duo .field-case p mark{font-weight:575;color:var(--ink);background:linear-gradient(transparent 68%,#ffed00 68% 94%,transparent 94%);line-height:inherit}
+@media(max-width:1160px){
+ #patch #freenote-cases.fn-duo{--info:clamp(265px,26.8vw,300px);--illustration:101px;--inset:24px}
+ #patch #freenote-cases.fn-duo .field-case{min-height:132px}
+ #patch #freenote-cases.fn-duo .field-case p{padding-block:19px;font-size:15px;line-height:1.8}
+}
+@media(max-width:919px){
+ #patch #freenote-cases.fn-duo{--illustration:91px;--illustration-size:49px;--inset:21px;grid-auto-rows:auto;border-radius:15px;margin-top:21px}
+ #patch #freenote-cases.fn-duo .field-case{padding:21px var(--inset) 22px 0;grid-template-columns:var(--illustration) minmax(0,1fr);align-items:center}
+ #patch #freenote-cases.fn-duo .field-case .fp-head{padding:0}
+ #patch #freenote-cases.fn-duo .field-case p{padding:10px 0 0;grid-column:2;font-size:15px;line-height:1.78}
+ #freenote-cases .fp-thread{--mid:46px}
+}
+@media(max-width:490px){
+ #patch #freenote-cases.fn-duo{--illustration:clamp(56px,calc(68vw - 210px),74px);--illustration-size:clamp(39px,calc(42vw - 124px),49px);--inset:14px}
+ #patch #freenote-cases.fn-duo .field-case{padding-block:18px 20px}
+ #patch #freenote-cases.fn-duo .field-case p{font-size:14.5px;line-height:1.8}
+ #freenote-cases .fp-thread{--mid:42px}
+}
+@media(max-width:370px){
+ #patch #freenote-cases.fn-duo{--illustration:48px;--illustration-size:33px;--inset:12px}
+ #patch #freenote-cases.fn-duo .field-case{padding-block:13px 16px}
+ #patch #freenote-cases.fn-duo .field-case p{font-size:14px;line-height:1.73;padding-top:7px}
+ #freenote-cases .fp-thread{--mid:37px}
+}
+#patch #freenote-cases .fp-head{
+  container-type:inline-size;
+  min-width:0;
+  padding-right:18px;
+}
+#patch #freenote-cases .fp-head h4{
+  padding:0;margin:0;color:var(--ink);font:640 21px/1.4 var(--font);
+  font-size:clamp(16px,7.42cqi,23px);letter-spacing:-.026em;word-break:normal;line-break:strict;text-wrap:wrap;
+}
+#patch #freenote-cases .fp-head span{
+  display:block;margin-top:6px;font:510 14px/1.5 var(--font);
+  font-size:clamp(12px,5.02cqi,15px);color:#4b4d54;letter-spacing:0;
+  text-wrap:wrap;line-break:strict;word-break:normal;
+}
+@media(max-width:919px){
+ #patch #freenote-cases .fp-head h4{font-size:clamp(16px,7.48cqi,20px)}
+ #patch #freenote-cases .fp-head span{font-size:clamp(12px,5.03cqi,14.5px);margin-top:3px;letter-spacing:-.012em}
+}
+@media(max-width:345px){
+ #patch #freenote-cases.fn-duo{--illustration:44px;--inset:10px}
+}
+@media print{#patch #freenote-cases.fn-duo{break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<style id="proof-ticket">
+.quote-crossing .pass{--fold:32%;background:linear-gradient(104deg,#e6e7ea 0%,#f3f3f5 27%,#d8d9df 60%,#e7e8ec calc(100% - var(--fold)))}
+.pass .ticket-copy{padding-left:6.2%;padding-right:4%}
+.pass .counterfoil{position:relative;isolation:isolate;background:#f4ba54}
+.pass .counterfoil::before{z-index:2}
+.pass .counterfoil .caravan{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:99% 53%;display:block}
+@media(max-width:1100px){.ticket-copy p{font-size:clamp(14px,1.48vw,19px)}}
+@media(max-width:740px){
+.quote-crossing .pass{--fold:32%}
+.pass .ticket-copy{padding:20px 12px 20px 7%}
+.pass .counterfoil .caravan{object-position:57.8% 53%}
+.ticket-copy p{font-size:clamp(13px,3.38vw,16px)}
+}
+.pass .counterfoil {container-type:size}
+@container (aspect-ratio < 0.90) { .pass .counterfoil .caravan{object-position:57.5% 50%} }
+@container (0.90 <= aspect-ratio < 1.26) { .pass .counterfoil .caravan{object-position:64.5% 50%} }
+@container (1.26 <= aspect-ratio < 1.61) { .pass .counterfoil .caravan{object-position:79.5% 50%} }
+@container (aspect-ratio >= 1.61) { .pass .counterfoil .caravan{object-position:98% 50%} }
+@media screen and (max-width:825px) {
+ #contact .bottom address a, #human-moments .film-external {display:inline-flex;min-height:38px;align-items:center}
+ #profile.portrait-summary .quick-read li>span, main #career.rail .job .story .bullets li, #business.rail .job .story .bullets li, #career #village-cases .study .field-notes p, #career #sicily .island-copy>p, #about.rail .answers p, #why .essay .byline-essay .opener {text-wrap:pretty!important}
+}
+@media print{.pass .counterfoil .caravan{print-color-adjust:exact}}
 
-/* ===== CSS VARIABLES ===== */
-:root{
-  --dk:#080c10;
-  --dk2:#0d1117;
-  --dk3:#111820;
-  --dk4:#161e28;
-  --dk5:#1c2530;
-  --dk6:#222d3a;
-  --db:rgba(100,200,255,0.07);
-  --db2:rgba(100,200,255,0.12);
-  --db3:rgba(100,200,255,0.22);
-  --dt1:#e8f4f8;
-  --dt2:rgba(232,244,248,0.68);
-  --dt3:rgba(232,244,248,0.38);
-  --dt4:rgba(232,244,248,0.14);
-  --accent:#38bdf8;
-  --accent2:#7dd3fc;
-  --accent-rgb:56,189,248;
-  --accent2-rgb:125,211,252;
-  --accent-bg:rgba(56,189,248,0.08);
-  --accent-bg2:rgba(56,189,248,0.14);
-  --lk:#f0f7fc;
-  --lk2:#e6f1f8;
-  --lb:rgba(0,60,100,0.09);
-  --lt1:#0a1520;
-  --lt2:rgba(10,21,32,0.68);
-  --lt3:rgba(10,21,32,0.42);
-  --lt4:rgba(10,21,32,0.18);
-  --r:8px;
-  --r2:14px;
-}
+main span.reading-unit {display:inline!important; margin:0!important; padding:0!important; font:inherit!important; line-height:inherit!important; letter-spacing:inherit!important; color:inherit!important}
+@media screen and (max-width:1260px){main .reading-unit{white-space:nowrap!important}}
+@media(max-width:355px){.quote-crossing .ticket-copy blockquote{font-size:18px;line-height:1.4}.quote-crossing .pass{--fold:30%}}
+@media (max-width:350px){.pass .counterfoil .caravan{object-position:55.3% 50%}}
 
-/* ===== BASE ===== */
-body{
-  font-family:'DM Sans',sans-serif;
-  background:var(--dk);
-  color:var(--dt1);
-  line-height:1.7;
-  font-size:15px;
-  overflow-x:hidden;
-}
-
-body::after{
-  content:'';position:fixed;inset:0;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.02'/%3E%3C/svg%3E");
-  pointer-events:none;z-index:9999;
-}
-
-/* ===== PROGRESS BAR ===== */
-#prog{
-  position:fixed;top:0;left:0;height:2px;
-  background:linear-gradient(90deg,var(--accent),var(--accent2));
-  width:0%;z-index:1000;transition:width .08s;
-}
-
-/* ===== NAV ===== */
-nav{
-  position:fixed;top:2px;left:0;right:0;
-  padding:16px 72px;
-  display:flex;align-items:center;justify-content:space-between;
-  background:rgba(8,12,16,0.88);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--db);
-  z-index:900;
-}
-.nav-name{
-  font-family:'Syne',sans-serif;
-  font-size:15px;font-weight:700;
-  color:var(--dt1);letter-spacing:.04em;
-}
-.nav-links{
-  display:flex;gap:28px;list-style:none;
-}
-.nav-links a{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:11px;color:var(--dt3);
-  text-decoration:none;letter-spacing:.12em;text-transform:uppercase;
-  transition:color .2s;
-}
-.nav-links a:hover{color:var(--accent)}
-
-/* ===== SECTION STYLES ===== */
-.sec-dk {padding:88px 72px;background:var(--dk);border-top:1px solid var(--db)}
-.sec-dk2{padding:88px 72px;background:var(--dk2);border-top:1px solid var(--db)}
-.sec-dk3{padding:88px 72px;background:var(--dk3);border-top:1px solid var(--db)}
-.sec-lt {padding:88px 72px;background:var(--lk);border-top:1px solid var(--lb);color:var(--lt1)}
-.sec-lt2{padding:88px 72px;background:var(--lk2);border-top:1px solid var(--lb);color:var(--lt1)}
-
-/* section label */
-.lbl-dk{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:11px;color:var(--accent);letter-spacing:.24em;text-transform:uppercase;
-  margin-bottom:56px;display:flex;align-items:center;gap:12px;font-weight:500;
-}
-.lbl-dk::after{content:'';flex:0 0 36px;height:1px;background:linear-gradient(90deg,var(--accent),transparent)}
-.lbl-lt{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:11px;color:var(--accent);letter-spacing:.24em;text-transform:uppercase;
-  margin-bottom:56px;display:flex;align-items:center;gap:12px;font-weight:500;
-}
-.lbl-lt::after{content:'';flex:0 0 36px;height:1px;background:linear-gradient(90deg,var(--accent),transparent)}
-
-/* scroll reveal */
-.r{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
-.r.vis{opacity:1;transform:none}
-
-/* ===== HERO ===== */
-#hero{
-  min-height:100vh;
-  display:flex;flex-direction:column;justify-content:flex-end;
-  position:relative;overflow:hidden;
-  padding:112px 72px 96px;
-}
-.hero-bg{
-  position:absolute;inset:0;
-  background:
-    radial-gradient(ellipse 55% 75% at 80% 25%,rgba(56,189,248,.038) 0%,transparent 65%),
-    radial-gradient(ellipse 40% 55% at 15% 80%,rgba(56,189,248,.044) 0%,transparent 55%);
-}
-.hero-grid{
-  position:absolute;inset:0;
-  background-image:
-    linear-gradient(var(--db) 1px,transparent 1px),
-    linear-gradient(90deg,var(--db) 1px,transparent 1px);
-  background-size:64px 64px;
-  mask-image:radial-gradient(ellipse 80% 70% at 50% 50%,black 10%,transparent 100%);
-}
-.hero-scan{
-  position:absolute;top:0;left:0;right:0;height:1px;
-  background:linear-gradient(90deg,transparent,rgba(56,189,248,.5),transparent);
-  animation:scan 5s ease-in-out infinite;opacity:.4;
-}
-@keyframes scan{0%{top:0}100%{top:100%}}
-
-.hero-tag{
-  position:relative;
-  font-family:'IBM Plex Mono',monospace;
-  font-size:11px;color:var(--accent);letter-spacing:.22em;text-transform:uppercase;
-  margin-bottom:28px;
-}
-.hero-name{
-  position:relative;
-  font-family:'Syne',sans-serif;
-  font-size:clamp(3rem,7vw,6.4rem);font-weight:800;
-  line-height:1.04;margin-bottom:20px;
-  letter-spacing:-.02em;
-}
-.hero-name span{color:var(--accent)}
-.hero-sub{
-  position:relative;
-  font-family:'Noto Serif SC',serif;
-  font-size:clamp(1rem,2vw,1.22rem);
-  color:var(--dt2);line-height:1.75;
-  max-width:680px;margin-bottom:52px;
-  font-weight:300;
-}
-.hero-metrics{
-  position:relative;
-  display:flex;gap:48px;
-  flex-wrap:wrap;
-  padding-top:36px;
-  border-top:1px solid var(--db2);
-}
-.h-metric{}
-.h-metric .num{
-  font-family:'Syne',sans-serif;
-  font-size:2.4rem;font-weight:700;
-  color:var(--accent);line-height:1;
-}
-.h-metric .unit{font-size:.5em;color:var(--accent2);margin-left:2px}
-.h-metric .lbl{font-size:12px;color:var(--dt3);margin-top:5px;font-family:'IBM Plex Mono',monospace;letter-spacing:.06em}
-
-/* ===== TIMELINE ===== */
-.tl-wrap{display:flex;flex-direction:column;gap:0}
-.tl-item{
-  display:grid;
-  grid-template-columns:152px 36px 1fr;
-  gap:0 20px;
-  min-height:100px;
-}
-.tl-year{
-  padding-top:4px;
-  font-family:'IBM Plex Mono',monospace;
-  font-size:12px;color:var(--dt3);
-  text-align:right;line-height:1.4;
-}
-.tl-yr-main{font-size:14px;color:var(--accent);font-weight:500}
-.tl-spine{
-  display:flex;flex-direction:column;align-items:center;
-}
-.tl-dot{
-  width:10px;height:10px;border-radius:50%;
-  background:var(--accent);
-  border:2px solid var(--dk);
-  outline:2px solid var(--accent);
-  flex-shrink:0;margin-top:5px;
-}
-.tl-line{flex:1;width:1px;background:var(--db2);margin-top:6px}
-.tl-content{padding-bottom:44px}
-.tl-co{
-  font-family:'Syne',sans-serif;
-  font-size:16px;font-weight:700;color:var(--dt1);
-  margin-bottom:3px;
-}
-.tl-role{
-  font-size:12px;color:var(--accent2);
-  font-family:'IBM Plex Mono',monospace;
-  letter-spacing:.08em;margin-bottom:14px;
-}
-.tl-bullets{
-  list-style:none;
-  display:flex;flex-direction:column;gap:7px;
-}
-.tl-bullets li{
-  font-size:13.5px;color:var(--dt2);
-  padding-left:16px;position:relative;
-  line-height:1.6;
-}
-.tl-bullets li::before{
-  content:'·';
-  position:absolute;left:0;top:0;
-  color:var(--accent);font-size:18px;line-height:1.3;
-}
-.tl-bullets .num{
-  color:inherit;
-  font-weight:700;
-  font-family:inherit;
-}
-
-/* ===== THREE DIRECTIONS ===== */
-.dir-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:20px;margin-top:12px;
-}
-.dir-card{
-  background:var(--dk4);border:1px solid var(--db2);
-  border-radius:var(--r2);padding:28px;
-  position:relative;overflow:hidden;
-  transition:border-color .25s;
-}
-.dir-card:hover{border-color:var(--db3)}
-.dir-card::before{
-  content:'';position:absolute;top:0;left:0;right:0;height:2px;
-  background:linear-gradient(90deg,var(--accent),transparent);
-}
-.dir-num{
-  font-family:'Syne',sans-serif;
-  font-size:3rem;font-weight:800;
-  color:var(--dt4);line-height:1;
-  margin-bottom:16px;
-}
-.dir-title{
-  font-family:'Syne',sans-serif;
-  font-size:17px;font-weight:700;color:var(--dt1);
-  margin-bottom:10px;
-}
-.dir-desc{font-size:13px;color:var(--dt2);line-height:1.65}
-.dir-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
-.dir-tag{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:10px;color:var(--accent);letter-spacing:.1em;
-  background:var(--accent-bg);border:1px solid rgba(56,189,248,.2);
-  padding:4px 10px;border-radius:20px;
-}
-
-/* ===== CASE CARDS ===== */
-.case-card{
-  background:var(--dk4);border:1px solid var(--db2);
-  border-radius:var(--r2);padding:36px 40px;
-  position:relative;overflow:hidden;
-  margin-bottom:28px;
-}
-.case-card::before{
-  content:'';position:absolute;top:0;left:0;right:0;height:2px;
-  background:linear-gradient(90deg,var(--accent),transparent);
-}
-.case-header{
-  display:flex;align-items:flex-start;justify-content:space-between;
-  gap:24px;margin-bottom:24px;flex-wrap:wrap;
-}
-.case-meta{}
-.case-title{
-  font-family:'Syne',sans-serif;
-  font-size:20px;font-weight:700;color:var(--dt1);
-  margin-bottom:6px;
-}
-.case-role{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:11px;color:var(--accent2);letter-spacing:.1em;text-transform:uppercase;
-}
-.case-metrics{display:flex;gap:28px;flex-wrap:wrap}
-.case-m{}
-.case-m .cn{
-  font-family:'Syne',sans-serif;
-  font-size:1.9rem;font-weight:700;color:var(--accent);line-height:1;
-}
-.case-m .cu{font-size:.45em;color:var(--accent2);margin-left:2px}
-.case-m .cl{font-size:11px;color:var(--dt3);margin-top:3px;font-family:'IBM Plex Mono',monospace}
-.case-body{font-size:13.5px;color:var(--dt2);line-height:1.7;margin-bottom:20px}
-.case-note{
-  font-size:12px;color:var(--dt4);
-  font-family:'IBM Plex Mono',monospace;
-  border-left:2px solid var(--db3);
-  padding-left:12px;margin-top:16px;
-  font-style:italic;
-}
-
-/* ===== FUNNEL ===== */
-.funnel-wrap{
-  display:flex;align-items:flex-end;gap:4px;
-  margin:28px 0 20px;flex-wrap:nowrap;overflow-x:auto;
-}
-.f-step{
-  flex:1;min-width:80px;
-  display:flex;flex-direction:column;align-items:center;gap:8px;
-}
-.f-bar{
-  width:100%;border-radius:var(--r) var(--r) 0 0;
-  background:var(--dk5);border:1px solid var(--db2);
-  display:flex;align-items:flex-end;justify-content:center;
-  padding-bottom:8px;
-  transition:background .2s;
-}
-.f-bar-inner{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:10px;color:var(--dt4);
-  letter-spacing:.06em;text-transform:uppercase;
-  writing-mode:vertical-rl;transform:rotate(180deg);
-}
-.f-step.f-highlight .f-bar{
-  background:rgba(245,158,11,0.15);
-  border-color:rgba(245,158,11,0.4);
-}
-.f-step.f-highlight .f-bar-inner{color:#fbbf24}
-.f-step.f-highlight .f-label{color:#fbbf24}
-.f-label{
-  font-size:10px;color:var(--dt3);
-  text-align:center;font-family:'IBM Plex Mono',monospace;
-  letter-spacing:.04em;
-}
-.funnel-note{
-  font-size:13px;color:var(--dt3);
-  background:rgba(245,158,11,0.07);
-  border:1px solid rgba(245,158,11,0.18);
-  border-radius:var(--r);padding:16px 20px;
-  margin-top:8px;
-  line-height:1.65;
-}
-.funnel-note strong{color:#fbbf24;font-weight:600}
-
-/* ===== WORKFLOW SVG ===== */
-.workflow-scroll{overflow-x:auto;margin:28px 0 8px;padding-bottom:8px}
-.workflow-scroll svg{min-width:700px}
-
-/* ===== GIGO ===== */
-.gigo-disclaimer{
-  font-size:12px;color:var(--dt3);
-  font-family:'IBM Plex Mono',monospace;
-  border-left:2px solid var(--accent);
-  padding:10px 14px;
-  margin-bottom:28px;
-  background:rgba(56,189,248,0.05);
-  border-radius:0 var(--r) var(--r) 0;
-}
-.gigo-wrap{
-  display:grid;grid-template-columns:1fr 1fr;
-  gap:3px;border-radius:var(--r2);overflow:hidden;
-  margin-bottom:32px;
-}
-.gigo-header{
-  padding:14px 20px;
-  font-family:'IBM Plex Mono',monospace;
-  font-size:10px;letter-spacing:.14em;text-transform:uppercase;
-  font-weight:500;
-}
-.gigo-header.left{background:var(--dk6);color:var(--dt4)}
-.gigo-header.right{background:rgba(56,189,248,0.12);color:var(--accent)}
-.gigo-row{display:contents}
-.gigo-cell{
-  padding:14px 20px;
-  font-size:13px;line-height:1.55;
-  display:flex;align-items:flex-start;gap:10px;
-}
-.gigo-cell.left{background:var(--dk4);color:var(--dt2)}
-.gigo-cell.right{background:rgba(56,189,248,0.07);color:var(--dt1)}
-.gigo-cell .gi{font-size:15px;flex-shrink:0;margin-top:1px}
-
-.gigo-transition{
-  font-size:14px;color:var(--dt2);
-  border-left:3px solid var(--accent);
-  padding:16px 20px;
-  margin-top:16px;
-  background:rgba(56,189,248,0.06);
-  border-radius:0 var(--r2) var(--r2) 0;
-  line-height:1.7;
-  font-family:'Noto Serif SC',serif;
-}
-
-/* ===== FSM / METHODOLOGY ===== */
-.fsm-intro{
-  font-size:15px;color:var(--dt2);
-  line-height:1.75;
-  max-width:700px;margin-bottom:40px;
-}
-.fsm-context{
-  display:flex;gap:16px;margin-bottom:40px;flex-wrap:wrap;
-}
-.ctx-pill{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:11px;color:var(--accent2);
-  background:rgba(56,189,248,0.1);
-  border:1px solid rgba(56,189,248,0.22);
-  padding:8px 16px;border-radius:20px;
-  letter-spacing:.08em;
-}
-.fsm-label-block{
-  margin-bottom:32px;
-}
-.fsm-label-block h3{
-  font-family:'Syne',sans-serif;
-  font-size:16px;font-weight:700;color:var(--dt1);
-  margin-bottom:10px;
-}
-.fsm-state-legend{
-  display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px;
-}
-.state-pill{
-  display:flex;align-items:center;gap:7px;
-  font-size:12px;color:var(--dt2);
-  font-family:'IBM Plex Mono',monospace;letter-spacing:.06em;
-}
-.state-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
-.fsm-diagram{overflow-x:auto;margin:0 0 36px;padding-bottom:8px}
-.fsm-diagram svg{min-width:700px}
-.fsm-footer{
-  font-size:13px;color:var(--dt3);
-  font-style:italic;
-  border-left:2px solid var(--db3);
-  padding-left:14px;
-  line-height:1.65;
-}
-
-/* ===== SKILLS GRID ===== */
-.skills-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:20px;margin-top:12px;
-}
-.skill-block{
-  background:var(--dk4);border:1px solid var(--db2);
-  border-radius:var(--r2);padding:24px;
-}
-.sk-title{
-  font-family:'Syne',sans-serif;
-  font-size:14px;font-weight:700;color:var(--dt1);
-  margin-bottom:14px;
-  display:flex;align-items:center;gap:10px;
-}
-.sk-icon{font-size:18px}
-.sk-list{list-style:none;display:flex;flex-direction:column;gap:7px}
-.sk-list li{
-  font-size:12.5px;color:var(--dt2);
-  padding-left:14px;position:relative;
-  line-height:1.5;
-}
-.sk-list li::before{content:'·';position:absolute;left:0;color:var(--accent);font-size:16px;line-height:1.25}
-
-/* ===== TRAIT CARDS ===== */
-.trait-grid{
-  display:grid;grid-template-columns:repeat(2,1fr);
-  gap:20px;
-}
-.trait-card{
-  background:var(--dk4);border:1px solid var(--db2);
-  border-radius:var(--r2);padding:28px;
-  position:relative;overflow:hidden;
-}
-.trait-card::before{
-  content:'';position:absolute;top:0;left:0;right:0;height:2px;
-  background:linear-gradient(90deg,var(--accent),transparent);
-}
-.trait-title{
-  font-family:'Syne',sans-serif;
-  font-size:15px;font-weight:700;color:var(--dt1);
-  margin-bottom:10px;
-}
-.trait-body{font-size:13px;color:var(--dt2);line-height:1.65}
-.trait-taichi{
-  margin-top:32px;padding:20px 24px;
-  border:1px solid var(--db2);border-radius:var(--r2);
-  background:var(--accent-bg);
-}
-.trait-taichi p{
-  font-size:13px;color:var(--dt3);
-  font-style:italic;line-height:1.65;
-}
-
-/* ===== CLOSE ===== */
-#close{
-  padding:100px 72px;
-  background:linear-gradient(160deg,var(--dk2),var(--dk));
-  border-top:1px solid var(--db);
-  text-align:center;position:relative;overflow:hidden;
-}
-.close-bg{
-  position:absolute;inset:0;
-  background:radial-gradient(ellipse 60% 80% at 50% 50%,rgba(56,189,248,.04),transparent 70%);
-}
-.close-title{
-  position:relative;
-  font-family:'Syne',sans-serif;
-  font-size:clamp(2rem,4vw,3.2rem);font-weight:800;
-  color:var(--dt1);margin-bottom:16px;
-}
-.close-sub{
-  position:relative;
-  font-size:14px;color:var(--dt3);
-  font-family:'IBM Plex Mono',monospace;
-  letter-spacing:.1em;margin-bottom:52px;
-}
-.contact-grid{
-  position:relative;
-  display:flex;justify-content:center;gap:32px;flex-wrap:wrap;
-  margin-bottom:48px;
-}
-.contact-item{
-  display:flex;align-items:center;gap:12px;
-  background:var(--dk4);border:1px solid var(--db2);
-  border-radius:var(--r2);padding:14px 24px;
-  text-decoration:none;
-  transition:border-color .2s;
-}
-.contact-item:hover{border-color:var(--db3)}
-.c-icon{font-size:18px}
-.c-info{}
-.c-label{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--dt4);letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
-.c-val{font-size:13px;color:var(--dt1)}
-.close-foot{
-  position:relative;
-  font-size:12px;color:var(--dt4);
-  font-family:'IBM Plex Mono',monospace;letter-spacing:.06em;
-}
-
-/* ===== RESPONSIVE ===== */
-@media(max-width:900px){
-  nav{padding:14px 24px}
-  .nav-links{display:none}
-  #hero,.sec-dk,.sec-dk2,.sec-dk3,.sec-lt,.sec-lt2{padding:64px 24px}
-  #close{padding:72px 24px}
-  .tl-item{grid-template-columns:80px 28px 1fr;gap:0 12px}
-  .dir-grid,.skills-grid{grid-template-columns:1fr}
-  .case-header{flex-direction:column}
-  .gigo-wrap{grid-template-columns:1fr;gap:2px}
-  .gigo-header.left,.gigo-header.right{display:none}
-  .gigo-cell.left,.gigo-cell.right{background:var(--dk4);color:var(--dt1)}
-  .trait-grid{grid-template-columns:1fr}
-  .contact-grid{flex-direction:column;align-items:center}
-  .hero-metrics{gap:28px}
-  .fsm-context{gap:10px}
-}
 </style>
 </head>
-<body>
-
-<div id="prog"></div>
-
-<!-- NAV -->
-<nav>
-  <div class="nav-name">李亚淇 · Yaqi Li</div>
-  <ul class="nav-links">
-    <li><a href="#experience">经历</a></li>
-    <li><a href="#directions">方向</a></li>
-    <li><a href="#cases">案例</a></li>
-    <li><a href="#gigo">能力</a></li>
-    <li><a href="#methodology">行为动力学</a></li>
-    <li><a href="#about">关于我</a></li>
-    <li><a href="#close">联系</a></li>
-  </ul>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-scan"></div>
-
-  <div class="hero-tag r">人类学洞察 · AI工作流 · 跨文化商业策略</div>
-
-  <h1 class="hero-name r">
-    李亚淇<span>.</span>
-  </h1>
-
-  <p class="hero-sub r">
-    跨越六大洲50+国家的生活与工作经历，让我学会一件事：
-    <br>人的真实需求，从来不写在表面。
-    <br><br>
-    我的价值在于：用人类学级精度洞察人的决策动机，
-    将其转化为 AI 系统能够精准理解的策略信号，
-    最终驱动真实的商业转化。
-  </p>
-
-  <div class="hero-metrics r">
-    <div class="h-metric">
-      <div class="num">50<span class="unit">+国</span></div>
-      <div class="lbl">六大洲生活学习经历</div>
+<body id="top">
+<a href="#career" class="skip">跳到工作经历</a>
+<header class="mast"><div class="read-line" aria-hidden="true"></div><div class="bar">
+<nav aria-label="跳转到" class="nav" id="nav"><a href="#map">经历地图</a><a href="#career">工作经历</a><a href="#business">独立项目</a><a href="#why">为什么做AI</a><a href="#works">作品与写作</a><a href="#contact" class="contactlink">联系我</a></nav>
+<div class="bar-tools"><a href="read/yaqi-li.pdf" download="李亚淇_中文简历.pdf" class="pdf" data-file aria-label="下载简历 PDF">下载简历<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12 M6.5 10 12 15.5 17.5 10 M4 17v3h16v-3"/></svg></a><button type="button" class="menu" aria-label="打开目录" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div>
+</div></header>
+<main>
+<section class="hero" aria-labelledby="name">
+  <div class="cover">
+    <div class="cover-print" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="yaqi desk-letter" viewBox="0 0 781 399" fill="none" preserveAspectRatio="none"><g transform="translate(0 0) skewX(0)"><text transform="scale(1.4784666351159488 2.002509410288582) translate(2 182.75)" data-fit="781 399" data-id="" x="0" y="0" style="font:800 250px 'Helvetica Neue', 'PingFang SC', sans-serif;letter-spacing:-14.75px;font-kerning:normal" fill="#111112" stroke="#111112" stroke-width="4.5" stroke-linejoin="round">YAQI</text></g></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="li desk-letter" viewBox="0 0 407 367" fill="none" preserveAspectRatio="none"><path d="M0 0 H66 V301 H308 V367 H0 Z M341 0 H407 V367 H341Z" fill="#111112" stroke-width="4.25" stroke-linejoin="round" stroke="#111112"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="yaqi phone-letter" viewBox="0 0 253 115" fill="none" preserveAspectRatio="none"><g transform="translate(0 0) skewX(0)"><text transform="scale(0.48098859315589354 0.5771643663739021) translate(2 182.75)" data-fit="253 115" data-id="" x="0" y="0" style="font:805 250px 'Helvetica Neue', 'PingFang SC', sans-serif;letter-spacing:-15.5px;font-kerning:normal" fill="#111112" stroke="#111112" stroke-width="4.5" stroke-linejoin="round">YAQI</text></g></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="li phone-letter" viewBox="0 0 122 110" fill="none" preserveAspectRatio="none"><g transform="translate(0 0) skewX(0)"><text transform="scale(0.6873239436619718 0.6162464985994398) translate(-17.25 178.5)" data-fit="122 110" data-id="" x="0" y="0" style="font:805 250px 'Helvetica Neue', 'PingFang SC', sans-serif;letter-spacing:-10px;font-kerning:normal" fill="#111112" stroke="#111112" stroke-width="4.5" stroke-linejoin="round">LI</text></g></svg>
     </div>
-    <div class="h-metric">
-      <div class="num">300<span class="unit">+</span></div>
-      <div class="lbl">深度田野访谈</div>
+    <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="李亚淇身着太极服，双手起势" class="person" viewBox="0 0 1254 1254" fill="none" ><defs><filter id="fine-cut"><feMorphology operator="erode" radius="1.4"/></filter><mask id="clip-person" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254" style="mask-type:alpha"><image filter="url(#fine-cut)" href="a/silhouette.png" width="1254" height="1254"/></mask></defs><g mask="url(#clip-person)"><image href="a/yaqi-portrait.jpg" width="1254" height="1254" preserveAspectRatio="xMidYMid meet"/></g><path d="M916 664C921 675 928 708 940 735C954 769 957 815 957 859C957 904 943 947 942 982C940 1011 941 1028 942 1046C944 1077 934 1093 909 1093C893 1094 878 1087 872 1077" fill="none" stroke="#ffed00" stroke-width="11" stroke-linecap="round"/></svg>
+    <div class="signature">
+       <h1 id="name" aria-label="李亚淇 Yaqi Li">
+         <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="desk-letter" viewBox="0 0 441 143" fill="none" preserveAspectRatio="none"><g transform="translate(0 0) skewX(0)"><text transform="scale(0.6163522012578616 0.6150537634408603) translate(-10.75 204.75)" data-fit="441 143" data-id="name" x="0" y="0" style="font:650 250px 'PingFang SC', 'PingFang SC', sans-serif;letter-spacing:-6.5px;font-kerning:normal" fill="#111112" stroke="#111112" stroke-width="4.7" stroke-linejoin="round">李亚淇</text></g></svg>
+         <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="phone-letter" viewBox="0 0 183 62" fill="none" preserveAspectRatio="none"><g transform="translate(0 0) skewX(0)"><text transform="scale(0.2572030920590302 0.26666666666666666) translate(-10.75 204.75)" data-fit="183 62" data-id="name" x="0" y="0" style="font:650 250px 'PingFang SC', 'PingFang SC', sans-serif;letter-spacing:-8.5px;font-kerning:normal" fill="#111112" stroke="#111112" stroke-width="4.8" stroke-linejoin="round">李亚淇</text></g></svg>
+       </h1>
+       <p class="current-role">AI硬件产品经理，入境游品牌联合发起人</p>
+       <p class="tagline">从金融转向人类学的道家传承人，<br>在AI时代探索人与科技的未来。</p>
     </div>
-    <div class="h-metric">
-      <div class="num">30<span class="unit">min</span></div>
-      <div class="lbl">AI工作流重构产研周期</div>
-    </div>
-    <div class="h-metric">
-      <div class="num">400<span class="unit">万</span></div>
-      <div class="lbl">文旅产品创收（人民币）</div>
-    </div>
+    <a class="scroll" href="#profile" aria-label="浏览个人优势与经历地图"><img src="a/hand.svg" alt="" width="168" height="148"></a>
   </div>
 </section>
+<section id="profile" class="rail portrait-summary" aria-labelledby="profile-title">
+ <div class="profile-bio">
+  <h2 id="profile-title">AI时代的<em>多面手</em></h2><span class="place"><svg viewBox="0 0 18 21" width="14" height="17" aria-hidden="true" fill="none"><path d="M15.9 8.4c0 5.1-6.9 11.1-6.9 11.1s-6.9-6-6.9-11.1a6.9 6.9 0 1 1 13.8 0Z" stroke="currentColor" stroke-width="1.55"/><circle cx="9" cy="8.2" r="2.65" fill="#ffed00" stroke="#17181a" stroke-width="1.3"/></svg>杭州</span>
+  <p>LSE社会人类学硕士，OSU金融本科<br>曾任美国德勤科技咨询分析师<span class="lineage">赵堡太极拳第14代传人</span></p>
+ </div>
+ <ul class="quick-read" aria-label="专业优势" role="list"><li><strong>用户研究与跨文化沟通</strong><span>善于在陌生环境中与不同文化背景、职业和年龄的人建立信任，<b>自然地进入对方的生活世界</b>。通过深度访谈理解行为动机，结合使用数据识别<span class="reading-unit">潜在需求</span>。</span></li>
+<li><strong>跨界视角与商业判断</strong><span>综合人类学对消费动机的理解、金融分析与创业经验，在行业惯例之外<b>发现被忽略的市场机会</b>，评估投入价值与<span class="reading-unit">商业可行性</span>。</span></li>
+<li><strong>全局统筹与AI应用</strong><span>既有经营者的全局视角，又能独立完成多个专业环节。借助AI进一步放大跨界优势，帮助团队以<b>更少的资源投入和更低的协作成本</b>，推动新业务<span class="reading-unit">从构想到落地</span>。</span></li></ul>
+</section>
+<section id="map" class="geo rail" aria-labelledby="map-title">
+<div class="section-head"><h2 id="map-title"><span class="tabno" aria-hidden="true">01</span>经历地图</h2><div class="extent"><svg class="compass" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="20" fill="#ffed00" stroke="none"/><path d="M6 24h36M24 6v36" stroke-width="1.2"/><path d="M40 8 28 28 8 40l12-20Z" fill="white" stroke-width="1.55"/><path d="M40 8 28 28l-8-8Z" fill="#101012" stroke="none"/><circle cx="24" cy="24" r="1.5" fill="#101012" stroke="none"/></svg><span>游历六大洲<span class="middle">·</span>50余国</span></div></div><div class="atlas"><div class="atlas-paper" aria-hidden="true"><i></i><i></i><i></i><i></i></div><svg aria-hidden="true" class="land" viewBox="0 0 1200 470" xmlns="http://www.w3.org/2000/svg">
+ <defs><pattern id="dots" width="4.25" height="4.25" patternUnits="userSpaceOnUse"><circle cx="2.1" cy="2.1" r="1.55" fill="#adb0b9"/></pattern></defs>
+ <path class="coast" fill="url(#dots)" fill-rule="evenodd" d="M372.07 399.16L375.58 400.67L379.37 401.3L378.15 402.55L375.58 402.68L374.21 401.79L373.31 402.81L371 403.59L368.07 403.3L366.11 402.55L363.28 402.19L359.89 400.78L357.13 399.43L353.41 396.62L355.64 397.15L359.43 398.83L363.01 399.73L364.4 398.58L365.28 396.86L367.77 395.82L369.69 396.12L369.69 396.12L370.73 397.28L372.07 399.16ZM396.91 392.26L399.07 393.39L398.26 394.27L394.62 395.02L393.4 394.14L391.11 395.27L389.76 394.14L393 392.64L395.29 393.26L396.91 392.26ZM744.76 388.77L740.61 388.94L740.54 387.6L740.94 386.56L741.12 386.05L742.87 386.84L745.42 387.15L745.51 387.63L744.76 388.77ZM947.57 366.39L950.18 367.26L951.65 366.91L953.76 366.43L955.38 366.6L955.57 369.58L954.65 370.44L954.37 372.46L953.42 371.77L951.55 373.52L950.99 373.39L949.33 373.31L947.67 371.16L947.3 369.5L945.74 367.32L945.81 366.17L947.57 366.39ZM1022.16 366.71L1022.77 367.74L1024.69 366.73L1025.47 367.79L1025.47 368.84L1024.47 370.01L1022.7 371.85L1021.32 372.86L1022.32 374.07L1020.23 374.1L1017.92 375.05L1017.2 376.69L1015.67 379.23L1013.54 380.35L1012.2 381.07L1009.71 381.02L1007.96 380.19L1005.03 380.01L1004.57 379.09L1006.03 377.23L1009.42 374.75L1011.16 374.28L1013.1 373.32L1015.42 372.01L1017.04 370.71L1018.24 368.84L1019.26 368.2L1019.66 366.8L1021.56 365.64L1022.16 366.71ZM1026.45 354.75L1028.41 357.39L1028.47 355.68L1029.68 356.37L1030.09 358.26L1032.26 359.08L1034.08 359.28L1035.63 358.33L1037 358.62L1036.34 360.84L1035.52 362.31L1033.46 362.26L1032.74 363.02L1032.99 364.1L1032.59 364.57L1031.57 365.92L1030.23 367.64L1028.15 368.64L1027.68 367.98L1026.56 367.62L1028.11 365.55L1027.23 364.17L1024.32 363.17L1024.4 362.26L1026.35 361.38L1026.81 359.45L1026.68 357.83L1025.59 356.14L1025.66 355.7L1024.37 354.67L1022.25 352.45L1021.12 350.67L1022.12 350.47L1023.59 351.87L1025.69 352.52L1026.45 354.75ZM1006.22 319.62L1005.2 320.22L1003.71 319.55L1001.78 318.42L1000.04 317.09L998.25 315.32L997.88 314.47L999.04 314.5L1000.55 315.35L1001.74 316.21L1002.61 316.91L1004.82 318.47L1006.22 319.62ZM1036.61 307.52L1037.54 308.25L1037.09 309.56L1035.42 309.9L1033.93 309.59L1033.67 308.49L1034.71 307.63L1035.94 307.94L1036.61 307.52ZM1039.28 306.17L1037.56 306.7L1037.21 305.76L1038.56 305.25L1039.42 305.11L1041 304.33L1041 305.55L1039.28 306.17ZM69.22 305.42L69 305.55L69 304.33L69.56 304.21L69.22 305.42ZM1008.18 305.33L1007.29 305.66L1006.39 304.56L1006.49 303.89L1008.18 305.33ZM1006.19 301.48L1006.63 303.51L1005.9 303.19L1005.34 303.33L1004.95 302.64L1004.9 300.71L1006.19 301.48ZM690.15 298.02L690.59 301.04L691.29 302.22L691.02 303.42L690.54 304.16L689.62 302.69L689.12 303.43L689.63 305.29L689.39 306.36L688.65 306.94L688.48 309.06L687.41 311.99L686.08 315.45L684.41 320.2L683.38 323.69L682.16 326.6L679.96 327.2L677.61 328.26L676.05 327.62L673.91 326.72L673.16 325.4L672.98 323.17L672.03 321.17L671.79 319.36L672.27 317.55L673.51 317.12L673.52 316.28L674.81 314.38L675.05 312.78L674.43 311.59L673.92 310.01L673.7 307.7L674.64 306.29L675.01 304.7L676.35 304.61L677.86 304.1L678.86 303.64L680.04 303.61L681.58 302.18L683.8 300.63L684.61 299.37L684.25 298.3L685.39 298.6L686.88 296.85L686.93 295.34L687.83 294.22L688.77 295.3L689.48 296.37L690.15 298.02ZM942.62 298.55L943.59 300.52L945.32 299.57L946.22 300.63L947.51 301.61L947.23 302.72L947.81 304.88L948.22 306.13L948.9 306.44L949.63 308.58L949.37 309.88L950.25 311.59L953.17 312.9L955.08 314.09L956.89 315.18L956.54 315.79L958.08 317.36L959.13 320.08L960.21 319.53L961.3 320.62L961.96 320.23L962.43 322.89L964.34 324.43L965.6 325.39L967.71 327.42L968.47 329.44L968.54 330.87L968.35 332.42L969.64 334.56L969.48 336.78L969.02 337.94L968.29 340.18L968.34 341.62L967.81 343.42L966.62 345.7L964.61 346.93L963.63 348.88L962.73 350.12L961.93 352.29L960.89 353.54L960.2 355.41L959.85 357.14L959.99 357.94L958.44 358.81L955.42 358.9L952.93 359.93L951.69 360.9L950.06 361.98L947.82 360.87L946.17 360.43L946.59 359.12L945.11 359.59L942.75 361.41L940.41 360.73L938.88 360.33L937.34 360.15L934.72 359.43L932.98 357.88L932.48 355.98L931.85 354.71L930.52 353.69L927.93 353.39L928.81 352.17L928.16 350.31L926.84 352.04L924.44 352.5L925.85 351.12L926.26 349.67L927.3 348.44L927.09 346.58L924.89 348.72L923.2 349.58L922.17 351.57L920.06 350.54L920.15 349.21L918.46 347.39L917.03 346.45L917.54 345.87L914.08 344.35L912.18 344.28L909.58 343.05L904.75 343.29L901.25 344.19L898.18 345.03L895.6 344.86L892.74 346.15L890.4 346.73L889.88 348.04L888.88 349.06L886.59 349.13L884.89 349.35L882.51 348.89L880.57 349.16L878.71 349.28L877.11 350.62L876.32 350.51L874.97 351.21L873.67 352.01L871.7 351.91L869.89 351.91L867.02 350.31L865.57 349.83L865.63 348.39L866.97 348.05L867.43 347.48L867.33 346.58L867.66 344.83L867.36 343.35L865.93 340.81L865.49 339.38L865.61 337.95L864.53 336.31L864.46 335.58L863.27 334.58L862.93 332.61L861.39 330.62L861.02 329.55L862.2 330.64L861.29 328.31L862.63 329.04L863.43 330.01L863.38 328.72L862.05 326.75L861.79 325.96L861.16 325.21L861.46 323.75L862.01 323.14L862.38 321.88L862.09 320.41L863.2 318.61L863.41 320.52L864.55 318.79L866.74 317.95L868.06 316.88L870.12 315.96L871.35 315.77L872.09 316.07L874.22 315.14L875.86 314.86L876.27 314.31L876.98 314.08L878.47 314.14L881.31 313.41L882.78 312.29L883.47 310.95L885.05 309.68L885.17 308.67L885.24 307.31L887.13 305.18L888.27 307.34L889.42 306.84L888.46 305.66L889.31 304.44L890.5 304.98L890.83 303.07L892.3 301.84L892.95 300.85L894.31 300.42L894.35 299.72L895.54 300.01L895.59 299.38L896.77 299.02L898.08 298.68L900.07 299.84L901.57 301.32L903.26 301.34L904.98 301.57L904.41 300.2L905.7 298.18L906.92 297.53L906.5 296.9L907.67 295.47L909.3 294.58L910.68 294.88L912.95 294.41L912.9 293.12L910.93 292.3L912.36 291.93L914.15 292.55L915.59 293.58L917.86 294.23L918.63 293.97L920.31 294.74L921.88 294.03L922.9 294.24L923.53 293.76L924.77 295L924.05 296.35L923.02 297.36L922.1 297.44L922.41 298.45L921.62 299.7L920.66 300.94L920.85 301.64L923 303.03L925.08 303.84L926.47 304.7L928.42 306.19L929.18 306.18L930.59 306.83L931 307.6L933.58 308.45L935.36 307.6L935.89 306.25L936.44 305.14L936.78 303.76L937.6 301.76L937.22 300.55L937.42 299.82L937.1 298.38L937.46 296.49L937.98 295.98L937.55 295.14L938.21 293.81L938.72 292.43L938.79 291.72L939.79 290.78L940.55 292L940.74 293.58L941.41 293.88L941.53 294.94L942.51 296.21L942.71 297.64L942.62 298.55ZM992.72 290.31L993.48 291.17L991.59 291.16L990.56 289.61L992.18 290.22L992.72 290.31ZM880.93 289.7L879.8 289.75L876.21 287.99L878.73 287.5L880.15 288.26L881.09 289.02L880.93 289.7ZM989.3 288.78L988.25 288.84L986.59 288.58L986.03 288.2L986.2 287.2L987.98 287.59L988.86 288.12L989.3 288.78ZM991.54 288.1L991.13 288.56L989.13 286.38L988.57 284.88L989.48 284.88L990.46 286.89L991.54 288.1ZM890.98 289.45L888.67 290L888.34 289.7L888.59 288.85L889.75 287.32L892.42 286.32L892.73 285.73L895.06 285.16L896.94 285.08L897.78 284.77L898.81 285.08L897.81 285.76L895 286.86L892.74 287.58L890.98 289.45ZM873.33 284.32L874.3 284.99L875.97 284.78L876.64 285.85L873.52 286.36L871.65 286.69L870.2 286.67L871.13 285.23L872.61 285.21L873.33 284.32ZM886.84 284.32L886.44 285.71L882.39 286.42L878.8 286.11L878.79 285.2L880.93 284.67L882.62 285.43L884.42 285.24L886.84 284.32ZM986.66 284.93L986.78 285.43L984.66 284.37L983.18 283.46L982.17 282.63L982.57 282.37L983.81 282.98L986.03 284.13L986.66 284.93ZM980.35 282.44L979.82 282.59L978.64 282.01L977.53 280.98L977.67 280.56L979.28 281.62L980.35 282.44ZM848.28 281.01L853.46 281.26L854.05 280.23L859.06 281.43L860.04 283.06L864.09 283.52L867.4 285.01L864.32 285.97L861.35 284.96L858.91 285.02L856.11 284.84L853.58 284.39L850.45 283.43L848.47 283.18L847.35 283.49L842.43 282.46L841.96 281.38L839.49 281.2L841.34 278.8L844.62 278.95L846.79 279.93L847.91 280.12L848.28 281.01ZM918.76 279.6L917.37 281.31L917.1 279.42L917.58 278.52L918.15 277.67L918.76 278.4L918.76 279.6ZM975.88 281.12L975.12 281.37L973.95 280.41L972.77 278.81L972.19 276.9L972.56 276.66L972.85 277.4L973.67 277.97L974.98 279.56L976.25 280.42L975.88 281.12ZM965.35 277.75L963.94 277.96L963.51 278.66L962.04 279.27L960.65 279.86L959.22 279.85L957 279.13L955.46 278.43L955.68 277.65L958.11 278.02L959.58 277.82L959.99 276.62L960.38 276.55L960.64 277.89L962.18 277.69L962.94 276.84L964.45 275.94L964.15 274.46L965.77 274.41L966.31 274.83L966.26 276.22L965.35 277.75ZM898.57 272.68L897.56 273.52L895.7 273.05L895.17 271.97L897.9 271.85L898.57 272.68ZM907.27 271.77L908.25 273.68L905.97 272.65L903.72 272.44L902.19 272.61L900.33 272.52L900.97 271.14L904.3 271.03L907.27 271.77ZM968.48 275.29L967.63 275.96L967.12 274.48L966.5 273.51L965.27 272.69L963.74 271.62L961.79 270.88L962.54 270.28L964 270.98L964.91 271.53L966.05 272.13L967.13 273.19L968.15 273.99L968.48 275.29ZM917.19 266.89L917.94 270.95L920.74 272.45L922.99 269.79L926.09 268.28L928.49 268.27L930.8 269.15L932.8 270.05L935.7 270.53L940.39 272.26L945.38 273.69L947.24 274.98L948.74 276.24L949.15 277.72L953.65 279.27L954.31 280.6L951.82 280.87L952.42 282.54L954.83 284.19L956.58 286.85L958.13 286.77L958.02 287.88L960.1 288.31L959.29 288.78L962.16 289.84L961.86 290.56L960.08 290.74L959.41 290.09L957.09 289.81L954.37 289.43L952.27 287.83L950.73 286.45L949.33 284.25L945.81 283.15L943.52 283.87L941.87 284.7L942.22 286.55L940.1 287.41L938.58 286.99L935.79 286.89L933.39 284.83L930.64 284.32L929.98 285.04L926.56 285.11L927.71 283.07L929.41 282.37L928.7 279.64L927.41 277.54L922.17 275.41L919.94 275.2L915.89 272.88L915.09 274.1L914.06 274.32L913.44 273.4L913.44 272.31L911.37 271.08L914.28 270.18L916.21 270.22L915.98 269.56L912.03 269.55L910.96 268.06L908.55 267.6L907.4 266.35L911.04 265.75L912.43 264.93L916.76 265.96L917.19 266.89ZM893.15 260.44L890.98 262.93L888.95 263.41L886.35 262.92L881.85 263.04L879.49 263.4L879.11 265.3L881.53 267.54L882.98 266.4L888.02 265.55L887.8 266.7L886.62 266.34L885.45 267.81L883.07 268.78L885.63 272L885.13 272.86L887.56 275.76L887.54 277.4L886.1 278.14L885.04 277.26L886.34 275.21L883.69 276.18L883.02 275.48L883.37 274.51L881.43 273.04L881.63 270.6L879.82 271.36L880.05 274.28L880.16 277.88L878.45 278.24L877.29 277.5L878.06 275.19L877.65 272.77L876.51 272.75L875.67 271.03L876.79 269.39L877.17 267.4L878.53 263.61L879.1 262.58L881.39 260.71L883.5 261.46L886.9 261.8L890.01 261.7L892.68 259.88L893.15 260.44ZM902.46 261.16L902.32 263.35L900.92 263.11L900.51 264.63L901.63 265.96L900.87 266.26L899.78 264.67L898.98 261.46L899.52 259.46L900.42 258.54L900.61 259.91L902.21 260.13L902.46 261.16ZM840.71 278.69L837.72 278.74L835.44 276.64L831.98 274.59L830.82 273.07L828.78 271.03L827.44 269.15L825.38 265.63L823.01 263.54L822.22 261.38L821.22 259.42L818.79 257.84L817.38 255.69L815.34 254.29L812.53 251.52L812.29 250.25L814.03 250.35L818.21 250.83L820.6 253.29L822.68 254.99L824.17 256.03L826.73 258.73L829.48 258.77L831.75 260.49L833.31 262.59L835.36 263.74L834.28 265.79L835.83 266.66L836.8 266.72L837.26 268.47L838.2 269.87L840.18 270.1L841.49 271.69L840.82 274.81L840.71 278.69ZM873.26 259.41L876.29 261.74L873.09 262.03L872.19 263.74L872.31 266.02L869.71 267.73L869.64 270.23L868.6 274.07L868.2 273.18L865.13 274.31L864.07 272.77L862.14 272.63L860.79 271.83L857.58 272.73L856.6 271.52L854.83 271.65L852.6 271.36L852.19 268L850.84 267.3L849.55 265.15L849.17 262.96L849.49 260.63L851.09 258.96L853.07 259.82L855.16 259.35L855.7 257.23L856.85 256.76L860.09 256.21L862.02 254.23L863.35 252.64L864.42 251.7L866.72 250.33L868.8 248.58L870.16 246.62L871.25 246.61L872.64 247.88L872.76 248.97L874.54 249.67L876.79 250.43L876.6 251.41L874.79 251.53L875.27 252.76L873.28 253.61L871.75 255.88L873.73 258.26L873.26 259.41ZM896.22 242.88L896.49 244.55L896.65 245.95L895.73 248.25L894.74 245.69L893.48 246.97L894.34 248.82L893.57 249.99L890.39 248.53L889.63 246.72L890.46 245.52L888.75 244.34L887.9 245.38L886.63 245.28L884.63 246.68L884.18 245.95L885.24 243.83L886.94 243.13L888.42 242.18L889.37 243.32L891.42 242.63L891.86 241.51L893.77 241.44L893.61 239.5L895.8 240.69L896.03 241.96L896.22 242.88ZM774.29 248.45L771.94 249.02L770.66 247.02L770.18 243.42L771.4 239.34L773.26 240.74L774.52 242.5L775.83 245.12L775.42 247.73L774.29 248.45ZM390.48 238.62L388.22 238.9L387.74 238.67L388.52 237.98L388.46 236.99L390.02 236.67L390.58 236.75L390.48 238.62ZM889.75 238.2L888.78 239.03L887.94 240.61L887.09 241.35L885.43 239.62L885.98 238.95L886.66 238.24L886.96 236.69L888.45 236.54L888.01 238.23L890.01 235.81L889.75 238.2ZM874.96 240.62L871.37 243L872.69 241.24L874.64 239.69L876.27 237.96L877.68 235.46L878.16 237.51L876.38 238.89L874.96 240.62ZM884.09 234.15L885.71 234.93L887.42 234.93L887.37 235.97L886.12 237.04L884.41 237.79L884.31 236.63L884.5 235.35L884.09 234.15ZM893.86 233.47L894.62 236.27L892.53 235.61L892.59 236.45L893.25 238L891.96 238.56L891.85 236.8L891.04 236.67L890.62 235.15L892.21 235.35L892.17 234.4L890.52 232.48L893.11 232.54L893.86 233.47ZM883.12 231.2L882.41 233.36L881.25 232.11L879.87 230.2L882.19 230.29L883.12 231.2ZM882.57 217.55L884.23 218.27L885.06 217.62L885.31 218.26L884.87 219.3L885.79 221.1L885.08 223.18L883.49 224.01L883.06 226.04L883.67 228.04L885.1 228.31L886.29 228.02L889.67 229.41L889.41 230.77L890.29 231.38L890.01 232.53L887.9 231.3L886.91 229.98L886.21 230.9L884.49 229.4L882.04 229.77L880.7 229.22L880.83 228.18L881.68 227.54L880.87 226.96L880.52 227.87L879.19 226.42L878.79 225.33L878.69 222.93L879.77 223.75L880.05 219.83L880.93 217.55L882.57 217.55ZM377.9 218.25L377.21 218.88L375.18 218.87L373.6 218.95L373.45 217.88L373.83 217.51L376.04 217.53L377.42 217.75L377.9 218.25ZM347.36 219.15L346.54 219.57L345.03 219.17L343.49 218.25L343.81 217.68L344.95 217.5L345.56 217.59L347.38 217.81L348.81 218.42L349.26 219.1L347.36 219.15ZM359.03 214.12L361.38 214.52L361.71 214.09L363.82 214.1L365.42 214.75L366.13 214.68L366.62 215.57L368.1 215.52L368.01 216.27L369.21 216.36L370.54 217.28L369.54 218.31L368.25 217.76L367.02 217.86L366.13 217.74L365.64 218.2L364.6 218.36L364.19 217.75L363.3 218.11L362.22 219.83L361.52 219.43L361.39 218.71L359.59 218.28L358.32 218.45L356.67 218.27L355.41 218.74L353.96 217.96L354.2 217.15L356.69 217.5L358.72 217.7L359.7 217.14L358.46 216.05L358.48 215.1L356.78 214.7L357.39 214.01L359.03 214.12ZM852.92 217.12L850.58 218.32L848.37 217.55L848.29 215.39L849.62 214.25L852.57 213.55L854.12 213.61L854.73 214.56L853.54 215.67L852.92 217.12ZM135.04 216.1L134.64 216.52L133.97 216.16L134.05 215.46L133.6 214.55L133.74 214.27L134.2 213.86L134.02 213.36L134.18 213.13L134.38 213.18L135.41 213.6L135.89 213.82L136.33 214.15L137.02 215.03L136.96 215.17L135.9 215.71L135.04 216.1ZM133.59 212.18L132.68 212.36L132.22 211.83L131.91 211.63L131.88 211.47L132.15 211.26L133.11 211.5L133.81 211.88L133.59 212.18ZM131.75 210.85L131.67 211.12L130.22 211.04L130.42 210.74L131.75 210.85ZM129.34 210.48L129.19 210.63L129 210.59L128.06 210.51L127.71 209.94L127.61 209.84L128.33 209.49L128.56 209.65L129.34 210.48ZM124.77 208.83L124.45 209.07L123.54 208.62L123.68 208.43L124.09 208.19L124.71 208.24L124.77 208.83ZM339.87 206.86L340.94 207.78L343.46 207.49L344.42 208.08L346.7 209.64L348.39 210.77L349.27 210.74L350.88 211.25L350.69 211.95L352.68 212.06L354.72 213.09L354.4 213.67L352.6 213.99L350.79 214.12L348.93 213.92L345.06 214.16L346.87 212.76L345.77 212.11L344.03 211.94L343.1 211.22L342.46 209.79L340.93 209.89L338.41 209.21L337.6 208.69L334.08 208.3L333.14 207.81L334.15 207.18L331.51 207.05L329.56 208.36L328.45 208.39L328.06 209L326.72 209.28L325.57 209.04L326.99 208.27L327.58 207.36L328.8 206.8L330.18 206.31L332.22 206.07L332.88 205.8L335.21 205.98L337.33 206L339.87 206.86ZM345.66 204.36L344.99 204.49L344.31 203.04L343.3 202.32L343.88 200.72L344.7 200.82L345.64 202.91L345.66 204.36ZM882.17 206.79L881.02 208.85L879.59 206.73L879.29 204.87L880.88 202.41L883.04 200.51L884.27 201.26L883.8 202.77L882.17 206.79ZM344.89 197.28L341.94 197.69L341.75 196.76L343.02 196.56L344.81 196.63L344.89 197.28ZM347.1 197.26L346.63 199.04L346.14 198.72L346.18 197.41L344.97 196.42L344.97 196.13L347.1 197.26ZM918.52 178.29L918.87 179.15L917.35 180.67L916.24 179.86L914.86 180.44L914.14 181.91L912.38 181.2L912.4 180.01L913.9 178.51L915.43 178.8L916.54 177.74L918.52 178.29ZM648.36 174.46L646.53 175.53L646.73 176L646.81 176.2L644.05 177.22L642.72 176.9L642.09 175.89L643.38 175.8L643.57 175.78L643.96 175.18L645.9 175.21L648.36 174.46ZM618.99 174.38L620.47 175.23L622.57 175.08L624.58 175.26L624.51 175.7L625.98 175.4L625.65 176.14L621.76 176.35L621.78 175.94L618.49 175.45L618.99 174.38ZM596.91 168.04L595.93 170.02L596.34 170.79L595.77 172.08L593.71 171.14L592.33 170.87L588.56 169.59L588.94 168.3L592.1 168.53L594.86 168.26L596.91 168.04ZM579.87 160.56L581.49 162.34L581.11 165.66L579.88 165.51L578.78 166.34L577.76 165.68L577.65 162.65L577.03 161.22L578.52 161.34L579.87 160.56ZM935.64 170.77L934.62 172.78L935.09 174.03L933.68 175.8L930.23 176.98L925.49 177.14L921.64 180L919.83 179.04L919.71 177.16L915.02 177.72L911.82 178.9L908.66 178.95L911.4 180.79L909.6 185.06L907.85 186.12L906.55 185.14L907.21 182.88L905.5 182.15L904.4 180.43L906.96 179.65L908.37 178.08L911.09 176.78L913.07 175.06L918.44 174.31L921.33 174.83L924.15 170.36L925.95 171.56L929.92 169.05L931.45 168.08L933.15 165.01L932.69 162.19L933.83 160.6L936.7 160.14L938.17 163.62L938.09 165.66L935.59 168.18L935.64 170.77ZM580.81 158.2L579.92 160.14L578.69 159.63L578.07 157.94L578.61 157L580.35 156.04L580.81 158.2ZM943.56 153.12L945.46 153.66L947.37 152.59L947.97 155.41L943.96 156.1L941.6 158.59L937.35 156.88L935.88 159.62L932.88 159.66L932.51 157.16L933.84 155.23L936.73 155.09L937.51 151.62L938.31 149.67L941.49 152.28L943.56 153.12ZM383.11 147.16L385.06 147.5L387.57 147.43L386.24 148.46L385.24 148.62L381.81 147.55L381.14 146.71L382.16 145.94L383.11 147.16ZM388.12 140.75L386.81 140.79L383.31 140L380.8 138.82L381.73 138.61L385.28 139.24L388.04 140.29L388.12 140.75ZM221.52 142.24L220.17 142.59L215.73 141.45L214.92 140.56L212.5 139.68L212.02 138.96L209.24 138.51L208.2 137.15L208.43 136.57L211.27 137.11L212.92 137.49L215.46 137.76L216.38 138.63L217.71 139.82L220.41 140.85L221.52 142.24ZM403.44 136.78L401.65 138.97L403.41 138.12L405.23 138.66L404.28 139.54L406.68 140.22L407.92 139.61L410.61 140.38L409.78 142.22L411.67 141.79L412.01 143.13L412.85 144.69L411.71 146.89L410.49 146.99L408.72 146.51L409.3 144.46L408.55 144.14L405.42 146.32L403.81 146.23L405.71 145.05L403.12 144.44L400.22 144.59L394.98 144.52L394.57 143.77L396.25 142.89L395.07 142.21L397.34 140.69L400.13 136.7L401.81 135.27L404.15 134.4L405.4 134.51L404.88 135.19L403.44 136.78ZM196.68 128.36L196.68 128.36L196.68 128.36L196.68 128.36L199.28 128.16L198.47 131.01L200.82 133.03L199.74 133.02L198.11 131.87L197.12 130.72L195.75 129.94L195.25 128.83L195.41 128.03L196.68 128.36ZM942.85 136.62L945.57 141.07L941.57 140.24L939.91 143.87L942.54 146.44L942.46 148.19L940.42 146.68L938.65 148.62L938.15 146.52L938.45 144.07L938.14 141.36L938.77 139.47L938.89 136.11L937.3 133.64L937.54 130.21L940.04 129.06L938.97 127.89L940.17 127.54L940.87 129.2L941.8 131.62L941.74 134.09L942.85 136.62ZM536.67 132.83L531.88 134.31L528.06 133.93L530.25 131.31L528.84 128.76L532.51 126.79L534.56 125.62L536.82 125.52L539.71 127.07L538.27 128.79L538.71 130.59L536.67 132.83ZM589.26 124.42L587.64 126.45L584.82 125.03L584.44 123.99L588.4 123.16L589.26 124.42ZM141.88 120.64L139.19 121.6L137.81 120.95L137.39 119.77L139.84 118.88L141.28 118.5L143.08 118.67L144.22 119.45L141.88 120.64ZM546.89 116.83L544 119.54L546.75 119.2L549.71 119.21L549.01 121.26L546.58 123.51L549.37 123.67L551.99 126.89L553.84 127.29L555.5 130.15L556.27 131.15L559.54 131.62L559.21 133.23L557.84 133.97L558.91 135.26L556.49 136.58L552.87 136.55L548.28 137.24L547.02 136.75L545.23 137.93L542.74 137.64L540.84 138.6L539.4 138.1L543.36 135.46L545.78 134.92L541.54 134.5L540.78 133.5L543.6 132.72L542.12 131.37L542.63 129.73L546.65 129.95L547.05 128.5L545.2 126.92L541.92 126.47L541.28 125.8L542.26 124.67L541.37 123.98L539.92 125.17L539.76 122.75L538.4 121.47L539.38 118.87L541.47 116.84L543.63 117.04L546.89 116.83ZM107.94 113.63L106.28 114.02L104.51 113.55L102.87 112.87L105.54 112.44L107.68 112.66L107.94 113.63ZM340.98 107.98L339.92 109.3L338.73 109.09L338.02 108.34L338.15 108.17L339.19 107.41L340.3 107.47L340.98 107.98ZM333.87 106.6L330.71 107.98L328.81 107.92L328.22 107.24L330.22 106.09L333.93 106.11L333.87 106.6ZM91.32 103.91L92.99 104.38L94.67 104.13L96.86 104.79L99.54 105.12L99.32 105.4L97.27 105.93L95.22 105.38L94.19 104.93L91.81 105.07L91.16 104.85L91.32 103.91ZM325.06 99.2L325.57 100.3L326.95 99.92L328.52 100.57L331.47 101.44L334.57 102.22L334.81 103.41L336.79 103.22L338.72 104.05L336.32 104.84L332.12 104.23L330.61 103.1L327.93 104.44L324.09 105.74L323.16 104.27L319.5 104.51L321.85 103.27L322.19 101.29L323.11 99L325.06 99.2ZM515.83 97.2L515.2 98.82L518.25 100.53L514.74 102.45L506.96 104.17L504.63 104.62L501.07 104.25L493.54 103.46L496.2 102.35L490.32 101.12L495.1 100.64L494.99 99.9L489.32 99.32L491.14 97.68L495.24 97.31L499.44 99.01L503.55 97.65L506.94 98.36L511.35 97.02L515.83 97.2ZM350.16 95.46L347.14 95.58L346.46 94.35L347.61 92.95L350.08 92.6L352.19 93.29L352.22 94.37L351.92 94.71L350.16 95.46ZM82.46 96.87L84.28 97.5L83.66 95.67L90.99 96.05L96.27 98.4L93.59 99.49L89.17 99.75L89.1 102.2L88.02 102.73L85.49 102.65L83.43 101.78L79.84 101.04L79.24 99.95L76.5 99.54L73.43 99.87L71.96 98.99L72.55 98.06L69.31 98.65L70.53 99.84L69 100.9L69 90.9L75.61 92.82L82.69 95.31L82.46 96.87ZM296.75 90.54L295.07 91.42L291.43 90.66L289.23 90.93L285.55 89.81L287.92 89.03L289.81 87.94L292.68 88.65L294.3 89.1L295.11 89.58L296.75 90.54ZM1041 86.21L1038.04 86.34L1037.56 85.54L1041 84.5L1041 86.21ZM72.53 86.06L69 86.21L69 84.5L69.35 84.39L71.63 84.4L75.54 85.11L75.31 85.46L72.53 86.06ZM310.52 89.56L310.51 92.13L314.12 90.16L317.35 91.78L316.54 93.64L319.15 95.33L321.97 93.52L323.94 91.35L324.09 88.6L327.93 88.79L331.92 89.16L335.54 90.4L335.71 91.65L333.7 92.99L335.6 94.33L335.26 95.55L329.97 97.31L326.21 97.69L323.42 96.94L322.62 98.2L320.02 100.32L319.23 101.41L316.1 103.11L312.23 103.28L310.1 104.34L309.92 105.97L306.78 106.28L303.48 108.32L300.55 111.14L299.5 113.12L299.35 116.04L303.32 116.46L304.54 118.81L305.8 120.71L309.58 120.22L314.59 121.3L317.29 122.26L319.22 123.44L322.61 124.13L325.47 125.19L329.93 125.34L332.86 125.58L332.42 127.75L333.26 130.27L335.22 133.08L339.24 135.47L341.31 134.65L342.77 132.07L341.36 128.1L339.46 126.78L343.78 125.61L346.84 123.85L348.34 122.1L348.12 120.42L346.28 118.29L343 116.4L346.19 113.77L345.01 111.5L344.11 107.58L345.99 107L350.62 107.68L353.4 107.93L355.63 107.27L358.15 108.12L361.47 109.57L362.29 110.55L367.11 110.74L367.03 112.84L367.92 116.02L370.39 116.41L372.35 117.89L376.26 116.49L378.84 113.72L380.62 112.56L382.73 114.8L386.24 118L389.23 121.01L388.14 122.59L391.74 124L394.16 125.44L398.47 126.09L400.2 126.89L401.27 129.01L403.37 129.34L404.46 130.29L404.66 133.11L402.7 134.06L400.76 134.94L396.31 135.83L392.91 137.89L388.35 138.3L382.57 137.77L378.52 137.75L375.72 137.93L373.46 139.73L370.02 140.84L366.13 144.16L363.02 146.48L365.31 146.06L369.64 142.77L375.31 140.68L379.35 140.43L381.74 141.66L379.19 143.34L380.04 146.05L380.93 147.94L384.43 149.19L388.89 148.83L391.6 146.01L391.79 147.83L393.53 148.74L390.19 150.38L384.21 151.88L381.53 152.89L378.52 154.7L376.47 154.52L376.36 152.39L381.05 150.32L376.73 150.4L373.73 150.7L374.2 151.53L371.31 152.74L368.54 153.61L365.69 154.35L364.14 155.99L363.8 156.41L363.77 157.74L364.66 159.07L365.78 159.13L365.5 158.22L366.31 158.77L366.09 159.49L364.27 159.9L362.98 159.85L360.98 160.29L359.8 160.41L358.23 160.54L355.98 161.26L359.95 160.79L360.75 161.27L356.97 162.02L355.25 162.02L355.33 161.72L354.51 162.41L355.3 162.53L354.72 164.33L352.75 166.26L352.55 165.62L351.96 165.49L351.07 164.86L351.64 166.21L352.27 166.66L352.35 167.61L351.48 168.58L349.96 170.59L349.72 170.49L350.55 168.78L349.17 167.82L348.86 165.73L348.33 166.82L348.91 168.41L347.21 168.04L348.99 168.83L349.1 171.21L349.88 171.39L350.16 172.26L350.54 174.77L348.82 176.63L346.03 177.37L344.25 178.85L342.9 179.01L341.54 179.93L341.15 180.77L338.19 182.4L336.66 183.6L335.39 185.08L334.98 186.87L335.45 188.61L336.35 190.76L337.55 192.54L337.57 193.62L338.85 196.53L338.76 198.22L338.65 199.2L337.97 200.73L337.16 201.05L335.84 200.74L335.41 199.64L334.38 199.07L332.95 196.91L331.7 194.99L331.29 194.01L331.84 192.34L331.09 190.96L328.98 188.86L327.93 188.47L325.21 189.61L324.72 189.49L323.41 188.32L321.72 187.7L318.67 188.01L316.27 187.73L314.21 187.91L313.07 188.26L313.58 188.97L313.54 189.98L314.11 190.48L313.6 190.81L312.6 190.44L311.58 190.92L309.62 190.84L307.61 189.51L305.25 189.82L303.29 189.24L301.61 189.42L299.34 190L296.88 191.87L294.2 192.95L292.72 194.15L292.1 195.28L292.07 197.01L292.21 198.21L292.72 199.07L292.73 199.07L292.72 199.08L291.67 201.27L291.2 203.08L291 206.44L290.74 207.66L291.21 209.03L292.05 210.26L292.59 212.2L294.38 214.07L295.01 215.51L296.07 216.74L298.93 217.41L300.05 218.46L302.42 217.76L304.48 217.5L306.5 217.05L308.2 216.62L309.92 215.6L310.56 214.13L310.78 212.02L311.25 211.29L313.08 210.63L315.93 210.05L318.32 210.14L319.96 209.93L320.61 210.46L320.52 211.67L319.07 213.16L318.42 214.69L318.92 215.12L318.52 216.21L317.84 218.17L317.16 217.52L316.59 217.56L316.6 217.93L317.11 217.94L317.07 218.63L316.63 219.71L316.87 220.1L316.58 221L316.75 221.24L316.44 222.51L315.91 223.17L315.42 223.25L314.89 224.12L315.77 224.58L316 224.2L316.79 224.52L317.07 224.62L317.67 224.18L318.44 224.14L318.69 224.35L319.11 224.22L320.36 224.45L321.61 224.38L322.48 224.11L322.79 223.83L323.66 223.96L324.3 224.13L325.01 224.07L325.54 223.85L326.78 224.2L327.21 224.25L328.03 224.72L328.81 225.29L329.79 225.67L330.5 226.36L330.27 226.6L330.13 227.16L330.41 228.08L329.79 228.94L329.5 229.95L329.41 231.05L329.55 231.7L329.62 232.83L329.21 233.07L328.96 234.15L329.14 234.81L328.59 235.45L328.72 236.13L329.13 236.54L329.81 237.91L330.86 238.92L332.13 239.99L333.09 240.89L333.04 241.42L334.12 241.53L334.37 241.33L335.11 241.95L336.44 241.77L337.59 241.13L339.23 240.63L340.15 239.87L341.64 240.02L341.54 240.27L343.05 240.35L344.25 240.79L345.13 241.54L346.15 242.24L347.54 242.32L349.57 240.56L350.68 240.3L350.71 239.47L351.2 237.35L352.75 236.18L354.45 236.13L354.67 235.61L356.78 235.82L358.9 234.55L359.96 233.99L361.26 232.78L362.22 232.94L362.93 233.6L362.4 234.44L362.33 235.03L360.74 235.33L361.62 236.47L361.59 237.78L360.4 239.24L361.42 241.23L362.59 241.07L363.19 239.25L362.35 238.37L362.22 236.47L365.58 235.45L365.21 234.26L366.15 233.47L367.12 235.24L369.02 235.28L370.77 236.68L370.88 237.51L373.3 237.53L376.18 237.27L377.73 238.4L379.8 238.71L381.31 237.92L381.34 237.29L384.69 237.14L387.92 237.1L385.63 237.85L386.55 239.03L388.71 239.22L390.76 240.45L391.19 242.46L392.59 242.41L393.65 243L395.43 243.92L397.1 245.56L397.17 246.85L398.19 246.91L399.64 248.13L400.7 249.01L403.94 249.51L404.23 249.06L406.41 248.88L409.31 249.55L410.23 249.83L412.22 250.42L415.08 252.54L415.52 253.57L416.44 253.45L417.11 254.84L418.63 259.23L420.07 259.64L420.14 261.37L418.11 263.44L418.95 264.2L423.72 264.59L423.82 267.11L425.87 265.46L429.27 266.36L433.75 267.89L435.07 269.37L434.63 270.76L437.77 269.98L443.02 271.31L447.06 271.21L451.05 273.29L454.5 276.1L456.58 276.82L458.89 276.93L459.86 277.72L460.78 280.91L461.23 282.43L460.15 286.58L458.78 288.22L454.97 291.71L453.25 294.55L451.26 296.73L450.58 296.77L449.83 298.62L450.02 303.32L449.27 307.19L448.98 308.85L448.12 309.84L447.65 313.19L444.91 316.47L444.45 319.06L442.26 320.15L441.63 321.65L438.7 321.65L434.45 322.61L432.55 323.73L429.53 324.46L426.35 326.46L424.06 328.95L423.67 330.83L424.12 332.21L423.61 334.75L423 335.97L421.11 337.35L418.12 341.77L415.74 343.76L413.91 344.94L412.68 347.32L410.89 348.76L409.72 350.34L406.67 351.73L404.68 351.23L403.22 351.5L400.72 350.42L398.89 350.5L397.25 349.11L397.06 350.42L400.49 352.57L400.12 354.3L401.81 355.4L401.67 356.62L399.08 359.84L395.07 361.19L389.66 361.71L386.69 361.46L387.26 362.95L386.71 364.83L387.21 366.1L385.59 366.98L382.82 367.33L380.22 366.41L379.18 367.07L379.56 369.57L381.38 370.32L382.86 369.53L383.66 370.83L381.18 371.61L379.01 373.17L378.61 375.7L377.97 377.04L375.42 377.05L373.31 378.34L372.53 380.22L375.19 382.06L377.77 382.56L376.84 384.81L373.65 386.23L371.9 389.17L369.43 390.16L368.33 391.34L369.2 393.95L370.99 395.4L369.86 395.27L367.45 395.25L366.15 395.87L363.72 396.78L363.28 399.12L362.14 399.18L359.09 398.36L356 396.62L352.64 395.18L351.8 393.59L352.56 392.12L351.2 390.45L350.86 386.17L352.01 383.76L354.86 381.82L350.76 381.09L353.33 378.87L354.25 374.7L357.25 375.58L358.66 370.38L356.85 369.71L356.01 372.85L354.3 372.49L355.15 368.9L356.07 364.25L357.31 362.54L356.54 360.09L356.31 357.26L357.45 357.18L359.11 353.13L360.97 349.11L362.12 345.37L361.49 341.61L362.3 339.54L361.98 336.44L363.56 333.38L364.04 328.52L364.91 323.31L365.75 317.7L365.56 313.59L364.99 310.05L362.29 308.61L362.05 307.58L356.7 305.06L351.86 302.32L349.78 300.77L348.66 298.7L349.1 297.97L346.81 294.68L344.15 290.05L341.6 285.05L340.5 283.91L339.65 282.06L337.55 280.42L335.63 279.4L336.5 278.28L335.19 275.89L336.03 274.13L338.18 272.55L339.62 270.67L339.04 269.57L338 270.74L336.39 269.64L336.94 268.93L336.48 266.65L337.43 266.28L337.92 264.71L338.94 263.1L338.76 262.07L340.23 261.53L342.09 260.53L341.72 259.75L342.73 259.57L342.61 258.31L343.25 257.4L344.58 257.23L345.72 255.65L346.76 254.34L345.76 253.74L346.27 252.28L345.66 249.99L346.24 249.33L345.81 247.21L344.72 245.87L343.82 245.14L343.24 243.79L343.91 243.12L343.22 242.95L342.72 242.12L341.38 241.42L340.19 241.58L339.65 242.45L338.56 243.08L337.97 243.17L337.7 243.69L338.99 245.06L338.25 245.38L337.86 245.75L336.61 245.88L336.14 244.38L335.79 244.8L334.9 244.66L334.35 243.65L333.25 243.48L332.54 243.19L331.39 243.19L331.3 243.73L330.99 243.36L329.53 242.8L328.98 242.27L329.29 241.84L329.19 241.28L328.44 240.68L327.38 240.19L326.45 239.87L326.27 239.13L325.57 238.68L325.74 239.41L325.2 240.01L324.58 239.32L323.72 239.07L323.35 238.56L323.36 237.8L323.72 237.01L322.96 236.65L323.58 236.17L322.64 235.38L321.38 234.36L320.79 233.52L319.65 232.73L318.3 231.6L318.59 231.21L319.04 231.59L319.25 231.41L318.78 230.62L317.96 230.4L317.66 231L316.1 230.96L315.12 230.72L314.01 230.22L312.51 230.06L311.74 229.52L310.36 229.09L308.67 229.04L307.44 228.54L305.99 227.51L302.93 224.81L301.54 223.99L299.33 223.34L297.82 223.52L295.66 224.46L294.3 224.71L292.39 224.05L290.36 223.57L287.84 222.42L285.82 222.07L282.76 220.9L280.5 219.7L279.82 219.03L278.31 218.88L275.55 218.09L274.42 216.94L271.52 215.52L270.17 213.93L269.53 212.71L270.43 212.47L270.15 211.75L270.77 211.1L270.78 210.23L269.87 209.1L269.63 208.1L268.72 206.84L266.34 204.34L263.63 202.38L262.31 200.82L260 199.79L259.5 199.18L259.91 197.63L258.54 197.04L256.94 195.82L256.27 194.07L254.82 193.87L253.25 192.55L251.98 191.32L251.87 190.54L250.41 188.65L249.46 186.72L249.5 185.76L247.55 184.77L246.64 184.87L245.1 184.18L244.67 185.2L245.12 186.41L245.38 188.29L246.31 189.33L248.31 191.06L248.76 191.65L249.17 191.83L249.52 192.69L250 192.65L250.54 194.27L251.36 194.91L251.94 195.8L253.64 197.08L254.53 199.41L255.33 200.51L256.08 201.69L256.23 203.01L257.53 203.09L258.62 204.23L259.6 205.35L259.53 205.8L258.39 206.73L257.92 206.71L257.2 205.19L255.44 203.76L253.49 202.54L252.11 201.91L252.2 200.07L251.79 198.71L250.5 197.93L248.65 196.81L248.29 197.13L247.61 196.48L245.94 195.87L244.35 194.42L244.55 194.23L245.66 194.37L246.66 193.43L246.76 192.3L244.68 190.51L243.1 189.81L242.1 188.25L241.1 186.6L239.85 184.59L238.76 182.34L238.3 181.05L236.55 179.61L235.29 179.31L235 178.59L233.48 178.46L232.52 177.79L230.01 177.54L229.32 177.13L228.99 175.76L226.37 173.23L224.12 169.74L224.22 169.16L223.03 168.33L220.94 166.23L220.56 164.18L219.13 162.81L219.72 160.73L219.62 158.58L218.76 156.66L219.82 154.29L220.47 149.74L219.99 146.37L219.13 144.22L218.34 143.06L218.67 142.57L222.58 143.42L224.01 145.79L224.68 145.13L224.25 143.07L223.33 141.01L222.97 141L217.74 138.54L215.81 137.45L210.92 136.41L209.42 134.19L209.8 132.65L206.35 131.58L205.88 129.56L202.61 127.74L202.55 126.45L201.07 125.5L198.69 124.7L197.92 122.51L194.44 120.48L192.99 118.11L190.4 117.95L186.1 117.89L182.94 117.16L177.36 114.56L174.77 114.08L170.05 113.19L166.31 113.4L161 112.25L157.79 111.18L154.79 111.71L155.35 113.45L153.86 113.62L150.73 114.14L148.36 114.99L145.37 115.52L144.98 114.04L146.19 111.58L149.06 110.81L148.32 110.18L144.88 111.57L143.04 113.25L139.15 115.03L141.12 116.25L138.57 118.05L135.67 119.1L132.97 119.87L132.3 120.98L128.08 122.28L127.23 123.45L124.07 124.53L122.22 124.33L119.7 125.03L116.96 125.89L114.71 126.73L110.08 127.45L109.66 127.02L112.61 125.85L115.25 125.08L118.13 123.7L121.48 123.42L122.81 122.39L126.55 120.89L127.15 120.39L129.15 119.5L129.61 117.6L130.99 116.11L127.87 116.87L127 116.44L125.54 117.35L123.78 116.08L123.05 116.98L122.04 115.73L119.34 116.74L117.68 116.73L117.45 115.24L117.94 114.32L116.2 113.43L112.69 113.91L110.41 112.73L108.56 112.13L108.55 110.7L106.47 109.63L107.52 108.19L109.72 106.79L110.68 105.5L112.87 105.32L114.72 105.72L116.9 104.51L118.86 104.73L120.91 103.95L120.41 102.8L118.9 102.35L120.9 101.38L119.24 101.41L116.38 101.96L115.55 102.51L113.42 101.96L109.61 102.24L105.65 101.64L104.52 100.63L101.1 99.17L104.9 98.12L110.92 96.89L113.14 96.89L112.77 98.15L118.47 98.05L116.28 96.49L112.96 95.54L111.04 94.28L108.45 93.21L104.74 92.42L106.25 91.1L111.04 91.02L114.44 89.88L115.09 88.66L117.85 87.46L120.48 87.18L125.59 86.06L128.08 86.23L132.23 84.89L136.32 85.42L138.27 86.55L139.47 86.07L144.03 86.22L143.87 86.79L148 87.22L150.76 86.97L156.44 87.76L161.64 88L163.72 88.32L167.31 87.92L171.4 88.67L174.34 89.02L179.37 89.63L183.62 90.83L186.44 91.07L188.81 90.02L192.08 89.23L196.09 89.54L200.14 88.44L204.55 87.81L206.41 88.85L208.42 88.27L209.03 87.09L210.89 87.35L215.46 89.6L219.05 87.9L219.42 89.81L222.74 89.4L223.75 88.66L227.02 88.81L231.15 89.86L237.47 90.78L241.19 91.21L243.83 91.05L247.48 92.32L243.68 93.56L248.56 94.1L255.85 93.81L258.15 93.37L261.02 94.87L263.96 93.6L261.2 92.54L262.95 91.68L266.23 91.56L268.39 91.31L270.57 91.91L273.29 93.27L276.3 93.07L281.07 94.21L285.26 93.81L289.2 93.87L288.89 92.31L291.29 91.87L295.48 92.72L295.46 95.09L297.18 93.09L299.35 93.16L300.57 90.64L297.68 89.09L294.53 88.07L294.74 85.3L297.94 83.48L301.5 83.88L304.23 84.99L307.9 87.82L305.5 89.05L310.52 89.56ZM246.75 80.47L245.4 81.64L251.41 80.88L255.16 82.15L258.22 80.87L260.68 81.69L262.89 84.16L264.25 83.12L262.33 80.55L264.71 80.18L267.39 80.58L270.41 81.59L272.11 84.04L272.95 85.81L277.48 87.05L282.35 88.24L282.06 89.34L277.63 89.54L279.35 90.51L278.44 91.43L273.55 91.04L268.91 90.36L265.77 90.51L260.7 91.36L252.69 91.8L249.05 91.98L247.59 90.79L243.91 90.11L241.51 90.39L238.18 88.4L239.98 88.13L244.15 87.7L247.95 87.82L251.48 87.38L246.25 86.79L240.49 86.99L236.66 86.94L235.23 86.02L241.49 85.01L237.33 85.05L232.61 84.39L234.88 82.51L236.76 81.51L243.99 79.98L246.75 80.47ZM272.85 79.72L270.47 81.37L266.26 79.62L267.18 79.26L270.8 79.16L272.85 79.72ZM348.88 80.51L349.12 81.21L346.25 81.13L343.34 81.08L340.39 81.42L339.61 81.26L336.63 79.93L336.75 79.03L338.05 78.86L344.23 79.13L348.88 80.51ZM321.28 80.37L323.41 81.94L325.9 79.92L332.75 78.89L337.38 81.48L336.98 83.12L342.32 82.4L344.87 81.4L350.86 82.67L354.58 83.86L354.93 84.96L359.95 84.39L362.76 85.99L369.28 86.98L371.63 87.99L374.18 90.34L369.23 91.51L375.59 93.15L379.87 93.7L383.75 96.01L388 96.18L387.16 97.94L382.42 100.85L379.1 99.78L374.85 97.37L371.36 97.68L371.02 99.12L373.86 100.58L377.52 101.73L378.64 102.4L380.39 104.88L379.46 106.69L376.06 106.01L369.29 104L373.1 106.16L375.91 107.68L376.35 108.55L369.03 107.55L363.24 106.09L359.96 104.87L360.91 104.16L356.88 102.87L352.95 101.66L352.99 102.38L345.18 102.78L342.9 101.92L344.68 100.07L349.75 100.03L355.31 99.71L354.41 98.81L355.35 97.56L358.84 95.12L358.1 94.01L357.06 93.15L352.92 91.93L347.45 91.07L349.18 90.44L346.32 88.88L343.94 88.74L341.82 87.88L340.37 88.62L335.48 88.94L325.65 88.38L319.94 87.65L315.56 87.27L313.31 86.39L316.14 85.24L312.3 85.23L311.45 82.69L313.52 80.45L316.3 79.42L323.27 78.75L321.28 80.37ZM284.04 78.65L287.26 79.18L292.07 78.86L292.78 79.59L290.26 80.79L294.34 81.87L293.86 84.13L289.43 85.11L286.83 84.9L284.96 83.94L278.25 82L278.3 81.2L283.82 81.51L280.84 79.87L284.04 78.65ZM942.73 80.24L938.64 80.25L933.1 79.97L932.63 79.84L935.19 78.85L938.57 78.62L942.4 79.58L942.73 80.24ZM303.37 81.34L300.47 83.22L297.39 83.12L295.71 80.92L295.75 79.67L297.16 78.61L299.84 77.92L305.47 78.01L310.62 78.62L306.59 80.85L303.37 81.34ZM229.76 84.79L222.65 86.04L221.23 84.94L214.99 83.61L215.9 82.79L218.02 80.71L220.36 79.06L217.72 77.53L226.85 77.13L230.7 77.65L237.6 77.79L240.22 78.52L243.12 79.58L239.73 80.21L233.11 81.97L229.76 83.73L229.76 84.79ZM961.98 75.54L958.85 76.53L954.54 76.31L949.52 75.32L950.17 74.5L955.2 74.88L961.98 75.54ZM302.25 75.8L300.78 76.77L296.86 76.59L293.58 75.93L295.02 74.8L298.9 74.13L301.26 75.01L302.25 75.8ZM946.73 74.34L944.61 76.2L934.66 76.13L930.18 76.73L924.83 75.09L926.28 73.37L929.84 72.9L936.97 73.01L946.73 74.34ZM289.05 71.43L291.11 72.6L291.2 73.88L289.97 75.75L285.52 76.01L282.61 75.61L282.67 74.14L278.24 74.33L278.07 72.4L280.98 72.47L285.04 71.62L288.84 71.76L289.05 71.43ZM262.83 72.73L263.89 73.63L266.29 73.21L269.12 73.32L269.6 74.55L267.95 75.74L258.81 76.13L252 77.21L247.89 77.27L247.55 76.45L253.16 75.34L240.96 75.64L237.18 75.19L240.87 72.74L243.41 72.04L251.01 72.89L255.8 74.37L260.52 74.56L256.66 72.16L259.13 71.25L261.92 71.54L262.83 72.73ZM710.35 86.49L708.75 86.71L699.93 86.39L699.21 85.27L694.33 84.6L693.93 83.24L696.69 82.7L696.6 81.34L701.95 79.19L699.47 78.89L705.94 76.69L705.21 75.55L711.25 74.22L720.16 72.61L729.15 72.14L733.77 71.21L739.02 70.88L740.9 71.87L739.09 72.65L729.52 73.9L721.28 75.1L712.89 77.48L708.86 79.93L704.63 82.35L705.18 84.43L710.35 86.49ZM299.35 70.48L302.35 71.29L307.67 71.29L310 72.11L309.38 73.05L312.48 73.62L314.19 74.22L317.84 74.33L321.78 74.54L326.07 73.99L331.57 73.78L335.95 73.96L338.84 74.9L339.45 75.94L337.76 76.61L333.74 77.15L330.28 76.84L322.54 77.23L316.99 77.28L312.64 76.97L305.46 76.16L304.53 74.78L304.2 73.53L301.49 72.44L295.9 72.13L292.77 71.35L293.79 70.32L299.35 70.48ZM241.26 69.11L240.89 71.04L238.81 71.91L236.29 72.03L231.27 73.11L226.95 73.49L223.29 72.95L223.29 72.95L227.87 71.07L233.42 69.44L237.56 69.48L241.26 69.11ZM843.82 70.79L844.55 72.03L847.02 71.42L854.91 71.46L861 72.68L863.16 73.62L862.49 74.93L859.5 75.67L852.41 77.06L850.38 77.81L853.73 78.16L857.72 78.79L860.15 78.32L861.53 79.93L862.72 79.28L867.03 78.88L875.7 79.29L876.35 80.47L887.64 80.84L887.8 78.92L893.53 79.36L897.84 79.35L902.2 80.67L903.44 82.28L901.84 83.33L905.23 85.31L909.48 86.32L912.08 83.69L916.42 84.82L921.02 84.15L926.24 84.92L928.23 84.21L932.65 84.57L930.7 82.24L934.26 81.15L958.65 82.78L960.95 84.27L968.02 86.19L978.92 85.71L984.29 86.12L986.54 87.16L986.21 89L989.54 89.71L993.15 89.2L997.94 89.13L1003.04 89.63L1008.16 89.35L1012.86 91.58L1016.21 90.78L1014.02 89.17L1015.22 88.06L1023.84 88.76L1029.46 88.61L1037.22 89.81L1041 90.9L1041 100.9L1040.98 100.91L1037.51 102.02L1034.01 101.83L1036.45 103.17L1038.05 105.24L1039.3 105.91L1039.61 106.95L1038.92 107.62L1033.88 107.07L1026.34 108.96L1023.94 109.25L1019.81 111.02L1015.89 112.56L1014.89 113.7L1011.03 111.96L1004 113.93L1002.77 113L1000.17 114.07L996.56 113.73L995.69 115.38L992.45 117.81L992.54 118.82L995.62 119.39L995.26 123.04L992.75 123.13L991.59 125.23L992.72 126.31L988 127.6L987.06 130.46L983.03 131.07L982.22 133.62L978.33 135.96L977.33 134.23L976.18 130.57L974.67 124.99L975.97 121.51L978.25 120.01L978.39 118.84L982.58 118.28L987.41 115.12L992.05 112.54L996.91 110.54L999.08 107L995.8 107.21L994.18 109.28L987.33 112.03L985.12 108.95L978.15 109.8L971.39 114.01L973.62 115.55L967.59 116.2L963.42 116.46L963.61 114.64L959.42 114.26L956.07 115.5L947.82 115.07L938.93 115.81L930.19 120.71L919.84 126.63L924.09 126.94L925.42 128.52L928.04 129.07L929.77 127.82L932.73 127.98L936.63 130.74L936.72 132.88L934.61 135.39L934.39 138.39L933.17 142.4L929.1 146.03L928.19 147.77L924.53 150.69L920.89 153.59L919.15 155.07L915.55 156.54L913.85 156.58L912.15 155.36L908.53 157.19L908.11 158.03L907.08 157.88L905.91 158.73L905.1 159.58L905.2 161.38L903.81 161.94L903.33 162.38L902.31 163.12L900.51 163.54L899.34 164.21L899.26 165.3L898.94 165.57L900.01 165.98L901.54 167.08L903.87 170.04L904.54 171.67L904.56 174.56L903.55 175.94L901.1 176.42L898.94 177.47L896.51 177.68L896.21 176.31L896.71 174.43L895.52 171.82L897.52 171.4L895.67 169.25L894.36 168.77L894.03 169.24L893.24 169.45L893.15 168.98L892.45 168.75L891.72 168.35L892.46 167.24L893.1 166.95L892.86 166.49L893.54 165.14L893.37 164.73L891.79 164.45L890.52 163.78L886.74 164.51L884.76 165.68L881.85 166.37L883.28 165.2L882.72 164.23L884.86 162.54L883.43 161.22L881.08 162.11L878.03 163.86L876.36 165.48L873.72 165.6L872.34 166.77L873.76 168.47L875.97 168.88L876.06 170L878.2 170.74L881.22 168.95L883.62 169.92L885.37 169.99L885.8 171.3L881.98 172.01L880.72 173.36L878.09 174.62L876.71 176.38L879.61 177.76L880.68 180.22L882.32 182.52L884.15 184.45L884.11 186.32L882.41 187L883.06 188.34L884.65 189.12L884.23 191.16L883.55 193.15L882.04 193.38L880.07 196.1L877.88 199.39L875.37 202.39L871.66 204.7L867.9 206.81L864.86 207.1L863.21 208.22L862.28 207.4L860.75 208.65L856.98 209.91L854.12 210.29L853.2 212.94L851.7 213.09L850.99 211.27L851.63 210.3L848.01 209.49L846.74 209.9L843.13 212.05L840.88 214.42L840.29 216.16L842.35 218.81L844.88 222.09L847.33 223.64L848.97 225.66L850.21 230.3L849.84 234.72L847.59 236.37L844.5 237.99L842.29 240.08L838.93 242.41L837.95 240.8L838.71 239.1L836.7 237.68L834.44 237.31L833.34 236L831.98 233.41L829.56 232.26L827.25 232.31L827.64 230.33L825.26 230.35L825.05 233.11L823.59 236.78L822.71 238.99L822.9 240.81L824.66 240.89L825.76 243.18L826.24 245.35L827.75 246.79L829.38 247.08L830.78 248.38L831.4 248.62L833 250.13L834.13 251.81L834.28 253.5L834 254.65L834.26 255.51L834.46 256.99L835.41 257.69L836.47 259.91L836.42 260.75L834.5 260.92L831.95 259.06L828.75 257.07L828.44 255.79L826.88 254.11L826.51 252.03L825.53 250.67L825.83 248.84L825.23 247.77L824.16 246.81L823.7 245.57L822.27 244.15L820.96 242.96L820.52 244.44L820.01 243.04L820.3 241.48L821.09 239.07L820.83 237.21L821.66 235.28L820.76 233.8L820.98 231.06L819.88 229.76L819 226.76L818.51 223.59L817.34 221.51L815.57 222.77L812.5 224.56L810.98 224.33L809.31 223.74L810.24 220.63L809.68 218.28L807.56 215.39L807.89 214.48L806.31 214.16L804.4 212.12L803.62 210.81L803.47 209.53L802.95 208.32L801.83 206.86L799.34 206.76L799.59 207.79L798.74 209.19L797.59 208.68L797.2 209.14L796.43 208.86L795.39 208.64L795 209.56L793.16 209.52L789.83 210.05L789.99 211.93L788.55 213.42L784.66 215.11L781.64 218.06L779.61 219.64L776.92 221.29L776.92 222.44L775.57 223.06L773.14 223.96L771.88 224.09L771.07 226.01L771.63 229.27L771.77 231.35L770.63 233.74L770.62 238L769.22 238.12L767.99 240.04L768.81 240.87L766.35 241.58L765.44 243.29L764.36 244.01L761.8 241.66L760.55 238.15L759.52 235.62L758.57 234.43L757.14 232.02L756.47 228.88L756 227.31L753.54 223.86L752.42 219L751.62 215.79L751.63 212.75L751.1 210.4L747.17 211.9L745.27 211.6L741.74 208.56L743.04 207.65L742.24 206.66L739.08 204.53L737.1 203.9L736.29 202.09L734.21 200.18L729.23 200.65L724.85 200.7L721.04 201.05L715.96 200.3L713.02 199.72L709.97 199.39L708.82 196.32L707.53 195.87L705.45 196.32L702.73 197.53L699.43 196.7L696.71 194.77L694.11 194.06L692.3 191.68L690.31 188.33L688.86 188.74L687.14 187.9L686.13 188.88L684.53 188.76L685.09 189.87L684.85 190.44L685.72 192.33L686.78 194.5L688.11 195.07L688.57 195.95L690.41 197.01L690.58 198.04L690.31 198.88L690.65 199.72L691.42 200.43L691.78 201.25L692.19 201.87L692.01 200.04L692.74 198.72L693.47 198.45L694.29 199.24L694.34 200.71L693.75 202.18L694.26 203.14L694.75 203.02L694.85 203.71L696.96 203.31L699.19 203.38L700.82 203.45L702.67 201.76L704.69 200.15L706.39 198.6L707.18 197.75L707.51 197.96L707.26 199L706.9 199.46L707.27 201.44L708.48 203.15L709.99 204.06L711.97 204.39L713.57 204.85L714.79 206.29L715.52 207.12L716.48 207.44L716.48 208L715.49 209.5L715.06 210.2L713.92 211L712.92 212.72L711.69 212.59L711.13 213.19L710.7 214.46L711.03 216.14L710.78 216.45L709.53 216.44L707.85 217.38L707.58 218.6L706.97 219.13L705.29 219.11L704.23 219.74L704.24 220.76L702.94 221.45L701.45 221.22L699.64 222.06L698.39 222.21L696.44 222.88L695.92 223.99L695.85 224.85L693.17 225.91L688.85 227.08L686.43 228.85L685.25 228.99L684.44 228.84L682.86 229.88L681.14 230.37L678.87 230.5L678.19 230.64L677.6 231.3L676.89 231.49L676.47 232.12L675.14 232.07L674.27 232.41L672.4 232.28L671.7 230.82L671.78 229.44L671.34 228.7L670.81 226.85L670.03 225.81L670.57 225.69L670.3 224.55L670.62 224.06L670.5 222.97L670.15 221.9L669.34 221.14L669.13 220.14L667.74 219.24L666.3 217.13L665.54 215.09L663.67 213.36L662.46 212.95L660.68 210.56L660.36 208.81L660.48 207.32L658.93 204.54L657.66 203.56L656.21 203.04L655.32 201.61L655.47 201.04L654.72 199.74L653.93 199.18L652.87 197.31L651.23 195.28L649.85 193.56L648.51 193.57L648.93 192.2L649.05 191.32L649.38 190.31L649.29 189.95L648.53 190.96L647.95 192.86L647.22 194.16L646.59 194.6L645.69 193.79L644.47 192.67L642.54 189.07L642.27 189.3L643.38 191.95L645.04 194.47L647.08 198.38L648.08 199.75L648.95 201.16L651.37 203.94L650.83 204.38L650.92 206.01L654.06 208.27L654.54 208.78L655.41 211.24L654.82 211.7L655.21 214.28L656.2 217.28L657.23 217.9L658.71 218.82L660.27 221.73L661.02 224.03L662.5 225.26L666.18 227.63L667.68 229.06L669.15 230.51L669.99 231.37L671.32 232.12L671.96 232.9L671.87 233.94L670.33 234.54L671.49 235.23L672.37 235.69L672.9 236.73L674.12 237.78L675.46 237.79L678 237.15L680.94 236.85L683.32 236.07L684.66 235.91L685.62 235.45L687.16 235.36L688.02 235.31L689.27 234.94L690.7 234.68L691.98 233.83L693 233.82L693.06 234.51L692.81 235.97L692.82 237.29L692.25 238.2L691.49 240.91L690.19 243.71L688.52 246.92L686.21 250.6L683.9 253.41L680.73 256.83L678.02 258.86L673.98 261.36L671.47 263.27L668.51 266.31L667.89 267.63L667.28 268.22L665.39 269.23L664.72 270.27L663.71 270.46L663.33 272.23L662.46 273.24L661.93 274.91L660.85 275.74L659.6 278.83L659.76 280.25L661.49 281.17L661.57 281.82L660.83 283.34L660.98 284.1L660.8 285.3L661.75 286.87L662.86 289.35L663.86 289.9L664.29 291.02L664.18 293.52L664.51 295.72L664.62 299.65L665.09 300.88L664.29 302.67L663.24 304.41L661.52 305.97L659.05 306.92L656.01 308.14L652.96 310.84L651.92 311.29L650.04 313.08L648.92 313.66L648.7 315.45L649.98 317.35L650.51 318.82L650.54 319.57L651.02 319.45L650.94 321.91L650.5 323.07L651.14 323.5L650.74 324.55L649.61 325.44L647.38 326.29L644.14 327.65L642.95 328.58L643.18 329.63L643.87 329.8L643.64 331.12L642.97 332.95L642.65 335.04L641.95 336.17L640.11 337.44L639.58 337.8L638.43 339.07L637.68 340.36L636.15 342.16L633.1 344.75L631.19 346.26L629.15 347.4L626.33 348.37L624.96 348.5L624.61 349.2L622.97 348.83L621.63 349.31L618.7 348.82L617.07 349.13L615.95 349L613.17 349.99L610.86 350.39L609.19 351.34L607.96 351.4L606.82 350.5L605.91 350.46L604.75 349.33L604.62 349.68L604.26 349.01L604.28 347.54L603.4 345.85L604.27 345.4L604.2 343.47L602.43 341.12L601.07 339L601.07 338.99L599.13 335.73L597.13 333.83L596.07 332L595.47 329.55L594.81 327.74L593.9 323.87L593.84 320.87L593.5 319.5L592.45 318.46L591.05 316.39L589.63 313.38L589.04 311.8L586.85 309.35L586.68 307.43L586.43 305.85L586.8 303.64L587.73 301.34L587.87 300.27L588.75 298L589.39 296.98L590.94 295.33L591.81 294.22L592.09 292.36L591.95 290.94L591.15 290.04L590.43 288.51L589.76 287.01L589.91 286.49L590.74 285.49L589.92 283.07L589.37 281.39L588.01 279.8L588.27 279.31L587.89 278.53L587.17 276.65L584.95 273.99L582.18 271.45L580.39 269.38L578.75 266.79L578.84 265.96L579.43 265.15L580.09 263.33L580.63 261.46L580.13 261.09L581.05 258.27L581.45 256.29L580.39 254.63L579.16 254.2L578.61 253.08L577.92 252.72L577.95 252.02L575.15 252.93L574.12 252.79L573.08 253.36L570.93 253.3L569.48 251.73L568.59 249.91L566.68 248.26L564.65 248.29L562.27 248.29L560.04 248.58L557.86 249.12L553.63 250.59L552.13 251.45L549.7 252.18L547.29 251.46L546.06 251.49L544.18 251L542.45 251.03L539.25 251.47L537.37 252.19L534.7 253.11L534.18 253.04L533.47 253.07L530.69 251.87L528.23 249.96L525.93 248.59L524.12 246.97L523.39 246.78L521.44 245.77L520.04 244.43L519.57 243.51L519.23 241.65L518.05 240.17L517 239.19L516.31 238.86L515.63 238.36L515.33 237.25L514.93 236.7L514.15 236.29L512.71 235.24L511.57 235.07L510.95 234.37L510.97 233.98L510.14 233.45L509.97 232.91L509.53 230.99L509.87 229.88L508.76 227.92L507.41 227.03L508.6 226.55L509.91 224.79L510.55 223.5L510.32 222.15L511.07 220.91L511.4 218.55L511.11 216.07L510.78 214.82L511.05 213.57L510.35 212.37L508.93 211.29L509.04 210.23L509.17 209.07L510.21 208.38L511.09 207.07L510.92 206.23L511.85 204.45L513.35 202.86L514.26 202.45L514.97 200.99L515.04 199.65L516.01 198.1L517.81 197.19L519.52 194.62L520.93 193.62L523.44 193.35L525.57 191.63L526.92 190.96L529.17 188.87L528.5 185.74L529.53 183.58L529.89 182.26L531.62 180.57L534.33 179.42L536.34 178.38L538.14 175.78L538.99 174.24L540.98 174.25L542.6 175.32L545.17 175.15L547.97 175.7L549.14 175.73L551.74 174.36L554.66 173.92L556.36 172.88L558.96 172.12L563.54 171.67L568 171.47L569.36 171.84L571.91 170.85L574.79 170.83L575.89 171.42L577.74 171.26L580.68 170.25L582.57 170.55L582.49 171.82L584.78 170.9L584.97 171.38L583.62 172.61L583.6 173.77L584.54 174.4L584.18 176.57L582.4 177.83L582.92 179.2L584.31 179.24L584.99 180.43L586.02 180.83L589.19 181.69L590.32 181.47L592.58 181.89L596.16 183.01L597.43 185.25L599.85 185.73L603.66 186.78L606.53 188.03L607.85 187.38L609.14 186.23L608.51 184.3L609.36 183.08L611.31 181.91L613.17 181.56L616.82 182.08L617.74 183.2L618.74 183.21L619.6 183.64L622.29 183.93L622.95 184.76L626.54 184.72L629.14 185.38L631.82 186.13L633.07 186.52L635.15 185.72L636.26 185L638.64 184.79L640.56 185.11L641.29 186.36L641.92 185.54L644.08 186.13L646.19 186.27L647.52 185.64L648.3 184.81L648.12 184.67L648.83 183.5L649.38 181.6L649.77 180.97L649.84 180.94L650.8 178.9L652.15 177.13L652.2 177.04L651.94 175.12L652.6 174.09L651.61 172.95L652.63 172.01L650.99 172.22L648.73 171.64L646.87 173.09L642.78 173.37L640.59 172.02L637.68 171.94L637.06 172.98L635.19 173.28L632.58 171.94L629.63 171.99L628.03 169.49L626.06 168.1L627.37 166.15L625.66 164.95L628.66 162.55L632.81 162.45L633.95 160.54L639.09 160.87L642.34 159.24L645.49 158.53L649.95 158.48L654.67 160.25L658.54 161.22L661.68 160.83L664.01 161.06L667.2 159.75L667.6 158.67L666.92 156.96L665.36 156.04L663.87 155.75L662.88 154.98L659.44 152.86L656.36 151.91L654.02 150.44L655.99 150.03L658.23 147.94L656.72 146.94L660.7 145.92L660.63 145.37L658.2 145.77L656.05 145.97L654.25 146.79L651.72 146.92L649.4 147.85L649.56 149.42L650.88 150.02L653.63 149.87L653.1 150.77L650.15 151.2L646.48 152.65L644.98 152.14L645.58 150.96L642.63 150.23L643.1 149.75L645.69 148.91L644.91 148.34L640.71 147.7L640.52 146.77L638.02 147.08L637.02 148.46L634.93 150.31L634.99 150.96L633.68 151.5L632.86 151.27L632.11 154.29L630.71 155.33L629.72 157.13L630.59 158.56L630.91 159.53L633.27 160.34L632.78 160.95L629.57 161.09L628.42 161.87L626.17 163.22L625.32 162.05L625.35 161.53L623.71 161.46L622.3 161.22L619.03 161.88L620.9 163.29L619.53 163.7L618.03 163.7L616.6 162.41L616.09 162.96L616.69 164.46L618.05 165.63L617.03 166.18L618.53 167.34L619.87 168.07L619.91 169.49L617.41 168.82L618.21 170.1L616.49 170.36L617.52 172.58L615.72 172.61L613.51 171.52L612.5 169.51L612.02 167.84L610.97 166.69L609.59 165.26L609.41 164.54L608.95 164.37L608.89 163.81L607.4 162.97L607.16 161.77L607.39 160.06L607.76 159.28L607.3 158.89L606.74 158.69L605.98 157.87L604.82 157.37L602.28 156.45L600.71 155.54L598.24 154.8L595.97 152.95L596.52 152.76L595.28 151.71L595.23 150.86L593.5 150.46L592.67 151.55L591.87 150.71L591.93 149.83L592.03 149.79L592.63 149.57L590.48 149.2L588.29 150.09L588.44 151.34L588.11 152.05L588.99 153.33L591.52 154.59L592.88 156.67L595.89 158.69L598 158.68L598.66 159.23L597.9 159.73L600.32 160.64L602.3 161.4L604.62 162.71L604.9 163.18L604.39 164.07L602.89 162.9L600.55 162.49L599.41 164.11L601.36 165.04L601.04 166.35L599.91 166.5L598.47 168.66L597.35 168.85L597.36 168.08L597.91 166.74L598.5 166.2L597.44 164.74L596.62 163.48L595.5 163.17L594.7 162.08L592.96 161.63L591.8 160.62L589.8 160.45L587.69 159.32L585.22 157.69L583.38 156.24L582.54 153.76L581.2 153.47L579 152.64L577.76 152.98L576.2 154.14L575.08 154.33L572.63 155.75L567.3 155.07L563.37 155.88L563.06 157.39L563.21 158.85L560.65 160.52L557.19 161.05L556.95 161.9L555.29 163.29L554.25 165.33L555.3 166.77L553.74 167.89L553.15 169.52L551.12 170.02L549.2 171.95L545.78 171.99L543.2 171.94L541.51 172.82L540.48 173.77L539.16 173.56L538.16 172.72L537.4 171.27L534.88 170.88L533.79 171.54L532.37 171.18L530.97 171.46L531.39 169.49L531.13 167.95L529.92 167.72L529.28 166.77L529.49 165.13L530.57 164.21L530.76 163.2L531.32 161.69L531.26 160.63L530.72 159.73L530.61 158.88L530.74 157.09L529.64 156L533.46 154.19L536.76 154.64L540.39 154.63L543.26 155.06L545.5 154.93L549.87 155.01L551.26 153.5L551.78 148.5L548.99 145.87L547 144.6L542.87 143.63L542.6 141.8L546.1 141.26L550.64 141.9L549.78 139.06L552.33 140.14L558.61 138.18L559.43 136.12L561.79 135.62L563.95 135.12L565.34 134.43L567.71 130.74L571.4 129.69L573.64 129.76L574.17 129.23L576.43 129.09L576.93 129.64L578.76 128.41L578.14 127.47L578.02 126.04L576.92 124.65L576.84 122.08L577.29 121.41L578.07 120.65L580.45 120.5L581.39 119.81L583.57 119.1L583.47 120.39L582.68 121.21L583 121.91L584.46 122.29L583.8 123.24L583 122.96L581.06 124.77L581.79 125.99L581.84 126.96L584.57 127.55L584.54 128.44L587.28 127.97L588.8 127.28L591.85 128.27L593.12 129.07L594.97 128.33L599.18 127.17L602.58 126.32L605.28 126.75L605.48 127.36L608.08 127.39L608.7 126.29L612.42 125.47L611.85 123.36L611.94 121.47L613.27 119.9L615.82 119.04L617.96 120.91L620.13 120.87L620.64 118.94L620.96 117.46L619.97 117.77L618.25 116.88L618.02 115.44L621.43 114.74L624.83 114.38L627.76 114.79L630.55 114.72L633.62 113.33L630.79 112.14L625.89 112.34L621.14 113.26L616.75 113.79L615.19 112.42L612.57 111.59L613.17 109.12L611.86 106.86L613.15 105.39L615.6 103.82L621.77 101.1L623.57 100.57L623.29 99.51L619.54 98.32L614.89 99.03L612.28 100.78L612.7 102.32L608.4 104.34L603.19 106.5L601.22 110.03L603.15 111.8L605.73 113.19L603.25 116.03L600.44 116.61L599.41 120.83L597.88 123.18L594.6 122.94L593.07 124.93L589.95 125.04L589.09 122.67L586.83 119.82L584.77 116.27L582.96 114.73L577.63 117.63L574.03 118.22L570.3 116.94L569.33 114.25L568.48 108.45L570.96 106.84L578.09 104.73L583.42 102.14L588.37 98.64L594.86 93.8L599.38 91.91L606.8 88.76L612.72 87.66L617.16 87.79L621.28 85.71L626.2 85.82L631.05 85.32L639.49 87.16L636.01 87.83L638.97 89.41L641.76 88.54L646.19 90.05L653.59 90.65L663.79 93.49L665.86 94.68L666.04 96.35L663.04 97.67L658.63 98.34L646.58 96.43L644.6 96.75L649 98.59L649.35 102.32L652.82 103.09L654.93 103.74L655.28 102.52L653.6 101.4L655.38 100.49L661.9 102.05L664.18 101.44L662.36 99.6L668.65 97.14L671.14 97.29L673.66 98.17L675.24 96.44L672.99 94.95L674.31 93.44L672.32 91.89L679.88 92.69L681.42 94.1L678 94.41L678.02 95.8L680.14 96.66L684.31 96.12L684.97 94.52L690.61 93.32L700.04 91.17L702.07 91.29L699.41 92.81L702.76 93.08L704.7 92.22L709.76 92.15L713.77 91.11L716.84 92.62L719.91 90.96L717.08 89.5L718.49 88.68L726.46 89.44L730.2 90.22L739.98 93.09L741.79 91.77L739.04 90.45L738.97 89.92L735.71 89.67L736.6 88.48L735.16 86.52L735.08 85.72L740.06 83.44L741.83 81.16L743.84 80.67L750.99 81.33L751.55 82.73L748.99 84.76L750.67 85.56L751.54 87.32L750.92 90.76L753.9 92.3L752.74 93.97L747.46 97.54L750.54 97.91L751.62 97L754.59 96.36L755.3 95.12L757.64 93.92L756.07 92.49L757.33 90.84L754.37 90.63L753.73 89.23L755.88 86.71L752.37 84.67L757.21 82.98L756.58 81.19L757.93 81.13L759.35 82.53L758.28 84.95L761.17 85.41L759.94 83.6L764.46 82.61L770.06 82.48L775.05 83.91L772.65 81.82L772.38 79.14L777.08 78.64L783.57 78.75L789.42 78.42L787.23 77.11L790.35 75.46L793.45 75.39L798.7 74.14L805.83 73.81L806.73 73.12L813.82 72.89L816.03 73.45L822.09 72.12L827.05 72.16L827.8 71.08L830.38 70.01L836.75 68.98L841.38 69.79L837.7 70.41L843.82 70.79ZM687.6 160.38L688.97 162.16L690.23 162.28L691.06 162.96L688.84 163.16L688.37 165.11L687.9 165.99L686.91 166.57L686.98 167.82L687.84 169.67L690.4 170.19L692.27 171.45L696.11 171.88L700.33 171.22L700.59 170.63L700.09 168.86L700.48 166.23L698.37 165.38L699.07 163.66L697.27 163.52L697.87 161.4L700.42 162.02L702.79 161.21L700.82 159.71L700.05 158.27L697.88 158.91L697.6 160.75L696.76 159.12L696.6 158.51L697.27 157.47L696.75 156.59L693.62 155.74L692.41 153.48L690.92 152.85L690.83 152.03L693.45 152.27L693.56 150.43L695.85 150.02L698.21 150.4L698.7 147.95L698.22 146.4L695.51 146.52L693.22 145.91L690.09 147.01L687.57 147.54L686.34 149.03L683.72 149.44L681.04 152.03L683.5 154.41L683.23 156.1L686.18 159.06L687.6 160.38ZM301.63 69.42L300.4 69.5L295.34 69.34L294.62 68.64L300.06 68.67L301.95 69.14L301.63 69.42ZM257.5 68.98L252.46 69.7L248.46 68.89L250.64 68.09L254.59 67.84L258.39 68.23L257.5 68.98ZM621.76 68.59L615.72 69.61L610.96 69.03L612.82 68.38L611.19 67.58L616.79 67.08L617.86 68.02L621.76 68.59ZM258.91 66.71L255.62 67.2L251.14 67.2L251.18 66.84L253.95 66.09L255.4 66.2L258.91 66.71ZM296.26 68.08L292.26 68.6L290.06 68.01L288.91 67.07L288.69 66.03L292.19 66.13L293.76 66.3L296.99 67.17L296.26 68.08ZM284.84 67.4L285.89 68.45L281.48 68.17L277.04 67.36L271.02 67.27L273.63 66.52L270.37 65.91L270.17 64.95L275.47 65.29L282.77 66.21L284.84 67.4ZM838.7 67.45L823.48 68.42L828.42 65.12L830.63 64.84L832.66 65L839.51 66.43L838.7 67.45ZM604.28 63.95L613.17 65.82L606.37 66.81L604.87 68.66L602.5 69.13L601.22 71.21L597.97 71.31L592.16 69.78L594.61 68.88L590.56 68.16L585.3 66.04L583.2 64.07L590.56 63.17L592.04 64.05L595.89 64.02L596.91 63.16L600.88 63.07L604.28 63.95ZM623.71 62.18L629 63.06L625 64.41L617.17 64.71L609.2 64.29L608.72 63.6L604.85 63.55L601.89 62.4L610.23 61.7L614.15 62.3L616.88 61.55L623.71 62.18ZM693.07 61.83L689.44 62.16L687.01 62.35L686.64 62.76L683.48 63.17L680.56 62.58L682.1 61.8L676.09 61.72L681.36 61.26L685.46 61.23L686.01 61.91L687.56 61.31L690.11 60.89L694.11 61.44L693.07 61.83ZM824.84 66.01L818.95 66.32L811.43 65.6L806.94 64.64L804.87 62.84L801.19 62.34L808.2 60.63L814.04 60.06L819.29 61.33L825.5 63.75L824.84 66.01ZM320.05 64.05L323.3 64.86L319.59 65.61L314.6 67.5L309.83 67.68L304.23 67.36L301.33 66.34L301.37 65.42L303.51 64.76L298.57 64.78L295.59 63.94L293.88 62.8L295.76 61.69L297.63 60.92L300.39 60.75L299.21 60.17L305.49 60.04L308.94 61.38L313.49 61.92L317.91 62.4L320.05 64.05ZM370.05 55.4L377.27 55.6L383.06 55.92L388 56.6L387.89 57.27L381.3 58.36L374.77 58.87L372.32 59.43L378.2 59.42L371.83 60.94L367.43 61.65L362.81 63.7L357.24 64.12L355.52 64.63L347.35 64.9L351.07 65.21L349.2 65.66L351.44 66.9L348.87 67.76L344.7 68.47L343.42 69.45L339.65 70.2L340.03 70.77L344.64 70.67L344.7 71.29L337.48 72.79L330.43 72.1L322.5 72.49L318.48 72.19L313.38 72.05L313.04 70.85L318.03 70.28L316.7 68.47L318.34 68.29L325.56 69.38L321.88 67.77L317.5 67.29L319.69 66.32L324.48 65.72L325.24 64.84L321.43 63.86L320.28 62.57L327.66 62.68L329.8 62.95L334.01 62.03L327.93 61.74L318.48 61.9L313.71 61.05L311.46 60.04L308.31 59.3L307.72 58.45L311.73 57.97L314.88 57.89L320.18 57.48L324.15 56.54L327.5 56.67L330.41 57.38L332.47 56.02L336.03 55.62L340.87 55.34L349.13 55.24L350.56 55.51L358.35 55.08L364.2 55.24L370.05 55.4ZM481.83 54.37L498.72 56.36L493.73 57.32L483.4 57.43L468.87 57.68L470.23 58.13L479.79 57.85L487.92 58.71L493.16 57.95L495.41 58.85L492.44 60.31L499.32 59.37L512.43 58.4L520.52 58.89L522.04 59.96L511.03 61.74L509.5 62.32L500.88 62.76L507.13 62.88L503.97 64.71L501.8 66.33L501.88 69.13L505.12 70.77L500.91 70.87L496.47 71.66L501.45 72.99L502.08 75.13L499.2 75.36L502.69 77.52L496.7 77.7L499.83 78.72L498.94 79.6L495.14 79.99L491.37 80L494.75 81.7L494.79 82.82L489.45 81.78L488.06 82.45L491.7 83.08L495.24 84.61L496.27 86.63L491.45 87.12L489.37 86.15L486.03 84.71L486.96 86.41L483.82 87.73L490.94 87.84L494.66 87.98L487.42 90.16L480.08 92.14L472.18 93.01L469.2 93.02L466.41 93.98L462.65 96.63L456.85 98.39L454.98 98.5L451.39 99.11L447.51 99.7L445.19 101.25L445.16 103.01L443.79 104.66L439.39 106.67L440.48 108.63L439.26 110.7L437.88 113.15L434.07 113.31L430.09 111.26L424.69 111.25L422.07 109.87L420.27 107.42L415.59 104.3L414.22 102.66L413.85 100.41L410.11 98.09L411.09 96.24L409.28 95.36L411.95 92.42L416.02 91.49L417.08 90.44L417.65 88.48L414.56 89.37L413.09 89.74L410.67 90.1L407.35 89.28L407.17 87.57L408.23 86.24L410.74 86.2L416.25 86.87L411.6 85.28L409.19 84.42L406.5 84.77L404.25 84.15L407.26 81.81L405.62 80.87L403.48 79.14L400.23 76.48L396.79 75.5L396.82 74.45L389.57 72.98L383.84 72.8L376.63 72.9L370.04 73.09L366.9 72.29L362.21 70.71L369.3 69.92L374.74 69.79L363.18 69.13L357.1 68.11L357.47 67.13L367.69 65.93L377.58 64.72L378.63 63.81L371.34 62.91L373.69 61.91L383.04 60.15L386.97 59.88L385.84 58.76L392.24 58.1L400.54 57.7L408.84 57.68L411.78 58.46L418.95 57.08L425.39 58.02L429.18 58.22L434.79 59.03L428.37 57.68L428.74 56.6L437.8 55.1L447.28 55.22L450.72 54.29L460.26 54.05L481.83 54.37Z"/>
+ <g class="routes" fill="none" stroke="#585960" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"><polyline pathLength="1" points="330.90,163.70 267,121 220,121"/><polyline pathLength="1" points="554.68,134.71 487,64 477,64"/><polyline pathLength="1" points="616.56,168.62 668,85 681,85"/><polyline pathLength="1" points="346.29,218.57 254,218 210,218"/><polyline pathLength="1" points="350.93,248.34 282,334 262,334"/><polyline pathLength="1" points="650.04,267.51 572,350 572,365"/><polyline pathLength="1" points="822.16,216.81 878,315 909,315"/><polyline pathLength="1" points="835.31,260.61 788,360 788,384"/><polyline pathLength="1" points="879.40,188.02 910,175 926,175"/></g>
+ <g class="pins"><g class="pin pin-0" transform="translate(330.90 163.70)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-1" transform="translate(318.40 158.88)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-2" transform="translate(554.68 134.71)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-3" transform="translate(538.29 126.40)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-4" transform="translate(616.56 168.62)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-5" transform="translate(346.29 218.57)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-6" transform="translate(350.93 248.34)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-7" transform="translate(650.04 267.51)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-8" transform="translate(822.16 216.81)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-9" transform="translate(835.31 260.61)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-10" transform="translate(881.20 188.535) rotate(16)"><rect x="-10.35" y="-6.25" width="20.7" height="12.5" rx="6.25" stroke="#111118" stroke-width="1.1" fill="#ffed00"/><circle cx="-4.1" r="2.5" fill="#141415"/><circle cx="4.1" r="2.5" fill="#141415"/></g><g class="pin pin-11" transform="translate(824.24 188.88)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g><g class="pin pin-12" transform="translate(836.07 203.46)"><circle r="6.25" fill="#ffed00"/><circle fill="#141415" r="2.9"/></g></g>
+ <g class="small-names"><text x="194" y="128" text-anchor="end">美国</text><text x="463" y="73" text-anchor="end">英国</text><text x="700" y="92" text-anchor="start">希腊</text><text x="186" y="231" text-anchor="end">牙买加</text><text x="250" y="351" text-anchor="end">哥伦比亚</text><text x="568" y="410" text-anchor="middle">肯尼亚</text><text x="910" y="329" text-anchor="start">泰国</text><text x="803" y="420" text-anchor="middle">新加坡</text><text x="951" y="182" text-anchor="start">中国</text></g></svg>
+ <dl class="key"><div class="spot us" style="--x:0.0000%;--y:17.8723%"><dt>美国</dt><dd><time>2015–2019</time><span>OSU金融本科</span></dd><dd><time>2019–2020</time><span>芝加哥<i>·</i>德勤科技咨询</span></dd></div><div class="spot uk" style="--x:25.5000%;--y:-1.7021%"><dt>英国</dt><dd><time>2021–2022</time><span>LSE社会人类学硕士</span></dd><dd><time>2022</time><span>北爱尔兰马场义工</span></dd></div><div class="spot gr" style="--x:57.7500%;--y:3.6170%"><dt>希腊<time>2022</time></dt><dd><span>伯罗奔尼撒生态农场义工</span></dd></div><div class="spot jm" style="--x:2.5000%;--y:41.7021%"><dt>牙买加<time>2018</time></dt><dd><span>社区经济发展志愿项目</span></dd></div><div class="spot co" style="--x:6.3333%;--y:66.3830%"><dt>哥伦比亚<time>2017</time></dt><dd><span>非营利机构项目经理实习</span></dd></div><div class="spot ke" style="--x:39.8333%;--y:80.0000%"><dt>肯尼亚<time>2019</time></dt><dd><span>野生动物保护志愿项目</span></dd></div><div class="spot th" style="--x:76.8333%;--y:60.8511%"><dt>泰国<time>2016</time></dt><dd><span>泰北山村公益项目</span></dd></div><div class="spot sg" style="--x:63.1667%;--y:84.4681%"><dt>新加坡<time>2009–2014</time></dt><dd><span>初中与高中求学</span></dd></div><div class="spot cn" style="--x:77.8333%;--y:18.2979%"><dt>中国</dt><dd><time>2026</time><span>杭州<i>·</i>AI硬件产品统筹</span></dd><dd><time>2025</time><span>川西格聂<i>·</i>与牧民设计旅游线路</span></dd><dd><time>2024</time><span>宁波芦浦村<i>·</i>文旅运营规划</span></dd><dd><time>2023</time><span>云南普者黑<i>·</i>跨民族音乐会</span></dd></div></dl></div>
+<section class="schools" id="education" aria-labelledby="edu-title"><h2 class="sr" id="edu-title">教育背景</h2><div class="school lse"><time>2021–2022</time><h3>伦敦政治经济学院<small>LSE</small></h3><p>社会人类学硕士，获Distinction一等荣誉</p><p>研究课题：阴阳平衡中探寻道教伦理与<span class="reading-unit">自由意志</span></p><p>Farad.ai咨询项目 · 澳大利亚电力市场研究</p></div><div class="school osu"><time>2015–2019</time><h3>俄亥俄州立大学<small>OSU</small></h3><p>工商管理学士，主修金融，辅修非营利管理，<wbr><span class="unit">GPA 3.86/4.0</span></p><p>获商学院最高荣誉Pace Setters，入选Honors Cohort<span class="reading-unit">荣誉项目</span></p><p>获毕业生最高荣誉Homecoming Court（全校当届仅<span class="unit">20人</span>）</p></div><div class="school tjc"><time>2009–2014</time><h3>新加坡<small>TJC</small></h3><p><b>初中</b>First Toa Payoh中学</p><p><b>高中</b>淡马锡初级学院</p><p>2014年随校华乐团登台演奏二胡</p></div></section></section>
 
-<!-- 01 EXPERIENCE TIMELINE -->
-<section id="experience" class="sec-dk2">
-  <div class="lbl-dk r">01 · 经历轨迹</div>
+<section class="rail resume" id="career" aria-labelledby="career-title">
+<div class="section-head"><h2 id="career-title"><span class="tabno" aria-hidden="true">02</span>工作经历</h2></div><article id="patch" aria-labelledby="patch-company" class="job patch">
+ <header class="position career-entry">
+  <h3 id="patch-company">浙江湃启科技<small>PatchX</small></h3>
+  <p class="designation">AI产品经理（产品统筹）</p>
+  <div class="term"><time datetime="2026-06">2026.06</time> – 至今</div>
+  <div class="city">杭州</div>
+ </header>
+ 
+<div class="story"><ul class="bullets" role="list">
+<li><strong>统筹<span class="unit">18人</span>跨职能团队</strong>，负责Freenote AI录音扣和帕奇Go儿童户外探索硬件的产品定义、功能取舍与软硬件交付。Freenote<mark class="result">上市两个月售出<span class="unit">1,000+台</span></mark>。</li>
+<li>主导Freenote产品定位与商业测算。按使用强度测算云转写成本，结合硬件毛利和获客成本，推动团队保留<strong>每月<span class="unit">100小时</span>免费云转写</strong>。用户回访进一步验证了基础本地转写免订阅、开放导出对已有AI订阅用户的<span class="reading-unit">吸引力</span>。</li>
+<li>发起用户深访，结合<span class="unit">1.3万条</span>录音的使用数据，识别出有持续复盘需求的<strong>教师和家长</strong>，将课堂复盘与亲子沟通列为重点<span class="reading-unit">获客场景</span>。</li>
+</ul><figure class="evidence note">
+<div class="fn-view">
+  <img class="fn-name" src="a/thumb/freenote-wordmark.webp" alt="Freenote" width="2172" height="724" loading="lazy" decoding="async">
+  <div class="fn-screen"><img src="a/meeting.png" width="1440" height="900" alt="电脑端主页中的录音逐字稿与AI会议纪要" loading="lazy" decoding="async"></div>
+  <div class="fn-mobile"><img src="a/review.png" width="390" height="1408" alt="手机端今日回顾和当天的录音摘要" loading="lazy" decoding="async"></div>
+</div>
+<figcaption><span>桌面端 · 会议纪要</span><span>手机端 · 今日回顾</span></figcaption></figure></div>
+<section id="freenote-cases" class="fn-duo fn-ink" aria-label="Freenote 用户访谈与亲身实践">
 
-  <div class="tl-wrap">
-
-    <!-- OSU -->
-    <div class="tl-item r">
-      <div class="tl-year">
-        <div class="tl-yr-main">2015</div>
-        <div>–2019</div>
-      </div>
-      <div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
-      <div class="tl-content">
-        <div class="tl-co">俄亥俄州立大学 OSU</div>
-        <div class="tl-role">工商管理学士 · 金融专业 · 美国哥伦布</div>
-        <ul class="tl-bullets">
-          <li>GPA <span class="num">3.86/4.0</span>，获 Pace Setter 奖——商学院最高荣誉，仅颁给前 <span class="num">1%</span> 学生</li>
-          <li>辅修非营利机构管理，建立跨部门协作与社会影响力框架</li>
-          <li>首次在美国生活 <span class="num">4</span> 年，积累北美商业文化的一手感知</li>
-        </ul>
-      </div>
+ <article class="field-case" id="listening" aria-labelledby="listening-title">
+  <svg class="fp-thread" aria-hidden="true" viewBox="0 0 118 145" preserveAspectRatio="none" fill="none"><path d="M44 0 C68 15 103 21 80 44 C61 63 39 43 53 37 C74 28 89 52 49 74 C6 98 0 175 38 145" stroke="#363638" vector-effect="non-scaling-stroke" stroke-dasharray="3 4" stroke-linecap="round" stroke-width="1.25"/></svg><div class="fp-decal" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="" viewBox="0 0 104 104" aria-hidden="true" focusable="false"><g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(7 62 56)"><path fill="#222329" d="M50 25h22a25 25 0 0 1 25 25v8a27 27 0 0 1-11 22l3 15-19-10H48c-32 0-39-51 2-60Z"/>
+    <path d="M74 75q9-1 14-11" fill="none" stroke="#eee" stroke-width="1.7"/></g>
+    <g transform="rotate(-8 43 41)"><path fill="#ffed00" stroke="#141414" stroke-width="1.75" d="M34 12h20c19 0 35 12 35 31S74 75 54 75H39L18 88l4-16C11 67 4 57 4 44 4 26 17 12 34 12Z"/>
+    <path d="M16 29Q25 17 41 17" stroke-width="2" stroke="#fffbce" fill="none"/>
+    <g fill="none" stroke="#19191b" stroke-width="2.3" transform="translate(-1 -2)"><path d="M19.00 44.5v3" opacity="0.35"/><path d="M23.15 42.5v7" opacity="0.65"/><path d="M27.30 39v14" opacity="0.95"/><path d="M31.45 36v20" opacity="1.00"/><path d="M35.60 41.5v9" opacity="1.00"/><path d="M39.75 34v24" opacity="1.00"/><path d="M43.90 29.5v33" opacity="1.00"/><path d="M48.05 37.5v17" opacity="1.00"/><path d="M52.20 42v8" opacity="1.00"/><path d="M56.35 38v16" opacity="1.00"/><path d="M60.50 40.5v11" opacity="1.00"/><path d="M64.65 34v24" opacity="1.00"/><path d="M68.80 39v14" opacity="0.95"/><path d="M72.95 43v6" opacity="0.65"/><path d="M77.10 44.5v3" opacity="0.35"/></g></g></g></svg></div>
+  <div class="fp-head"><h4 id="listening-title">深访用户，从数据盲区找场景</h4><span>牛津妈妈的育儿场景</span></div>
+  <p>Freenote支持开放导出逐字稿，但后台数据看不到文本离开产品后的去向。主动发起用户深访后，发现一位牛津妈妈会把亲子对话和观察笔记交给Claude，用来长期复盘与孩子的沟通。这种自发用法指向了持续复盘的需求，结合使用数据确认后，将「<mark>用AI复盘亲子沟通</mark>」定为重点获客场景，并把访谈转化为面向家长的<span class="reading-unit">推广内容</span>。</p>
+ </article>
+ <article class="field-case" id="changes" aria-labelledby="changes-title">
+  <div class="fp-decal" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="" viewBox="0 0 104 104" aria-hidden="true" focusable="false"><g transform="rotate(-7 51 53)" stroke="#161618" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M5 37 99 9 66 97 45 64 24 80 29 52Z" fill="#19191b" stroke="none" opacity=".12" transform="translate(3 3)"/>
+   <path d="M27 48 24 79 95 9Z" fill="#38393a"/>
+   <path d="M37 53 24 79 55 61" fill="#c3c4ca"/>
+   <path d="M5 38 98 9 27 48Z" fill="#fff474"/>
+   <path d="M37 53 98 9 65 94Z" fill="#ffea00"/>
+   <path d="m7 37 86-27" stroke="#fefefe" stroke-width="1.4" transform="translate(2 2)" opacity=".8"/>
+   <path d="M70 23 27 48" stroke-width="1.1"/>
+   <path fill="none" d="M64.5 86 78 52" stroke="#fffbcf" stroke-width="2"/>
+   </g></svg></div>
+  <div class="fp-head"><h4 id="changes-title">成为用户，在真实交付验价值</h4><span>AI录音卡+agent助力入境游拿下百万级订单</span></div>
+  <p>把Freenote放进自有入境游团队的实际运营，很快暴露了单次纪要的局限：客户临时改线时，新要求在最新记录里，原承诺和酒店预订却散落在历史资料中，同事仍要从头翻查。于是将纪要接入存有项目资料的AI助手，<mark>比对新旧安排并列出待调整订单</mark>。亲身使用带来了直接的产品判断：录音纪要只有连上既有业务上下文，才能真正推动<span class="reading-unit">下一步工作</span>。</p>
+ </article>
+</section>
+<div id="patch-go" class="story second"><ul class="bullets" role="list">
+<li>AI情绪陪伴产品最初面向年轻女性。结合用户调研和数据分析，判断<strong>亲子家庭</strong>是规模更大的潜在客群，据此策划帕奇Go<span class="reading-unit">户外探索玩法</span>。</li>
+<li>针对家长组织户外活动的难题，<strong>设计分龄户外语音游戏</strong>。家长在App选定附近公园并下发任务，孩子跟随「小精灵」机器人的语音提示，靠听觉与观察探索自然，完成任务后点亮<span class="reading-unit">地点图鉴</span>。</li>
+<li>制定地点核验与内容审核标准，协同团队搭建覆盖全国<mark class="result"><span class="unit">130+城市</span>、<span class="unit">2,900+地点</span></mark>的户外探索<span class="reading-unit">内容库</span>。</li>
+</ul><figure class="evidence go" aria-label="帕奇Go亲子探索地图与地点任务">
+<div class="plate game-ui"><svg class="trail-art" viewBox="0 0 610 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-width="1.3" stroke="#a7a9af" fill="none" stroke-linecap="round">
+<defs><pattern id="dot-grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" stroke="none" fill="#bfc0c6"/></pattern></defs>
+<rect width="610" height="300" fill="url(#dot-grid)" stroke="none"/>
+<g opacity=".8"><path transform="translate(-10 225) scale(0.3)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(0.5)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(0.7)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(0.9)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(1.1)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(1.3)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(1.5)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(1.7)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(1.9)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(2.1)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(-10 225) scale(2.3)" d="M-121 0C-107-125 60-88 75-37S136 72 39 109S-120 97-121 0Z"/><path transform="translate(596 25) scale(0.3)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(0.5)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(0.7)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(0.9)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(1.1)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(1.3)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(1.5)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(1.7)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(1.9)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(2.1)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/><path transform="translate(596 25) scale(2.3)" d="M-75 0C-61-91 31-96 40-43S106 34 34 65S-85 71-75 0Z"/></g>
+<path d="M-12 254C55 255 122 200 88 184C46 167 66 253 157 202S288 121 366 156 474 260 498 187C508 158 519 165 550 165" stroke="#ffed00" stroke-width="16"/>
+<path d="M-12 254C55 255 122 200 88 184C46 167 66 253 157 202S288 121 366 156 474 260 498 187C508 158 519 165 550 165" stroke="#202024" stroke-dasharray="6 7" stroke-width="2.2"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M301 141h13" stroke="#ffed00" stroke-width="4"/>
+ <path d="M303 136l7 5-7 5" stroke="#202024" stroke-width="2.5"/>
+</g>
+<g stroke-width="3" stroke-linejoin="round" stroke="#111"><path d="M550 167V121l25 9-25 13Z" fill="#ffed00"/><circle cx="550" cy="165" r="4" fill="#111"/><path d="M65 102q4-5 8 2 4-10 11-7m4-12q5-4 9 1 2-10 10-7" transform="translate(-19 -37) rotate(8 85 70)"/></g>
+</svg><a href="a/patch-map.png" class="zoom handheld" data-gallery="go" aria-label="放大查看帕奇Go · 在杭州地图上选择附近的探索地点" data-caption="帕奇Go · 在杭州地图上选择附近的探索地点" aria-haspopup="dialog"><span class="frame"><img src="a/patch-map.png" width="430" height="884" class="screen" alt="帕奇Go · 在杭州地图上选择附近的探索地点" loading="lazy" decoding="async"></span><span class="open" aria-hidden="true"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 4H20v6.6M10.6 20H4v-6.6M20 4l-6 6M4 20l6-6"/></svg></span></a><a href="a/patch-place.png" class="zoom handheld" data-gallery="go" aria-label="放大查看帕奇Go · 太子湾公园的探索任务" data-caption="帕奇Go · 太子湾公园的探索任务" aria-haspopup="dialog"><span class="frame"><img src="a/patch-place.png" width="430" height="884" class="screen" alt="帕奇Go · 太子湾公园的探索任务" loading="lazy" decoding="async"></span><span class="open" aria-hidden="true"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 4H20v6.6M10.6 20H4v-6.6M20 4l-6 6M4 20l6-6"/></svg></span></a>
+<div class="go-layer"><div class="go-stage"><a class="park-print" href="a/yuluchi.webp" data-gallery="go" aria-haspopup="dialog" aria-label="查看小精灵的玉鹭池地点图鉴" data-caption="帕奇Go · 太子湾公园的玉鹭池图鉴"><img src="a/patchgo-elf.webp" width="480" height="480" alt="沿黄色路线向终点小旗跑去的小精灵" loading="lazy" decoding="async"></a>
+<a class="finish-elf" href="a/patchgo-moon.webp" data-gallery="go" aria-haspopup="dialog" aria-label="查看帕奇Go中秋主题插画《抱着月亮》" data-caption="帕奇Go · 中秋主题插画《抱着月亮》"><img src="a/patchgo-wave.webp" width="480" height="480" loading="lazy" decoding="async" alt="粉帽小精灵坐在黄色路线的终点挥手"></a></div></div></div>
+<figcaption><span>帕奇Go附近亲子探索地图</span><span>太子湾公园探索关卡</span></figcaption></figure></div>
+</article>
+<article id="yilv" aria-labelledby="yilv-company" class="job yilv">
+ <header class="position career-entry">
+  <h3 id="yilv-company">艺旅文化<small>全球壮游</small></h3>
+  <p class="designation">境外人文游学产品经理</p>
+  <div class="term"><time datetime="2025-05">2025.05</time> – <time datetime="2026-05">2026.05</time></div>
+  <div class="city">杭州</div>
+ </header>
+ 
+<div class="story"><ul class="bullets" role="list">
+<li>主导<strong><span class="unit">20余条</span>高客单价境外人文游学线路</strong>的研发与落地，根据讲师专长选择考察地点，整合海外地接资源，针对客群的报名顾虑调整产品卖点与招募文案。<mark class="result">成团率<span class="unit">80%</span>，累计营收<span class="unit">800万元</span></mark>。</li>
+<li>搭建<strong>团队共用的AI工作流</strong>，将目的地调研、逐日行程和地接询价表的初稿耗时从<strong><span class="unit">5至7天</span>缩至<span class="unit">30分钟</span></strong>。保留讲师审校与供应商核价环节，完整研发周期由<mark class="result">约两周缩至<span class="unit">3天</span></mark>。</li>
+</ul><figure class="evidence tours" aria-label="艺旅文化游学海报">
+<div class="poster-file"><div class="sleeve" aria-hidden="true"></div><a href="a/spain.webp" class="print print-0" data-gallery="tour-prints" aria-label="放大查看西班牙艺术的精神张力海报" data-caption="西班牙艺术的精神张力" aria-haspopup="dialog"><img src="a/thumb/spain.webp" width="1080" height="1920" alt="西班牙艺术的精神张力" loading="lazy" decoding="async"></a>
+<a href="a/turkey.webp" class="print print-1" data-gallery="tour-prints" aria-label="放大查看从清真寺到皇宫 · 土耳其的现代转型之路海报" data-caption="从清真寺到皇宫 · 土耳其的现代转型之路" aria-haspopup="dialog"><img src="a/thumb/turkey.webp" width="1080" height="1920" alt="从清真寺到皇宫 · 土耳其的现代转型之路" loading="lazy" decoding="async"></a>
+<a href="a/korea.webp" class="print print-2" data-gallery="tour-prints" aria-label="放大查看韩国现代化海报" data-caption="韩国现代化" aria-haspopup="dialog"><img src="a/thumb/korea.webp" width="1080" height="1920" alt="韩国现代化" loading="lazy" decoding="async"></a>
+<a href="a/egypt.webp" class="print print-3" data-gallery="tour-prints" aria-label="放大查看信仰与永恒 · 埃及游学海报" data-caption="信仰与永恒 · 埃及游学" aria-haspopup="dialog"><img src="a/thumb/egypt.webp" width="1080" height="1920" alt="信仰与永恒 · 埃及游学" loading="lazy" decoding="async"></a>
+<a href="a/italy.webp" class="print print-4" data-gallery="tour-prints" aria-label="放大查看意大利 · 从罗马帝国到文艺复兴海报" data-caption="意大利 · 从罗马帝国到文艺复兴" aria-haspopup="dialog"><img src="a/thumb/italy.webp" width="1080" height="1920" alt="意大利 · 从罗马帝国到文艺复兴" loading="lazy" decoding="async"></a><a class="glass-lip" href="a/spain.webp" data-collection="tour-prints" aria-label="浏览艺旅文化的5张人文游学海报" aria-haspopup="dialog"><b>艺旅文化</b><span>人文游学海报 · 5张</span></a></div>
+</figure></div>
+<section id="sicily" class="island" aria-labelledby="sicily-title">
+ <figure class="siracusa">
+  <img width="1410" height="2115" src="a/siracusa.webp" alt="沿锡拉库萨老城两侧的石砌街巷望向海面" loading="lazy" decoding="async">
+  <figcaption>西西里 · 锡拉库萨</figcaption>
+  <blockquote>在石头与海风之间，<br>读懂地中海文明的美丽传说</blockquote>
+ </figure>
+ <div class="island-copy"><h4 id="sicily-title"><span class="keep">西西里游学</span><span class="sic-div">｜</span><span class="sic-sale"><span class="keep">定价51,800元/人，</span><mark class="result">提前两个多月满团</mark></span></h4>
+  <p>艺旅传统客群以深度文化爱好者为主，偏好高密度的博物馆考察。文明史学者陈浩武的读者消费能力强，同样重视学术深度，也格外在意<strong>与谁同行、如何度过这九天</strong>。与喜爱的学者和志趣相投的旅伴共游，享受西西里的自然风光与当地餐酒，本身就是他们愿意为之<span class="reading-unit">付费的体验</span>。</p>
+  <p>基于这一消费心理洞察，主导产品差异化定位，<span class="keep">将<strong>地中海文明考察与高品质海岛度假</strong></span>相结合，借助AI完成行程设计、卖点提炼、视觉包装及招募<span class="reading-unit">文案撰写</span>。</p>
+  <a hidden tabindex="-1" data-gallery="sicily" data-caption="行程长图 · 罗马、那不勒斯与庞贝" href="a/sicily-days-a.png" aria-label="行程长图 · 罗马、那不勒斯与庞贝"></a><a class="sic-archive" href="a/sicily-days-b.png" data-gallery="sicily" aria-haspopup="dialog" data-caption="行程长图 · 西西里" aria-label="查看9天8晚行程与招募资料，共4张，先看西西里行程"><b>行程与招募资料</b><span>9天8晚行程长图、行前手册、成团海报</span><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a hidden tabindex="-1" data-gallery="sicily" data-caption="西西里游学 · 行前手册内页" href="a/sicily-letter.png" aria-label="西西里游学 · 行前手册内页"></a><a hidden tabindex="-1" data-gallery="sicily" data-caption="从那不勒斯到西西里 · 成团海报" href="a/sicily-group.png" aria-label="从那不勒斯到西西里 · 成团海报"></a></div>
+</section>
+</article>
+<article id="msc" aria-labelledby="msc-company" class="job msc">
+ <header class="position career-entry">
+  <h3 id="msc-company">MSC咨询<small>乡兴社 · 非营利</small></h3>
+  <p class="designation">项目经理</p>
+  <div class="term"><time datetime="2022">2022</time> – <time datetime="2025-03">2025.03</time></div>
+  <div class="city">杭州</div>
+ </header>
+ 
+<div class="story"><ul class="bullets" role="list">
+<li>负责乡村文化保护与文旅运营规划，协调地方政府、村委、专家及合作机构。带队走访<strong><span class="unit">10余个</span>村寨</strong>，累计深访<mark class="result"><span class="unit">300余位</span></mark>村民与<span class="reading-unit">传承人</span>。</li>
+<li>主导<strong>云南普者黑寻谣计划</strong>，采集<span class="unit">7个</span>族群的<strong><span class="unit">100余首</span>民间歌谣</strong>，改编<span class="unit">5首</span>当地童谣，策划<span class="unit">200余人</span>参与的跨民族<span class="reading-unit">音乐会</span>。</li>
+<li>统筹<span class="unit">3支</span>团队完成<strong>宁波芦浦村整村运营规划</strong>的第一阶段交付，并通过驻村试点验证年轻游客的<span class="reading-unit">到访意愿</span>。</li>
+</ul></div>
+<section id="village-cases" class="case-book country" aria-label="乡兴社">
+ <article class="study" id="song" aria-labelledby="song-title">
+  <div class="caption-set">
+   <h4 id="song-title"><span class="locale">普者黑寻谣</span><span class="keep">白泥塘的长歌又有人学了</span></h4>
+  <div class="field-notes"><p>寻谣时，白泥塘村<strong>只剩一位老人会唱僰人长歌</strong>。回访那天，老人招呼了半个村子来吃饭，村民自发穿上僰人服饰，围在他<span class="reading-unit">身边学唱</span>。</p>
+<p>组织田野访谈培训，带领<strong><span class="unit">18名</span>志愿者</strong>分四组走访<strong><span class="unit">280余位</span>老人</strong>。每晚复盘当天的交流，调整次日的访谈和拍摄方式。根据各家的需要，回访时送去生活用品和<span class="reading-unit">全家福</span>。</p></div>
+<p>将采集的音视频交给丘北文化馆留存，整理形成<mark class="result">《乡村老人关爱手册》</mark>。</p>
+  </div>
+  <div class="v-pictures">
+   <div class="lake">
+ <a class="stage-link" href="https://www.bilibili.com/video/BV15C4y1H7JW/" target="_blank" rel="noopener noreferrer" aria-label="在哔哩哔哩观看《寻谣计划·普者黑站 音乐会》，时长 23 分 06 秒"><img src="a/concert.jpg" loading="lazy" alt="普者黑湖畔，歌手与村民一同弹唱"><span class="start"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.75a1 1 0 0 1 1.5-.9l13 8.3a1 1 0 0 1 0 1.7l-13 8.3a1 1 0 0 1-1.5-.9Z" fill="currentColor" stroke="none"/></svg></span><span class="bili-label">哔哩哔哩<svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span><time>23:06</time></a>
+ 
+ </div>
+    <div class="duotone">
+  <a href="a/record.webp" class="zoom singers" data-gallery="field" aria-label="放大查看普者黑 · 寻谣走访" data-caption="普者黑 · 寻谣走访" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="a/record.webp" alt="普者黑 · 寻谣走访"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
+  <a href="a/notes.jpg" class="zoom music-note" data-gallery="field" aria-label="放大查看普者黑 · 采集记录" data-caption="普者黑 · 采集记录" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="a/thumb/notes.webp" alt="普者黑 · 采集记录"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
+ </div>
+  </div>
+ </article>
+ <article class="study" id="lupu" aria-labelledby="lupu-title">
+  <div class="caption-set">
+   <h4 id="lupu-title"><span class="locale">芦浦村</span><span class="keep">整村运营规划与客群验证</span></h4><div class="field-notes"><p>宁波芦浦村缺少成熟的旅游业态。统筹<span class="unit">3支</span>团队开展市场调研与村庄资源盘点，提出<strong>“乡村微度假”</strong>定位，围绕青年活动引流、品牌试营和长期经营制定分阶段计划，按期交付首期运营与空间<span class="reading-unit">规划方案</span>。</p>
+<p>为验证年轻游客的到访意愿，带队<strong>驻村<span class="unit">5天</span></strong>，将真实村史改编成实景解谜游戏《隐秘的神庙》，招募<strong><span class="unit">30名</span>玩家</strong><span class="reading-unit">进村内测</span>。</p></div>
+<p>试点获当地政府与委托方认可，<mark class="result">吸引了<span class="reading-unit">意向投资方</span></mark>。</p>
+  </div>
+  <div class="v-pictures">
+   <a href="a/lupu-plan.png" class="zoom print-plan" data-gallery="plan" aria-label="放大查看宁波芦浦村 · 两条主环与七个主题片区" data-caption="宁波芦浦村 · 两条主环与七个主题片区" aria-haspopup="dialog"><span class="pleats"><span class="panel"><img loading="lazy" decoding="async" src="a/thumb/lupu-plan.webp" alt="宁波芦浦村 · 两条主环与七个主题片区"></span><span class="panel"><img src="a/thumb/lupu-plan.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="panel"><img src="a/thumb/lupu-plan.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="panel"><img src="a/thumb/lupu-plan.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></span></span><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
+    <div class="evidence-strip">
+      <a href="a/game.webp" class="zoom game" data-gallery="plan" aria-label="放大查看《隐秘的神庙》· 游戏海报" data-caption="《隐秘的神庙》· 游戏海报" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="a/game.webp" alt="《隐秘的神庙》· 游戏海报"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
+      <a href="a/clues.jpg" class="zoom clue" data-gallery="plan" aria-label="放大查看《隐秘的神庙》· 游戏道具" data-caption="《隐秘的神庙》· 游戏道具" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="a/clues-preview.jpg" alt="《隐秘的神庙》· 游戏道具"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
+      <a href="a/old-wall.jpg" class="zoom demo" data-gallery="plan" aria-label="放大查看《隐秘的神庙》· 驻村内测" data-caption="《隐秘的神庙》· 驻村内测" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="a/old-wall-preview.jpg" alt="《隐秘的神庙》· 驻村内测"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
     </div>
+  </div>
+ </article>
+</section>
+</article>
+<article id="deloitte" aria-labelledby="deloitte-company" class="job deloitte">
+ <header class="position career-entry">
+  <h3 id="deloitte-company">德勤咨询<small>Deloitte</small></h3>
+  <p class="designation">科技咨询分析师</p>
+  <div class="term"><span class="summer"><time datetime="2018">2018年暑期实习</time><span aria-hidden="true">·</span></span><time datetime="2019-07">2019.07</time> – <time datetime="2020-07">2020.07</time></div>
+  <div class="city">美国芝加哥</div>
+ </header>
+ <div class="story plain"><ul class="bullets" role="list">
+<li>评估大型家具企业<strong><span class="unit">20万条</span>数据转换报错</strong>对上线的影响，主导将系统切换周期<strong>延长<span class="unit">4周</span></strong>，协调业务与IT团队修复错误，<mark class="result">数据转换率达到<span class="unit">100%</span></mark>。</li>
+<li>统筹能源企业ERP升级，梳理跨部门流程与系统冗余，协调<strong><span class="unit">23个</span>业务单元</strong>、<strong><span class="unit">40余名</span>执行人员</strong>分配资源并跟踪风险，推动<mark class="result"><span class="unit">144项</span>系统切换任务按期完成</mark>。</li>
 
-    <!-- Deloitte -->
-    <div class="tl-item r">
-      <div class="tl-year">
-        <div class="tl-yr-main">2019</div>
-        <div>–2020</div>
-      </div>
-      <div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
-      <div class="tl-content">
-        <div class="tl-co">德勤咨询 Deloitte</div>
-        <div class="tl-role">科技咨询分析师（BTA）· 美国芝加哥</div>
-        <ul class="tl-bullets">
-          <li>牵头大型能源私企 ERP 升级 PMO，跨部门协调 <span class="num">23</span> 个业务单元、<span class="num">40+</span> 执行人员</li>
-          <li>排查并修复 <span class="num">20万</span> 条底层数据转换报错，保障核心数据无损迁移</li>
-          <li>在无直接权威的环境下推动大规模项目落地，建立"不等待授权"的工作模式</li>
-        </ul>
-      </div>
+</ul></div>
+</article></section>
+<section class="rail independent" id="business" aria-labelledby="business-title">
+<div class="section-head"><h2 id="business-title"><span class="tabno" aria-hidden="true">03</span>独立项目</h2></div><article id="trail" aria-labelledby="trail-company" class="job trail">
+ <header class="position career-entry">
+  <h3 id="trail-company">Trailblazer China<small>独立入境游品牌</small></h3>
+  <p class="designation">主理人、联合发起人（兼职）</p>
+  <div class="term"><time datetime="2024">2024</time> – 至今</div>
+  <div class="city">杭州</div>
+ </header>
+ 
+<div class="story"><ul class="bullets" role="list">
+<li>联合发起入境游品牌Trailblazer China，<strong>统筹<span class="unit">4人</span>团队</strong>，<span class="unit">2026年</span><mark class="result">业务流水超<span class="unit">200万元</span></mark>。</li>
+<li>主导与<strong>澳洲头部旅行社</strong>的合作谈判，借助AI设计线路、核算供应商成本并报价。已敲定<mark class="result"><span class="unit">2027年</span><span class="unit">26个团期</span></mark>，约六成满员。</li>
+<li>面向海外客群<strong>自主研发川西格聂线路</strong>，与当地牧民共同设计藏家生活体验，获凤凰网与《财经天下》报道。</li>
+<li>搭建<strong>团队共享知识库和AI工作流</strong>，复用历次行程、供应商报价与带团记录，支持<span class="unit">4人</span>团队独立完成线路研发、报价与履约。</li>
+</ul><figure class="evidence press"><div class="plate press-photo"><img src="a/thumb/snow.webp" width="4240" height="2384" class="mountain" alt="川西格聂雪山" loading="lazy" decoding="async"><a href="a/phoenix.png" class="zoom press-shot phoenix" data-gallery="press" aria-label="放大查看凤凰网 · 外国游客，涌向景区之外的中国" data-caption="凤凰网 · 外国游客，涌向景区之外的中国" aria-haspopup="dialog"><span class="metal"><img src="a/thumb/phone.webp" width="887" height="1774" class="shell" alt="" loading="lazy" decoding="async"><img src="a/phoenix.png" width="665" height="1355" class="newsprint" alt="凤凰网 · 外国游客，涌向景区之外的中国" loading="lazy" decoding="async"></span><span class="open" aria-hidden="true"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 4H20v6.6M10.6 20H4v-6.6M20 4l-6 6M4 20l6-6"/></svg></span></a><a href="a/ceweekly.png" class="zoom press-shot ceweekly" data-gallery="press" aria-label="放大查看财经天下 · 亚洲人次第一，入境游距离一流还有多远？" data-caption="财经天下 · 亚洲人次第一，入境游距离一流还有多远？" aria-haspopup="dialog"><span class="metal"><img src="a/thumb/phone.webp" width="887" height="1774" class="shell" alt="" loading="lazy" decoding="async"><img src="a/ceweekly.png" width="665" height="1355" class="newsprint" alt="财经天下 · 亚洲人次第一，入境游距离一流还有多远？" loading="lazy" decoding="async"></span><span class="open" aria-hidden="true"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 4H20v6.6M10.6 20H4v-6.6M20 4l-6 6M4 20l6-6"/></svg></span></a></div>
+<figcaption><span>凤凰网</span><span>《财经天下》</span></figcaption></figure></div>
+<section class="case-book trip study" id="human-moments" aria-labelledby="genie-title"><div class="trip-top"><h4 id="genie-title">川西格聂<span class="title-dot"> · </span><em lang="en">Human Moments</em></h4>
+ <a class="film-external" href="https://www.youtube.com/watch?v=YaH84d62Pxw" target="_blank" rel="noopener noreferrer" aria-label="在 YouTube 观看 Trailblazer China 首团纪录片"><svg width="19" height="14" viewBox="0 0 21 15" fill="currentColor" aria-hidden="true"><rect x=".2" y=".2" width="20.6" height="14.6" rx="4"></rect><path d="M8.4 4.2v6.6L14 7.5Z" fill="white"/></svg> YouTube 首团纪录片 <svg width="14" height="14" viewbox="0 0 16 16" stroke="currentColor" stroke-width="1.55" fill="none" aria-hidden="true"><path d="M2 14 14 2M2.7 2H14v11.3"></path></svg></a></div>
+ <div class="trip-pair">
+    <a href="a/genie-valley.jpg" class="zoom " data-gallery="genie" aria-label="放大查看川西格聂 · 山谷里的骑马合影" data-caption="川西格聂 · 山谷里的骑马合影" aria-haspopup="dialog"><i aria-hidden="true" class="frame-id">01</i><img loading="lazy" decoding="async" src="a/thumb/genie-valley.webp" alt="川西格聂 · 山谷里的骑马合影"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
+    <a href="a/genie-home.jpg" class="zoom " data-gallery="genie" aria-label="放大查看川西格聂 · 在藏族朋友家中合影" data-caption="川西格聂 · 在藏族朋友家中合影" aria-haspopup="dialog"><i aria-hidden="true" class="frame-id">02</i><img loading="lazy" decoding="async" src="a/thumb/genie-home.webp" alt="川西格聂 · 在藏族朋友家中合影"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
+  </div>
+ <div class="travel-pages">
+   <div class="local-voice"><p>在“格聂舞王”多吉家里，大家换上藏式长袍，围成一圈跳起锅庄。波兰老哥用刚学会的“扎西德勒”祝福藏族朋友。藏族朋友拿出手机，用翻译软件现学了一句“Thank you and see you tomorrow”<span class="reading-unit">回应他</span>。</p></div>
+   <div class="host"><h5>多吉家的「文化客厅」</h5><p>团队认识多吉时，他<span class="unit">17岁</span>。此后<strong>几乎每季回访</strong>。如今，这位藏族牧民兼向导在家接待远道而来的客人，带他们骑马、包藏式饺子、<span class="reading-unit">围炉夜话</span>。</p></div>
+ </div>
+ <div class="travel-doc">
+   <figure><a class="doc-play" href="media/genie.mp4" data-media="播放视频" data-caption="Trailblazer China 首团纪录片" title="播放视频《Trailblazer China 首团纪录片》" aria-label="播放视频《Trailblazer China 首团纪录片》，12:17" aria-haspopup="dialog">
+    <img src="a/genie.webp" alt="Trailblazer China 首团纪录片" loading="lazy" decoding="async">
+    <span class="doc-sign"><span class="play-pin"><svg viewbox="0 0 20 20" aria-hidden="true" width="18" height="18"><path d="M5.6 3.6c0-.86.67-1.24 1.43-.81l10.2 6.39c.74.45.74 1.19 0 1.64l-10.2 6.39c-.76.43-1.43.05-1.43-.81Z" fill="currentColor"></path></svg></span><strong>播放纪录片</strong><time>12:17</time></span></a>
+   <figcaption><span>Trailblazer China</span><span>北京 · 成都 · 格聂</span></figcaption></figure>
+   <div class="global-goals"><h5>人文共益与可持续发展</h5><p>每一间「文化客厅」都由当地主人决定<strong>分享什么、怎样讲述</strong>。团队与他们共同设计体验，教学、接待、餐食和演出均<strong>按约定<span class="reading-unit">支付报酬</span></strong>。</p>
+   <div class="sdgs"><div class="sdg"><b>SDG 8</b><p><strong>体面工作和经济增长</strong>通过稳定、透明的有偿合作，为当地主人与社区创造可持续的<span class="reading-unit">地方收入</span>。</p></div><div class="sdg"><b>SDG 11</b><p><strong>可持续城市和社区</strong>支持当地手艺、音乐与活态文化的保护和<span class="reading-unit">代际传承</span>。</p></div></div></div>
+ </div></section>
+</article></section><aside class="quote-crossing" id="passage">
+ <div class="rail"><div class="pass">
+ <div class="ticket-copy"><blockquote>做旅行本身就是<span class="flight-ink">抵抗AI</span>的一种方式。</blockquote>
+ <p lang="en">We believe the best way to get to know China is to get to know its people.</p></div><div class="counterfoil" aria-hidden="true"><img class="caravan" src="art/caravan.webp" width="2172" height="724" alt="" loading="lazy" decoding="async" fetchpriority="low"></div>
+ </div></div></aside>
+<section id="why" class="feature" aria-labelledby="question"><div class="rail"><div class="section-head"><h2 id="question"><span class="tabno" aria-hidden="true">04</span>为什么做AI</h2></div><div class="essay">
+ <div class="byline-essay"><p class="thesis">AI越强大，<br><em>理解人<svg class="ring" viewBox="0 0 246 92" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><path d="M223 15C167-4 50 2 17 30S24 87 98 86C170 86 232 73 237 48S165-3 23 21" stroke="#ffed00" stroke-width="4.3" vector-effect="non-scaling-stroke"/></svg></em>就越重要。</p>
+  <p class="questions"><span>提升效率省下来的时间究竟归谁所有？</span><span>谁又能真正承受得起“停下来”的代价？</span></p><p class="opener">我从不担心技术能走到哪一步，我真正担心的是，人类的认知与社会的分配规则是否能<span class="reading-unit">跟上节奏</span>。</p>
+  <p class="answering">作为一名热衷胡思乱想的普通人，只有主动和AI接轨，理解科技的内在逻辑，俺才能够继续去追问那些终极<span class="reading-unit">人文问题</span>。</p></div>
+ <div class="discography" aria-label="原创视频与播客">
+  <figure class="episode cinema"><a href="media/ai-story.mp4" data-media="播放视频" data-caption="脑洞大开的文科生用AI玩出了什么花样" title="播放视频《脑洞大开的文科生用AI玩出了什么花样》" aria-label="播放视频《脑洞大开的文科生用AI玩出了什么花样》，03:49" aria-haspopup="dialog">
+ <span class="cover-art"><span class="media-case"><img src="a/film.webp" alt="脑洞大开的文科生用AI玩出了什么花样" loading="lazy" decoding="async"></span></span>
+ <span class="listen-bar"><span class="play-pin"><svg viewbox="0 0 20 20" aria-hidden="true" width="18" height="18"><path d="M5.6 3.6c0-.86.67-1.24 1.43-.81l10.2 6.39c.74.45.74 1.19 0 1.64l-10.2 6.39c-.76.43-1.43.05-1.43-.81Z" fill="currentColor"></path></svg></span><span>原创视频</span><time>03:49</time></span>
+ <span class="film-caption">脑洞大开的文科生<wbr>用AI玩出了什么花样</span></a></figure><figure class="episode cinema"><a href="media/kindred.mp4" data-media="播放视频" data-caption="同类 · 从纺织机到AI时代的工人" title="播放视频《同类 · 从纺织机到AI时代的工人》" aria-label="播放视频《同类 · 从纺织机到AI时代的工人》，01:31" aria-haspopup="dialog">
+ <span class="cover-art"><span class="media-case"><img src="a/kindred.webp" alt="同类 · 从纺织机到AI时代的工人" loading="lazy" decoding="async"></span></span>
+ <span class="listen-bar"><span class="play-pin"><svg viewbox="0 0 20 20" aria-hidden="true" width="18" height="18"><path d="M5.6 3.6c0-.86.67-1.24 1.43-.81l10.2 6.39c.74.45.74 1.19 0 1.64l-10.2 6.39c-.76.43-1.43.05-1.43-.81Z" fill="currentColor"></path></svg></span><span>原创视频</span><time>01:31</time></span>
+ <span class="film-caption">同类 · 从纺织机到AI时代的工人</span></a></figure><figure class="episode record"><a href="media/anthropology.m4a" data-media="收听播客" data-caption="为什么AI时代，更加需要人类学？" title="收听播客《为什么AI时代，更加需要人类学？》" aria-label="收听播客《为什么AI时代，更加需要人类学？》，1:00:20" aria-haspopup="dialog">
+ <span class="cover-art"><span class="vinyl" aria-hidden="true"><span class="grooves"><span class="record-label"><i></i></span></span></span><span class="media-case"><img src="a/podcast.webp" alt="为什么AI时代，更加需要人类学？" loading="lazy" decoding="async"></span></span>
+ <span class="listen-bar"><span class="play-pin"><svg viewbox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 16v-4a9 9 0 0 1 18 0v4"></path><rect x="3" y="12" width="4" height="8.3" rx="1.6" fill="currentColor"></rect><rect x="17" y="12" width="4" height="8.3" rx="1.6" fill="currentColor"></rect></svg></span><span>个人播客</span><time>1:00:20</time></span>
+ <span class="film-caption">为什么AI时代，<span class="keep">更加</span>需要人类学？</span></a></figure>
+ </div>
+ </div><p class="judgment">当越来越多的企业都拥有相近的技术能力，谁能够更深刻地理解人，谁就更有机会定义<span class="reading-unit">下一代产品</span>。</p></div></section>
+<section class="rail more" id="works" aria-labelledby="work-title"><div class="section-head"><h2 id="work-title"><span class="tabno" aria-hidden="true">05</span>个人项目与社群</h2></div>
+ <div class="films-lead"><div class="folio-text"><h3>Agent Skills与个人AI工作流<small>2025–至今</small></h3><p>构建<strong><span class="unit">20余项</span>可复用的Agent Skills</strong>，覆盖视频制作、播客剪辑、自媒体运营和个人知识库管理。制作内蒙自驾Vlog时，借助AI从几十GB素材中筛选镜头、摘取音乐人对谈片段，完成剪辑与<span class="reading-unit">配乐卡点</span>。</p></div></div>
+ <figure class="breath"><figcaption><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" opacity=".5"/><path d="M10 11 15 16 10 21 M17 21H23" stroke-width="2"/></svg><span>站桩时，差点给真气下了条指令</span></figcaption><blockquote>“<em>你是我身体里的真气，</em><span class="keep">自己去走个周天</span><span class="keep">看看哪里不通</span><span class="keep">帮我顺一下....</span>”</blockquote></figure>
+ <div class="originals"><h3 id="originals-heading">原创视频</h3></div>
+ <div class="film-shelf" role="group" aria-labelledby="originals-heading">
+ <figure class="short cinema"><a href="media/machu.mp4" data-media="播放视频" data-caption="云上之城 · 马丘比丘是怎么建成的" title="播放视频《云上之城 · 马丘比丘是怎么建成的》" aria-label="播放视频《云上之城 · 马丘比丘是怎么建成的》，01:21" aria-haspopup="dialog">
+  <span class="cover-art"><span class="media-case"><img src="a/machu.webp" alt="云上之城 · 马丘比丘是怎么建成的" loading="lazy" decoding="async"></span></span>
+  <span class="short-text"><span class="play-pin"><svg viewbox="0 0 20 20" aria-hidden="true" width="18" height="18"><path d="M5.6 3.6c0-.86.67-1.24 1.43-.81l10.2 6.39c.74.45.74 1.19 0 1.64l-10.2 6.39c-.76.43-1.43.05-1.43-.81Z" fill="currentColor"></path></svg></span><b>云上之城</b><time>01:21</time><span>马丘比丘是怎么建成的</span></span>
+  </a></figure><figure class="short cinema"><a href="media/oracle.mp4" data-media="播放视频" data-caption="甲骨文里的车祸 · 子央这一摔" title="播放视频《甲骨文里的车祸 · 子央这一摔》" aria-label="播放视频《甲骨文里的车祸 · 子央这一摔》，00:45" aria-haspopup="dialog">
+  <span class="cover-art"><span class="media-case"><img src="a/thumb/oracle-fall.webp" width="1800" height="2400" alt="《甲骨文里的车祸》封面，子央从车上跌落" loading="lazy" decoding="async"></span></span>
+  <span class="short-text"><span class="play-pin"><svg viewbox="0 0 20 20" aria-hidden="true" width="18" height="18"><path d="M5.6 3.6c0-.86.67-1.24 1.43-.81l10.2 6.39c.74.45.74 1.19 0 1.64l-10.2 6.39c-.76.43-1.43.05-1.43-.81Z" fill="currentColor"></path></svg></span><b>甲骨文里的车祸</b><time>00:45</time><span>子央这一摔</span></span>
+  </a></figure><figure class="short cinema"><a href="media/gobi.mp4" data-media="播放视频" data-caption="内蒙自驾Vlog · 对谈音乐人戈壁鸿古尔" title="播放视频《内蒙自驾Vlog · 对谈音乐人戈壁鸿古尔》" aria-label="播放视频《内蒙自驾Vlog · 对谈音乐人戈壁鸿古尔》，04:21" aria-haspopup="dialog">
+  <span class="cover-art"><span class="media-case"><img src="a/gobi.webp" alt="内蒙自驾Vlog · 对谈音乐人戈壁鸿古尔" loading="lazy" decoding="async"></span></span>
+  <span class="short-text"><span class="play-pin"><svg viewbox="0 0 20 20" aria-hidden="true" width="18" height="18"><path d="M5.6 3.6c0-.86.67-1.24 1.43-.81l10.2 6.39c.74.45.74 1.19 0 1.64l-10.2 6.39c-.76.43-1.43.05-1.43-.81Z" fill="currentColor"></path></svg></span><b>内蒙自驾Vlog</b><time>04:21</time><span>对谈音乐人戈壁鸿古尔</span></span>
+  </a></figure><figure class="short cinema"><a href="media/mara.mp4" data-media="播放视频" data-caption="流浪非洲30天 · 马赛马拉的狮子之夜" title="播放视频《流浪非洲30天 · 马赛马拉的狮子之夜》" aria-label="播放视频《流浪非洲30天 · 马赛马拉的狮子之夜》，05:05" aria-haspopup="dialog">
+  <span class="cover-art"><span class="media-case"><img src="a/mara.webp" alt="流浪非洲30天 · 马赛马拉的狮子之夜" loading="lazy" decoding="async"></span></span>
+  <span class="short-text"><span class="play-pin"><svg viewbox="0 0 20 20" aria-hidden="true" width="18" height="18"><path d="M5.6 3.6c0-.86.67-1.24 1.43-.81l10.2 6.39c.74.45.74 1.19 0 1.64l-10.2 6.39c-.76.43-1.43.05-1.43-.81Z" fill="currentColor"></path></svg></span><b>流浪非洲30天</b><time>05:05</time><span>马赛马拉的狮子之夜</span></span>
+  </a></figure>
+ </div>
+ <div class="local-studio">
+ <section id="podcast" class="studio-unit pod-unit"><div class="pod-prints"><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看甲骨文盲 · 漫步东伦敦" aria-haspopup="dialog" data-caption="甲骨文盲 · 漫步东伦敦" href="a/east.webp"><img src="a/east.webp" alt="甲骨文盲 · 漫步东伦敦" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看甲骨文盲 · 剥开粗野主义，一窥战后英国的社会剧变" aria-haspopup="dialog" data-caption="甲骨文盲 · 剥开粗野主义，一窥战后英国的社会剧变" href="a/brutalism.webp"><img src="a/brutalism.webp" alt="甲骨文盲 · 剥开粗野主义，一窥战后英国的社会剧变" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看甲骨文盲 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" aria-haspopup="dialog" data-caption="甲骨文盲 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" href="a/bedouin-v26.png"><img src="a/thumb/bedouin-v26.webp" width="2400" height="3200" alt="甲骨文盲 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" loading="lazy" decoding="async"></a></div><div class="folio-text"><h3>独立播客《甲骨文盲》</h3><p>负责选题、主持与剪辑。从东伦敦的街区、战后英国的建筑，聊到埃及达哈卜的贝都因人与<span class="reading-unit">数字游民</span>。</p></div></section>
+ <section class="studio-unit meetup"><a class="zoom plate-pic" data-gallery="salon" aria-label="放大查看伦敦706青年社群 · 沙龙现场" aria-haspopup="dialog" data-caption="伦敦706青年社群 · 沙龙现场" href="a/london.webp"><img src="a/london.webp" alt="伦敦706青年社群 · 沙龙现场" loading="lazy" decoding="async"></a><div class="folio-text"><h3>伦敦706青年社群主理人<small>2021–2022</small></h3><p>负责线上社群运营，组织<strong><span class="unit">30余场</span>跨文化沙龙</strong>，推动社群规模从<span class="unit">300人</span>增长至<mark class="result"><span class="unit">1,000余人</span></mark>。</p></div></section>
+ </div></section>
+<section id="writing" class="rail writing" aria-labelledby="writing-title">
+<div class="section-head"><h2 id="writing-title"><span class="tabno" aria-hidden="true">06</span>田野与写作</h2><div class="channels"><div class="channel"><a class="channel-link" href="https://www.xiaohongshu.com/user/profile/672dd2e0000000001d02d7e2" target="_blank" rel="noopener noreferrer" aria-label="小红书 · 人类学本无归，在新标签页打开"><span>小红书</span><b>人类学本无归</b><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a><div class="qr-hint"><img width="134" height="134" src="a/code-xhs.png" alt="扫码打开人类学本无归"><span>小红书扫码</span></div></div><div class="channel"><a class="channel-link" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzU2NTA0OTA0Ng==#wechat_redirect" target="_blank" rel="noopener noreferrer" aria-label="公众号 · 甲骨文盲，在新标签页打开"><span>公众号</span><b>甲骨文盲</b><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a><div class="qr-hint"><img width="134" height="134" src="a/code-wx.png" alt="扫码打开甲骨文盲"><span>微信扫码</span></div></div></div></div><div class="writing-intro">
+ <div class="writing-text"><p>长期运营小红书与微信公众号，单篇笔记观看<mark class="result">8万+</mark>。结合人类学阅读与田野访谈，撰写民族志书单、人物故事<span class="reading-unit">和游记</span>。</p></div>
+ <div class="note-art"><a class="zoom plate-pic" data-gallery="notes" aria-label="放大查看人类学本无归 · 巫术 神秘学 灵魂 魔法" aria-haspopup="dialog" data-caption="人类学本无归 · 巫术 神秘学 灵魂 魔法" href="a/magic.webp"><img src="a/magic.webp" alt="人类学本无归 · 巫术 神秘学 灵魂 魔法" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="notes" aria-label="放大查看人类学本无归 · 读了「Bullshit Jobs」我辞去美国高薪咨询工作，流浪世界，并转行读人类学" aria-haspopup="dialog" data-caption="人类学本无归 · 读了「Bullshit Jobs」我辞去美国高薪咨询工作，流浪世界，并转行读人类学" href="a/book.webp"><img src="a/book.webp" alt="人类学本无归 · 读了「Bullshit Jobs」我辞去美国高薪咨询工作，流浪世界，并转行读人类学" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="notes" aria-label="放大查看人类学本无归 · 巫术 附体 亡灵 萨满" aria-haspopup="dialog" data-caption="人类学本无归 · 巫术 附体 亡灵 萨满" href="a/spirit.webp"><img src="a/spirit.webp" alt="人类学本无归 · 巫术 附体 亡灵 萨满" loading="lazy" decoding="async"></a></div>
+ </div>
+<div class="shelf"><a class="volume v-scene" aria-label="在微信阅读原文《深描格聂 ｜走进丁真表弟的康巴汉子生活》" href="https://mp.weixin.qq.com/s/WoxGMbhckGxHWzuGG72uZw" target="_blank" rel="noopener noreferrer"><span class="page-block" aria-hidden="true"><i></i></span><span class="jacket"><span class="imprint"><span>川西格聂</span><time>2025</time></span><span class="book-title">深描格聂</span><span class="book-image"><img src="a/scene.webp" alt="" loading="lazy" decoding="async"></span><span class="book-tail"><span>木麻</span><span>微信原文 <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span></span></span></a>
+<a class="volume v-horse" aria-label="在微信阅读原文《北爱尔兰圣山劈柴喂马的日子：万物一马也》" href="https://mp.weixin.qq.com/s/XL7d0wKJAKjWi7vAOg4Ehw" target="_blank" rel="noopener noreferrer"><span class="page-block" aria-hidden="true"><i></i></span><span class="jacket"><span class="imprint"><span>北爱尔兰</span><time>2022</time></span><span class="book-title">圣山劈柴喂马的日子</span><span class="book-image"><img src="a/horse.webp" alt="" loading="lazy" decoding="async"></span><span class="book-tail"><span>木麻</span><span>微信原文 <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span></span></span></a>
+<a class="volume v-greek" aria-label="在微信阅读原文《地中海旁的世外桃源隐居，是逃避还是选择》" href="https://mp.weixin.qq.com/s/0Wf6yl7F0drnADLchd8p6Q" target="_blank" rel="noopener noreferrer"><span class="page-block" aria-hidden="true"><i></i></span><span class="jacket"><span class="imprint"><span>希腊</span><time>2022</time></span><span class="book-title">地中海旁的世外桃源</span><span class="book-image"><img src="a/greek.webp" alt="" loading="lazy" decoding="async"></span><span class="book-tail"><span>木麻</span><span>微信原文 <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span></span></span></a>
+<a class="volume v-market" aria-label="在微信阅读原文《游历中国一年遇到的那些三教九流、市井百姓们》" href="https://mp.weixin.qq.com/s/vqGDcbn3wAisqDTRKBjUpw" target="_blank" rel="noopener noreferrer"><span class="page-block" aria-hidden="true"><i></i></span><span class="jacket"><span class="imprint"><span>中国</span><time>2021</time></span><span class="book-title">游历中国的三教九流</span><span class="book-image"><img src="a/market.webp" alt="" loading="lazy" decoding="async"></span><span class="book-tail"><span>木麻</span><span>微信原文 <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span></span></span></a>
+<a class="volume v-yunnan" aria-label="在微信阅读原文《辞职流浪日记01：云南普者黑》" href="https://mp.weixin.qq.com/s?__biz=MzU2NTA0OTA0Ng==&amp;mid=2247484124&amp;idx=1&amp;sn=cc156644c61da652412302e6c9f33fcb&amp;chksm=fc40e165cb37687314fd790197c9992212c684b75779447c085e13b008ec6368a2bd28478826" target="_blank" rel="noopener noreferrer"><span class="page-block" aria-hidden="true"><i></i></span><span class="jacket"><span class="imprint"><span>云南普者黑</span><time>2020</time></span><span class="book-title">辞职流浪日记01</span><span class="book-image"><img src="a/yunnan.webp" alt="" loading="lazy" decoding="async"></span><span class="book-tail"><span>木麻</span><span>微信原文 <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span></span></span></a></div>
+</section><section id="about" class="rail epilogue" aria-labelledby="after-heading">
+  <div class="section-head"><h2 id="after-heading"><span class="tabno" aria-hidden="true">07</span>后记</h2></div>
+  <div class="conversation">
+    <div class="preface">
+      <figure class="scene-photo"><img src="a/conversation.jpg" alt="李亚淇在交谈中倾听身旁的人说话" width="735" height="490" loading="lazy" decoding="async"></figure>
+      <blockquote class="first-person"><svg width="54" height="41" viewBox="0 0 57 44" aria-hidden="true"><path fill="currentColor" d="M.6 43V25C.6 11.8 8.8 3.1 21.5.7l2 7.7C15.1 11 11.4 15.9 11.4 22H24v21H.6ZM32 43V25C32 11.8 40.2 3.1 52.9.7l2 7.7C46.5 11 42.8 15.9 42.8 22H55.4v21Z"/></svg>
+  <p>如果按传统求职的标准，<wbr><span class="keep">我的简历</span><span>第一轮就会被刷掉。</span></p></blockquote>
     </div>
-
-    <!-- LSE -->
-    <div class="tl-item r">
-      <div class="tl-year">
-        <div class="tl-yr-main">2021</div>
-        <div>–2022</div>
-      </div>
-      <div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
-      <div class="tl-content">
-        <div class="tl-co">伦敦政治经济学院 LSE</div>
-        <div class="tl-role">社会人类学 研究生 · 英国伦敦</div>
-        <ul class="tl-bullets">
-          <li>荣誉等级 <span class="num">Distinction</span>（一等荣誉，最高级别），研究道教伦理与自由意志的张力</li>
-          <li>在伦敦运营706青年社群，核心社群从 <span class="num">300</span> 人裂变至 <span class="num">1000+</span> 人</li>
-          <li>系统习得人类学田野方法论：深度访谈、参与式观察、口述史采集</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- 乡兴社 -->
-    <div class="tl-item r">
-      <div class="tl-year">
-        <div class="tl-yr-main">2022</div>
-        <div>–2024</div>
-      </div>
-      <div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
-      <div class="tl-content">
-        <div class="tl-co">MSC咨询 — 乡兴社（非营利）</div>
-        <div class="tl-role">项目经理 · 中国杭州</div>
-        <ul class="tl-bullets">
-          <li>深入 <span class="num">10+</span> 少数民族村寨，对 <span class="num">300+</span> 非遗传承人及村民开展深度访谈与口述史采集</li>
-          <li>沉淀 <span class="num">150+</span> 页结构化田野笔记，产出文化调研报告与乡村洞察报告</li>
-          <li>引入 <span class="num">40+</span> 种子用户完成 MVP 概念验证，跑通洞察→体验→商业转化闭环</li>
-          <li>策划 <span class="num">200+</span> 人跨文化社区参与式共创演出</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Trailblazer -->
-    <div class="tl-item r">
-      <div class="tl-year">
-        <div class="tl-yr-main">2024</div>
-        <div>—至今</div>
-      </div>
-      <div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
-      <div class="tl-content">
-        <div class="tl-co">Trailblazer China · 入境游</div>
-        <div class="tl-role">联合发起人 · 兼职主理人 · 杭州</div>
-        <ul class="tl-bullets">
-          <li>主导 <span class="num">10+</span> 场欧美客群 Focus Group，提炼 <span class="num">6</span> 大需求原型 + <span class="num">5</span> 大核心痛点</li>
-          <li>设计并交付 <span class="num">8+</span> 参与式入境游产品，带领 <span class="num">20+</span> 海外用户深度体验中国</li>
-          <li>用人类学洞察驱动 AI 系统生成完整 GTM 策略方案（全栈营销与运营指南2026）</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- 艺旅 -->
-    <div class="tl-item r">
-      <div class="tl-year">
-        <div class="tl-yr-main">2025</div>
-        <div>—至今</div>
-      </div>
-      <div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
-      <div class="tl-content">
-        <div class="tl-co">艺旅文化 — 全球壮游</div>
-        <div class="tl-role">境外人文游学产品经理 · 杭州</div>
-        <ul class="tl-bullets">
-          <li>主导 <span class="num">15</span> 条高客单价境外游学产品 0→1 研发落地，累计创收 <span class="num">400万</span> 人民币</li>
-          <li>AI 工作流将产研周期从 <span class="num">5–7天</span> 压缩至 <span class="num">30分钟</span>（Gemini 6节点人机协同）</li>
-          <li>成团率稳定维持在 <span class="num">80%</span>，通过 GTM 策略优化持续提升精准转化</li>
-        </ul>
-      </div>
-    </div>
-
+  <div class="answers"><div class="answer"><h3><span><b>01</b>｜</span>跨界背景与场景理解</h3><p>我没有单一垂直赛道的长期深耕，履历多元且混杂，似乎永远在跨界转行：从金融、科技咨询到社会人类学，从乡村公益、境外游学到入境游和AI硬件，东一榔头西一棒槌。但进入AI时代之后，工具拉平了垂直执行的门槛，跨界交付成了常态；真正拉开差距的，反倒是审美、品味，以及<strong>对生活、人群和真实场景的理解</strong>。我在职场上的「劣势」，在这个时代或许已经成为了「优势」。</p></div>
+<div class="answer"><h3><span><b>02</b>｜</span>丰富的失败经验带来的是风险规避</h3><p>我拥有丰富的创业失败经验，虽然不知道怎么成功，但怎么样会失败往往一眼就能判断：团队配置、内部管理、利益分配、产品定位、成本管理，每一环都可能会出问题；<strong>产品卖什么、卖给谁、怎么卖</strong>，大多数团队答不上来或全凭想当然。这些经验让我能更快速判断一个项目是在解决真问题，还是在自我感动和自嗨。</p></div>
+<div class="answer"><h3><span><b>03</b>｜</span>Get your hands dirty!</h3><p>咨询背景留给我的习惯，是在动手前把各环节的逻辑摸清楚；从产品设计、供应链对接、成本预算到营销推广，<strong>每个环节都愿意亲自下场</strong>。理解全局逻辑，又能接住具体执行，这样的配置放在变化极快的团队里，往往能更快把想法跑成结果。</p></div></div>
   </div>
 </section>
-
-<!-- 02 THREE DIRECTIONS -->
-<section id="directions" class="sec-dk3">
-  <div class="lbl-dk r">02 · 三个求职方向</div>
-
-  <div class="dir-grid">
-
-    <div class="dir-card r">
-      <div class="dir-num">01</div>
-      <div class="dir-title">AI 产品经理</div>
-      <div class="dir-desc">
-        从用户真实决策路径出发定义产品逻辑，而不是从功能清单出发。擅长将模糊的业务需求拆解为 AI 系统可执行的结构化信号，识别哪里该让 AI 自动化、哪里必须保留人的判断。
-      </div>
-      <div class="dir-tags">
-        <span class="dir-tag">JTBD</span>
-        <span class="dir-tag">Demand Space</span>
-        <span class="dir-tag">AI工作流</span>
-        <span class="dir-tag">0→1产品</span>
-      </div>
-    </div>
-
-    <div class="dir-card r">
-      <div class="dir-num">02</div>
-      <div class="dir-title">出海 GTM 策略</div>
-      <div class="dir-desc">
-        在新加坡、美国、英国生活过，不是"了解"这些市场，而是在里面生活过。理解不同文化背景下人为什么做出不同决策，能将这种判断力转化为落地的市场进入策略和转化漏斗设计。
-      </div>
-      <div class="dir-tags">
-        <span class="dir-tag">跨文化洞察</span>
-        <span class="dir-tag">GTM策略</span>
-        <span class="dir-tag">用户转化</span>
-        <span class="dir-tag">内容矩阵</span>
-      </div>
-    </div>
-
-    <div class="dir-card r">
-      <div class="dir-num">03</div>
-      <div class="dir-title">用户研究</div>
-      <div class="dir-desc">
-        LSE 社会人类学 Distinction，300+ 次深度访谈，150+ 页田野笔记。人类学训练带来的不只是方法，而是一种本能：在访谈者认为"答案够了"的时候再多追一层，找到真实的行为动机。
-      </div>
-      <div class="dir-tags">
-        <span class="dir-tag">深度访谈</span>
-        <span class="dir-tag">参与式观察</span>
-        <span class="dir-tag">口述史</span>
-        <span class="dir-tag">MVP验证</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- 03 CASE STUDIES -->
-<section id="cases" class="sec-dk">
-  <div class="lbl-dk r">03 · 实战案例</div>
-
-  <p class="r" style="font-size:12px;color:var(--dt4);font-family:'IBM Plex Mono',monospace;letter-spacing:.06em;margin-bottom:36px;border-left:2px solid var(--db3);padding-left:12px;">以下案例均源自本人实际工作与项目管理经历，数字均已注明来源背景，可供核实。</p>
-
-  <!-- CASE A: Trailblazer -->
-  <div class="case-card r">
-    <div class="case-header">
-      <div class="case-meta">
-        <div class="case-title">Trailblazer China · 欧美入境游 GTM</div>
-        <div class="case-role">联合发起人 · 人类学洞察驱动的 GTM 设计</div>
-      </div>
-      <div class="case-metrics">
-        <div class="case-m">
-          <div class="cn">10<span class="cu">+</span></div>
-          <div class="cl">Focus Group</div>
-        </div>
-        <div class="case-m">
-          <div class="cn">6</div>
-          <div class="cl">需求原型</div>
-        </div>
-        <div class="case-m">
-          <div class="cn">8<span class="cu">+</span></div>
-          <div class="cl">产品交付</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-body">
-      <strong style="color:var(--dt1)">核心洞察来源：</strong>通过 10+ 场 Focus Group，我们发现欧美用户的中国旅游决策不是一条线性路径，而是一个<strong style="color:var(--accent)">七步决策漏斗</strong>——其中第四步"验证"是最高流失点。
-    </div>
-
-    <!-- 7-STEP FUNNEL -->
-    <div class="funnel-wrap">
-      <div class="f-step">
-        <div class="f-bar" style="height:160px">
-          <div class="f-bar-inner">DISCOVERY</div>
-        </div>
-        <div class="f-label">发现</div>
-      </div>
-      <div class="f-step">
-        <div class="f-bar" style="height:140px">
-          <div class="f-bar-inner">INTEREST</div>
-        </div>
-        <div class="f-label">兴趣</div>
-      </div>
-      <div class="f-step">
-        <div class="f-bar" style="height:115px">
-          <div class="f-bar-inner">CONSIDERATION</div>
-        </div>
-        <div class="f-label">考量</div>
-      </div>
-      <div class="f-step f-highlight">
-        <div class="f-bar" style="height:90px">
-          <div class="f-bar-inner">VERIFICATION ⚠</div>
-        </div>
-        <div class="f-label">验证 · 最高流失</div>
-      </div>
-      <div class="f-step">
-        <div class="f-bar" style="height:75px">
-          <div class="f-bar-inner">INQUIRY</div>
-        </div>
-        <div class="f-label">询问</div>
-      </div>
-      <div class="f-step">
-        <div class="f-bar" style="height:62px">
-          <div class="f-bar-inner">TRUST BUILD</div>
-        </div>
-        <div class="f-label">建信</div>
-      </div>
-      <div class="f-step">
-        <div class="f-bar" style="height:52px">
-          <div class="f-bar-inner">BOOKING</div>
-        </div>
-        <div class="f-label">成交</div>
-      </div>
-    </div>
-
-    <div class="funnel-note r">
-      <strong>为什么 Verification 是最高流失点？</strong><br>
-      欧美用户在购买之前高度依赖"同类人的背书"——他们想找一个和自己背景相似、已经去过中国的人确认"这是真实的、值得的"。但现实是：英语世界里关于中国深度旅行的第三方内容极度匮乏，媒体偏见叠加政治噪音，让潜在客户在"几乎要发询问邮件"的节点上突然退出。这不是产品问题，而是<strong>信息生态的结构性空缺</strong>——这也是 Trailblazer 选择以真实故事内容为核心的市场策略的根本原因。
-    </div>
-
-    <div class="case-note">* 项目处于 0→1 早期阶段；市场规模数字为 TAM 行业参考数据，非自身业务规模。广告投放因预算原因未完整执行。该项目的核心价值在于：作为"人类学洞察驱动 AI 产出高质量 GTM 方案"的实战原型。</div>
-  </div>
-
-  <!-- CASE B: 艺旅 AI WORKFLOW -->
-  <div class="case-card r">
-    <div class="case-header">
-      <div class="case-meta">
-        <div class="case-title">艺旅文化 · AI 人机协同产研工作流</div>
-        <div class="case-role">产品经理 · Gemini 6节点工作流设计者</div>
-      </div>
-      <div class="case-metrics">
-        <div class="case-m">
-          <div class="cn">30<span class="cu">min</span></div>
-          <div class="cl">原5–7天</div>
-        </div>
-        <div class="case-m">
-          <div class="cn">400<span class="cu">万</span></div>
-          <div class="cl">创收（RMB）</div>
-        </div>
-        <div class="case-m">
-          <div class="cn">80<span class="cu">%</span></div>
-          <div class="cl">成团率</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-body">
-      基于人类学调研的产品方向确定后，下一个瓶颈是<strong style="color:var(--dt1)">从洞察到可交付产品的速度</strong>。传统产研路径需要5–7天，团队精力大量消耗在信息检索与内容生产上。我们基于业务场景完成大模型选型，搭建了一套 Gemini 6节点人机协同工作流：
-    </div>
-
-    <!-- 6-NODE WORKFLOW SVG -->
-    <div class="workflow-scroll">
-      <svg viewBox="0 0 1020 140" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto">
-        <defs>
-          <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-            <path d="M0,0 L0,6 L8,3 z" fill="rgba(56,189,248,0.5)"/>
-          </marker>
-        </defs>
-
-        <!-- Connector lines -->
-        <line x1="155" y1="68" x2="182" y2="68" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" marker-end="url(#arr)"/>
-        <line x1="330" y1="68" x2="357" y2="68" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" marker-end="url(#arr)"/>
-        <line x1="505" y1="68" x2="532" y2="68" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" marker-end="url(#arr)"/>
-        <line x1="680" y1="68" x2="707" y2="68" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" marker-end="url(#arr)"/>
-        <line x1="855" y1="68" x2="882" y2="68" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" marker-end="url(#arr)"/>
-
-        <!-- Node 1: 文化研究 -->
-        <rect x="5" y="18" width="150" height="100" rx="10" fill="#161e28" stroke="rgba(56,189,248,0.25)" stroke-width="1"/>
-        <rect x="5" y="18" width="150" height="3" rx="2" fill="url(#g1)"/>
-        <defs><linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="transparent"/></linearGradient></defs>
-        <text x="80" y="48" text-anchor="middle" font-family="Syne,sans-serif" font-size="12" font-weight="700" fill="#e8f4f8">文化研究</text>
-        <text x="80" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">人类学视角</text>
-        <text x="80" y="83" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">限定学术信源</text>
-        <rect x="20" y="96" width="120" height="14" rx="7" fill="rgba(56,189,248,0.12)"/>
-        <text x="80" y="107" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="#38bdf8">文化背景图谱</text>
-
-        <!-- Node 2: 旅行资源研究 -->
-        <rect x="180" y="18" width="150" height="100" rx="10" fill="#161e28" stroke="rgba(56,189,248,0.25)" stroke-width="1"/>
-        <rect x="180" y="18" width="150" height="3" rx="2" fill="url(#g2)"/>
-        <defs><linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="transparent"/></linearGradient></defs>
-        <text x="255" y="48" text-anchor="middle" font-family="Syne,sans-serif" font-size="12" font-weight="700" fill="#e8f4f8">资源研究</text>
-        <text x="255" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">目的地核查</text>
-        <text x="255" y="83" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">供应链摸排</text>
-        <rect x="195" y="96" width="120" height="14" rx="7" fill="rgba(56,189,248,0.12)"/>
-        <text x="255" y="107" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="#38bdf8">可行性资源库</text>
-
-        <!-- Node 3: 主题定制 -->
-        <rect x="355" y="18" width="150" height="100" rx="10" fill="#161e28" stroke="rgba(56,189,248,0.25)" stroke-width="1"/>
-        <rect x="355" y="18" width="150" height="3" rx="2" fill="url(#g3)"/>
-        <defs><linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="transparent"/></linearGradient></defs>
-        <text x="430" y="48" text-anchor="middle" font-family="Syne,sans-serif" font-size="12" font-weight="700" fill="#e8f4f8">主题定制</text>
-        <text x="430" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">JTBD 匹配</text>
-        <text x="430" y="83" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">情感价值点提炼</text>
-        <rect x="370" y="96" width="120" height="14" rx="7" fill="rgba(56,189,248,0.12)"/>
-        <text x="430" y="107" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="#38bdf8">主题框架文档</text>
-
-        <!-- Node 4: 路线编排 -->
-        <rect x="530" y="18" width="150" height="100" rx="10" fill="#161e28" stroke="rgba(56,189,248,0.25)" stroke-width="1"/>
-        <rect x="530" y="18" width="150" height="3" rx="2" fill="url(#g4)"/>
-        <defs><linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="transparent"/></linearGradient></defs>
-        <text x="605" y="48" text-anchor="middle" font-family="Syne,sans-serif" font-size="12" font-weight="700" fill="#e8f4f8">路线编排</text>
-        <text x="605" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">节奏设计</text>
-        <text x="605" y="83" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">体验密度控制</text>
-        <rect x="545" y="96" width="120" height="14" rx="7" fill="rgba(56,189,248,0.12)"/>
-        <text x="605" y="107" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="#38bdf8">完整行程方案</text>
-
-        <!-- Node 5: 营销生产 -->
-        <rect x="705" y="18" width="150" height="100" rx="10" fill="#161e28" stroke="rgba(56,189,248,0.25)" stroke-width="1"/>
-        <rect x="705" y="18" width="150" height="3" rx="2" fill="url(#g5)"/>
-        <defs><linearGradient id="g5" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="transparent"/></linearGradient></defs>
-        <text x="780" y="48" text-anchor="middle" font-family="Syne,sans-serif" font-size="12" font-weight="700" fill="#e8f4f8">营销生产</text>
-        <text x="780" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">文案 / 卖点提炼</text>
-        <text x="780" y="83" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">结构化产出规则</text>
-        <rect x="720" y="96" width="120" height="14" rx="7" fill="rgba(56,189,248,0.12)"/>
-        <text x="780" y="107" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="#38bdf8">可发布营销素材</text>
-
-        <!-- Node 6: 成团收尾 -->
-        <rect x="880" y="18" width="135" height="100" rx="10" fill="#161e28" stroke="rgba(56,189,248,0.4)" stroke-width="1.5"/>
-        <rect x="880" y="18" width="135" height="3" rx="2" fill="url(#g6)"/>
-        <defs><linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient></defs>
-        <text x="947" y="48" text-anchor="middle" font-family="Syne,sans-serif" font-size="12" font-weight="700" fill="#e8f4f8">成团收尾</text>
-        <text x="947" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">转化跟进</text>
-        <text x="947" y="83" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(232,244,248,0.55)">复盘优化</text>
-        <rect x="895" y="96" width="105" height="14" rx="7" fill="rgba(56,189,248,0.2)"/>
-        <text x="947" y="107" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="#38bdf8">80% 成团率</text>
-      </svg>
-    </div>
-
-    <div class="case-body" style="margin-top:8px">
-      每个节点设定独立的角色人格、限定信源范围、结构化产出规则——有效抑制 LLM 幻觉，同时保留人工决策节点。产研周期从 5–7 天压缩至 30 分钟，让团队的精力真正留给"人才能判断的事"。
-    </div>
-  </div>
-
-  <!-- CASE C: 乡兴社 -->
-  <div class="case-card r">
-    <div class="case-header">
-      <div class="case-meta">
-        <div class="case-title">乡兴社 · 乡村田野与 MVP 验证</div>
-        <div class="case-role">项目经理 · 沉浸式田野调查方法论实践</div>
-      </div>
-      <div class="case-metrics">
-        <div class="case-m">
-          <div class="cn">300<span class="cu">+</span></div>
-          <div class="cl">深度访谈</div>
-        </div>
-        <div class="case-m">
-          <div class="cn">150<span class="cu">+页</span></div>
-          <div class="cl">田野笔记</div>
-        </div>
-        <div class="case-m">
-          <div class="cn">40<span class="cu">+</span></div>
-          <div class="cl">种子用户MVP</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-body">
-      在10+少数民族村寨的沉浸式调研中，培养了一个核心判断力：<strong style="color:var(--dt1)">真实需求往往藏在第三层</strong>——访谈者认为"答案够了"的时候，恰恰是真正开始的地方。这套方法论后来被迁移到所有商业场景中的用户洞察工作。通过参与式设计，将田野发现转化为可验证的乡村实景游戏产品，完成从洞察到 MVP 的完整闭环。
-    </div>
-  </div>
-
-</section>
-
-<!-- 04 GIGO / CAPABILITY -->
-<section id="gigo" class="sec-dk3">
-  <div class="lbl-dk r">04 · 人类学如何赋能 AI</div>
-
-  <p style="font-size:15px;color:var(--dt2);line-height:1.75;max-width:680px;margin-bottom:36px" class="r">
-    AI 的产出质量，本质上取决于输入信号的精度。而大多数 AI 应用的瓶颈不在模型本身，在于<strong style="color:var(--dt1)">输入者无法准确描述人的真实动机</strong>。人类学训练提供的，正是这层能力。
-  </p>
-
-  <div class="gigo-disclaimer r">
-    以下不是在评价任何具体团队或客户，而是基于自身使用体验，观察到的行业普遍现象。
-  </div>
-
-  <div class="gigo-wrap r">
-    <div class="gigo-header left">行业通常的粗颗粒输入</div>
-    <div class="gigo-header right">人类学级精度输入（我的差异化）</div>
-
-    <div class="gigo-row">
-      <div class="gigo-cell left"><span class="gi">⚪</span><span>"用户想要更好的体验" → AI 输出通用改进建议</span></div>
-      <div class="gigo-cell right"><span class="gi">🟢</span><span>描述用户在哪个决策节点流失、当时的情绪状态和信息缺口 → AI 输出精准干预策略</span></div>
-    </div>
-
-    <div class="gigo-row">
-      <div class="gigo-cell left"><span class="gi">⚪</span><span>"目标客群：25–35岁都市女性" → AI 输出人口统计文案</span></div>
-      <div class="gigo-cell right"><span class="gi">🟢</span><span>描述客群的具体行为场景、JTBD 动机、对比选择时的焦虑点 → AI 输出有温度的转化文案</span></div>
-    </div>
-
-    <div class="gigo-row">
-      <div class="gigo-cell left"><span class="gi">⚪</span><span>"做一个入境游GTM方案" → AI 输出标准市场框架</span></div>
-      <div class="gigo-cell right"><span class="gi">🟢</span><span>提供7步决策漏斗 + 三类 Persona 行为模式 + 最高流失节点分析 → AI 输出针对性漏斗优化策略</span></div>
-    </div>
-
-    <div class="gigo-row">
-      <div class="gigo-cell left"><span class="gi">⚪</span><span>"分析一下用户为什么不转化" → AI 输出五点通用归因</span></div>
-      <div class="gigo-cell right"><span class="gi">🟢</span><span>描述用户在验证阶段的具体行为、信息来源缺失、文化背景障碍 → AI 输出可执行的信任建立方案</span></div>
-    </div>
-
-    <div class="gigo-row">
-      <div class="gigo-cell left"><span class="gi">⚪</span><span>"产品理念：文化沉浸" → AI 输出宽泛叙事</span></div>
-      <div class="gigo-cell right"><span class="gi">🟢</span><span>描述目标用户"可量化的社区影响"需求心理与购买决策逻辑 → AI 输出精准的价值主张和销售话术</span></div>
-    </div>
-  </div>
-
-  <div class="gigo-transition r">
-    这里有一个深层问题值得追问：为什么"描述用户真实动机"这件事这么难？<br>
-    因为人的行为本来就不是线性的。同一个人，在不同情绪状态、不同时间节点、不同社会压力下，会对同一个产品做出完全相反的决策。<br>
-    这是我在300+次田野访谈后真正理解的事——也正是下面这个思考框架的来源。
-  </div>
-</section>
-
-<!-- 05 METHODOLOGY / FSM -->
-<section id="methodology" class="sec-dk2">
-  <div class="lbl-dk r">05 · 行为动力学框架</div>
-
-  <p class="fsm-intro r">
-    传统的用户研究预设了一个隐含假设：人在"购买/不购买"之间做线性选择。但真实情况是——用户的状态是<strong style="color:var(--accent)">动态游走</strong>的，受天时（时机）、地利（场景）、人和（关系）三个维度共同驱动，而不是一根漏斗能描述清楚的。
-  </p>
-
-  <p class="fsm-intro r" style="margin-top:-20px;font-size:13.5px;color:var(--dt3)">
-    这套框架来源于人类学田野训练与跨文化 GTM 实践的结合，是我的<strong style="color:var(--dt2)">独立思考框架</strong>，非引用任何现有学术模型或方法论体系。它不追求理论严谨性，而是一套在实际产品和转化场景中反复验证过的判断工具。
-  </p>
-
-  <div class="fsm-context r">
-    <div class="ctx-pill">天时 · 时机与外部触发</div>
-    <div class="ctx-pill">地利 · 场景与信息环境</div>
-    <div class="ctx-pill">人和 · 关系与情感连接</div>
-  </div>
-
-  <!-- STATE LEGEND -->
-  <div class="fsm-label-block r">
-    <h3>五个用户心理状态</h3>
-    <div class="fsm-state-legend">
-      <div class="state-pill"><div class="state-dot" style="background:#6b7280"></div>冷漠期</div>
-      <div class="state-pill"><div class="state-dot" style="background:#38bdf8"></div>好奇期</div>
-      <div class="state-pill"><div class="state-dot" style="background:#f59e0b"></div>迟疑期</div>
-      <div class="state-pill"><div class="state-dot" style="background:#22c55e"></div>共鸣期</div>
-      <div class="state-pill"><div class="state-dot" style="background:#ef4444"></div>关闭期</div>
-    </div>
-  </div>
-
-  <!-- FSM DIAGRAM SVG -->
-  <div class="fsm-diagram r">
-    <svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto">
-      <defs>
-        <!-- Arrow markers -->
-        <marker id="arw" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-          <path d="M0,0 L0,6 L8,3 z" fill="rgba(56,189,248,0.6)"/>
-        </marker>
-        <marker id="arw-gray" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-          <path d="M0,0 L0,6 L8,3 z" fill="rgba(232,244,248,0.25)"/>
-        </marker>
-        <marker id="arw-red" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-          <path d="M0,0 L0,6 L8,3 z" fill="rgba(239,68,68,0.5)"/>
-        </marker>
-        <marker id="arw-green" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-          <path d="M0,0 L0,6 L8,3 z" fill="rgba(34,197,94,0.6)"/>
-        </marker>
-      </defs>
-
-      <!-- Background grid subtle -->
-      <rect width="760" height="380" fill="rgba(13,17,23,0.01)" rx="14"/>
-
-      <!-- ── EDGES ── -->
-
-      <!-- 冷漠→好奇 (天时触发) -->
-      <path d="M 142 185 Q 200 100 258 155" fill="none" stroke="rgba(56,189,248,0.45)" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arw)"/>
-      <text x="190" y="118" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(56,189,248,0.7)">天时触发</text>
-
-      <!-- 好奇→迟疑 (信息积累) -->
-      <path d="M 338 178 Q 393 155 438 178" fill="none" stroke="rgba(56,189,248,0.45)" stroke-width="1.5" marker-end="url(#arw)"/>
-      <text x="388" y="152" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(56,189,248,0.7)">信息积累</text>
-
-      <!-- 迟疑→共鸣 (深度共情 / 人和) -->
-      <path d="M 538 165 Q 594 110 638 148" fill="none" stroke="rgba(34,197,94,0.5)" stroke-width="1.5" marker-end="url(#arw-green)"/>
-      <text x="590" y="106" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(34,197,94,0.7)">深度共情</text>
-
-      <!-- 迟疑→关闭 (信任断裂) -->
-      <path d="M 508 228 Q 530 295 568 295" fill="none" stroke="rgba(239,68,68,0.45)" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arw-red)"/>
-      <text x="516" y="275" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(239,68,68,0.65)">信任断裂</text>
-
-      <!-- 好奇→关闭 (信息过载) -->
-      <path d="M 308 228 Q 380 320 568 305" fill="none" stroke="rgba(239,68,68,0.3)" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arw-red)"/>
-      <text x="400" y="338" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(239,68,68,0.5)">信息过载 / 时机错位</text>
-
-      <!-- 共鸣→迟疑回退 (外部压力) -->
-      <path d="M 638 200 Q 595 235 538 205" fill="none" stroke="rgba(232,244,248,0.18)" stroke-width="1.2" stroke-dasharray="3,3" marker-end="url(#arw-gray)"/>
-      <text x="592" y="240" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(232,244,248,0.3)">外部压力</text>
-
-      <!-- 关闭可回到冷漠 -->
-      <path d="M 608 315 Q 400 370 140 225" fill="none" stroke="rgba(232,244,248,0.12)" stroke-width="1.2" stroke-dasharray="3,4" marker-end="url(#arw-gray)"/>
-      <text x="370" y="368" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(232,244,248,0.25)">重置</text>
-
-      <!-- ── NODES ── -->
-
-      <!-- 冷漠期 cx=80 cy=200 -->
-      <circle cx="80" cy="200" r="58" fill="#111820" stroke="rgba(107,114,128,0.5)" stroke-width="1.5"/>
-      <circle cx="80" cy="200" r="54" fill="rgba(107,114,128,0.06)"/>
-      <text x="80" y="195" text-anchor="middle" font-family="Syne,sans-serif" font-size="13" font-weight="700" fill="#9ca3af">冷漠期</text>
-      <text x="80" y="213" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(156,163,175,0.6)">无意识</text>
-
-      <!-- 好奇期 cx=298 cy=178 -->
-      <circle cx="298" cy="178" r="58" fill="#111820" stroke="rgba(56,189,248,0.5)" stroke-width="1.5"/>
-      <circle cx="298" cy="178" r="54" fill="rgba(56,189,248,0.06)"/>
-      <text x="298" y="173" text-anchor="middle" font-family="Syne,sans-serif" font-size="13" font-weight="700" fill="#38bdf8">好奇期</text>
-      <text x="298" y="191" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(56,189,248,0.6)">主动搜寻</text>
-
-      <!-- 迟疑期 cx=498 cy=192 -->
-      <circle cx="498" cy="192" r="62" fill="#111820" stroke="rgba(245,158,11,0.55)" stroke-width="2"/>
-      <circle cx="498" cy="192" r="58" fill="rgba(245,158,11,0.07)"/>
-      <text x="498" y="186" text-anchor="middle" font-family="Syne,sans-serif" font-size="13" font-weight="700" fill="#f59e0b">迟疑期</text>
-      <text x="498" y="204" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(245,158,11,0.65)">关键决策点</text>
-      <!-- pulse ring -->
-      <circle cx="498" cy="192" r="68" fill="none" stroke="rgba(245,158,11,0.2)" stroke-width="1" stroke-dasharray="4,4"/>
-
-      <!-- 共鸣期 cx=672 cy=168 -->
-      <circle cx="672" cy="168" r="58" fill="#111820" stroke="rgba(34,197,94,0.5)" stroke-width="1.5"/>
-      <circle cx="672" cy="168" r="54" fill="rgba(34,197,94,0.06)"/>
-      <text x="672" y="163" text-anchor="middle" font-family="Syne,sans-serif" font-size="13" font-weight="700" fill="#22c55e">共鸣期</text>
-      <text x="672" y="181" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(34,197,94,0.6)">情感锚定</text>
-
-      <!-- 关闭期 cx=608 cy=315 -->
-      <circle cx="608" cy="315" r="52" fill="#111820" stroke="rgba(239,68,68,0.45)" stroke-width="1.5"/>
-      <circle cx="608" cy="315" r="48" fill="rgba(239,68,68,0.05)"/>
-      <text x="608" y="310" text-anchor="middle" font-family="Syne,sans-serif" font-size="13" font-weight="700" fill="#ef4444">关闭期</text>
-      <text x="608" y="328" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(239,68,68,0.6)">防御关闭</text>
-
-      <!-- Legend box -->
-      <rect x="20" y="20" width="210" height="76" rx="8" fill="rgba(13,17,23,0.7)" stroke="rgba(100,200,255,0.08)" stroke-width="1"/>
-      <text x="34" y="40" font-family="IBM Plex Mono,monospace" font-size="9" fill="rgba(232,244,248,0.3)" letter-spacing="1">影响状态转移的变量</text>
-      <text x="34" y="56" font-family="DM Sans,sans-serif" font-size="11" fill="rgba(232,244,248,0.55)">天时 · 时机 / 外部触发</text>
-      <text x="34" y="72" font-family="DM Sans,sans-serif" font-size="11" fill="rgba(232,244,248,0.55)">地利 · 场景 / 信息环境</text>
-      <text x="34" y="88" font-family="DM Sans,sans-serif" font-size="11" fill="rgba(232,244,248,0.55)">人和 · 关系 / 情感连接</text>
-    </svg>
-  </div>
-
-  <div class="fsm-footer r">
-    这个框架的核心价值不在于分类用户，而在于：帮助识别<strong style="color:var(--dt2)">当前用户处于哪个状态</strong>，以及<strong style="color:var(--dt2)">什么干预在这个状态下有效</strong>。推销话术在"共鸣期"有效，在"迟疑期"会适得其反。深度内容在"好奇期"有效，在"冷漠期"不会被看见。<br><br>
-    人类学训练的本质，是学会感知这种状态——并在正确的时机做最小有效干预。
-  </div>
-
-  <div class="r" style="margin-top:32px;padding:20px 24px;background:var(--accent-bg);border:1px solid rgba(56,189,248,0.18);border-radius:var(--r2)">
-    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--accent);letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px">与 AI 算法的关联</div>
-    <p style="font-size:13px;color:var(--dt2);line-height:1.7">
-      主流 AI 推荐算法（协同过滤、行为序列预测、CTR模型）有一个共同的隐含假设：用户偏好在短时间内是<strong style="color:var(--dt1)">稳定的</strong>。但这个框架揭示的恰恰相反——人的响应是<strong style="color:var(--dt1)">状态依赖的</strong>。同一用户在「冷漠期」和「迟疑期」对完全相同的内容，会产生截然不同的行为。
-    </p>
-    <p style="font-size:13px;color:var(--dt2);line-height:1.7;margin-top:10px">
-      实际应用：将用户当前状态作为上下文变量引入 prompt 设计或 agent 决策逻辑，可以显著提升 AI 干预的精准度——不是给所有人推送同一套策略，而是根据状态判断"现在该说什么、该沉默什么"。这是我在设计 Gemini 6节点工作流和 GTM 系统时持续使用的底层判断框架。
-    </p>
-  </div>
-
-</section>
-
-<!-- 06 ABOUT -->
-<section id="about" class="sec-dk">
-  <div class="lbl-dk r">06 · 关于我</div>
-
-  <div class="trait-grid">
-
-    <div class="trait-card r">
-      <div class="trait-title">田野调查出身，不轻易接受表面答案</div>
-      <div class="trait-body">
-        300+ 次少数民族深度访谈培养的方法论：在访谈者觉得"答案够了"时再多追一层。商业场景里的迁移：能识别客户描述的问题背后的真实问题，而不是对症状给解决方案。
-      </div>
-    </div>
-
-    <div class="trait-card r">
-      <div class="trait-title">AI 工具是我的第二语言，不是附加项</div>
-      <div class="trait-body">
-        从德勤的数据迁移到独立搭建 OpenClaw 多 Agent 矩阵，独立开发微信小程序「命里有戏」（累计用户 4,600+）。一直在用技术扩展认知边界，而不是用技术代替思考。
-      </div>
-    </div>
-
-    <div class="trait-card r">
-      <div class="trait-title">跨文化是我的原生环境，不是加分项</div>
-      <div class="trait-body">
-        河南→新加坡→美国→英国→中国，六大洲 50+ 国家有过生活学习工作经历。理解不同文化背景下人为什么做出不同决策，这是长期积累的判断力，不是书本里学来的框架。
-      </div>
-    </div>
-
-    <div class="trait-card r">
-      <div class="trait-title">Owner 心态，不等待授权</div>
-      <div class="trait-body">
-        德勤 PMO 训练：在无直接权威的情况下推动 40+ 人协作落地。Trailblazer 从零起步、自筹资源、完成商业验证。不依赖授权或完整资源才能开始行动。
-      </div>
-    </div>
-
-  </div>
-
-  <div class="trait-taichi r" style="margin-top:28px">
-    <p>
-      <strong style="color:var(--dt2)">太极拳修炼 11 年</strong>，赵堡和孙沈流派，根基是道家哲学。带来的底层思维：感知系统状态转换的临界点——知道什么时候该动、动多少。对应到商业：识别用户的状态，在正确时机做最小干预产生最大效果。这和上面的行为动力学框架，本质上在说同一件事。
-    </p>
-  </div>
-
-</section>
-
-<!-- CLOSE -->
-<section id="close">
-  <div class="close-bg"></div>
-  <h2 class="close-title r">期待深入交流</h2>
-  <p class="close-sub r">欢迎通过以下方式与我取得联系</p>
-
-  <div class="contact-grid r">
-    <a class="contact-item" href="tel:+8615537279556">
-      <div class="c-icon">📱</div>
-      <div class="c-info">
-        <div class="c-label">电话</div>
-        <div class="c-val">155 3727 9556</div>
-      </div>
-    </a>
-    <a class="contact-item" href="mailto:liyaqi1995@126.com">
-      <div class="c-icon">✉️</div>
-      <div class="c-info">
-        <div class="c-label">邮件</div>
-        <div class="c-val">liyaqi1995@gmail.com</div>
-      </div>
-    </a>
-    <a class="contact-item" href="https://lyqlyq.xyz" target="_blank">
-      <div class="c-icon">🌐</div>
-      <div class="c-info">
-        <div class="c-label">个人网站</div>
-        <div class="c-val">lyqlyq.xyz</div>
-      </div>
-    </a>
-    <a class="contact-item" href="https://xhslink.com/m/9ekunwMddqs" target="_blank">
-      <div class="c-icon">📖</div>
-      <div class="c-info">
-        <div class="c-label">小红书</div>
-        <div class="c-val">人类学本无归</div>
-      </div>
-    </a>
-  </div>
-
-  <p class="close-foot r">李亚淇 · 2026 · 杭州</p>
-</section>
-
-<!-- JAVASCRIPT -->
+</main>
+
+<footer id="contact"><div class="rail bottom">
+ <div class="sign"><div><strong>李亚淇</strong></div></div>
+ <address><span>杭州</span><a href="tel:+8615537279556">155 3727 9556</a><a href="mailto:liyaqi1995@126.com">liyaqi1995@126.com</a></address>
+ <div class="endbuttons"><a href="read/yaqi-li.pdf" target="_blank" rel="noopener noreferrer" class="pdf" aria-label="打开中文简历PDF，新标签页">查看简历<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a href="#top" aria-label="回到页首" class="return"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5V21M4.5 13.5 12 21l7.5-7.5"/></svg></a></div>
+</div></footer>
+<dialog id="viewer" aria-labelledby="detail-title">
+ <div class="viewer-inner">
+ <div class="viewer-bar"><h2 id="detail-title"></h2><div class="controls">
+ <button type="button" class="size" aria-label="切换图片大小" title="切换图片大小" aria-pressed="false"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 4H20v6.6M10.6 20H4v-6.6M20 4l-6 6M4 20l6-6"/></svg></button>
+ <button type="button" class="dismiss" aria-label="关闭" title="关闭 (Esc)" autofocus><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div></div>
+ <div class="canvas"></div>
+ <div class="paging"><button type="button" class="back" title="上一张" aria-label="上一张"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7 7-7-7 7-7"/></svg></button><output aria-live="polite"></output><button type="button" class="forward" title="下一张" aria-label="下一张"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7 7 7-7-7-7"/></svg></button></div>
+ </div></dialog>
 <script>
-// progress bar
-window.addEventListener('scroll',()=>{
-  const d=document.documentElement;
-  document.getElementById('prog').style.width=(d.scrollTop/(d.scrollHeight-d.clientHeight)*100)+'%';
-});
+(() => {
+'use strict';
 
-// intersection observer for .r
-const obs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis')});
-},{threshold:0.07});
-document.querySelectorAll('.r').forEach(el=>obs.observe(el));
+const $ = (s,base=document)=>base.querySelector(s);
+const $$ = (s,base=document)=>Array.from(base.querySelectorAll(s));
+const mast=$('.mast'),menu=$('.menu'),nav=$('#nav'),links=$$('a',nav);
+const sections=links.map(a=>$(a.hash)),afterword=$('#about');
+let ticking=false;
+function update(){
+ mast.classList.toggle('pinned',scrollY>22 || menu.getAttribute('aria-expanded')==='true');
+ mast.style.setProperty('--read',String(Math.min(1,Math.max(0,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)))));
+ let current=-1;
+ const line=Math.min(innerHeight*.35,210);
+ sections.forEach((s,i)=>{ if(s.getBoundingClientRect().top<=line) current=i });
+ if(afterword && afterword.getBoundingClientRect().top<=line) current=-1;
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)current=sections.length-1;
+ links.forEach((a,i)=>{
+   if(i===current){if(!a.hasAttribute('aria-current'))a.setAttribute('aria-current','true')}
+   else a.removeAttribute('aria-current')
+ });
+ ticking=false;
+}
+function schedule(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+function openMenu(on,focus=false){
+ nav.classList.toggle('visible',on);
+ menu.setAttribute('aria-expanded', String(on));menu.setAttribute('aria-label',on?'关闭目录':'打开目录');
+ if(focus)menu.focus({preventScroll:true});
+ update()
+}
+menu.addEventListener('click',()=>{let on=menu.getAttribute('aria-expanded')!=='true';openMenu(on);if(on)links[0].focus({preventScroll:true})});
+document.addEventListener('click',e=>{
+ if(nav.classList.contains('visible')&&!menu.contains(e.target))openMenu(false);
+});
+document.addEventListener('focusin',e=>{if(nav.classList.contains('visible')&&!mast.contains(e.target))openMenu(false)});
+window.addEventListener('scroll',schedule,{passive:true});
+window.addEventListener('resize',()=>{if(innerWidth>825&&nav.classList.contains('visible'))openMenu(false);schedule()},{passive:true});
+window.addEventListener('pageshow',schedule);
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&nav.classList.contains('visible'))openMenu(false,true) });
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#"]');
+ if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||!a.hash)return;
+ const dest=document.getElementById(a.hash.slice(1));if(!dest)return;
+ // Retain native fragment navigation and browser history.
+ if(dest.id!=='top'){
+   dest.tabIndex=-1;
+   dest.focus({preventScroll:true});
+   dest.addEventListener('blur',()=>dest.removeAttribute('tabindex'),{once:true})
+ }
+});
+// Keep the same intended type area with the fonts available on this machine.
+function fitCover(){
+ const ctx = document.createElement('canvas').getContext('2d');
+ if(!ctx) return;
+ for(const t of $$('.cover text[data-fit]')){
+   if(!t.closest('svg').getClientRects().length)continue;
+   const style=getComputedStyle(t);
+   ctx.font=[style.fontStyle,style.fontWeight,style.fontSize,style.fontFamily].join(' ');
+   ctx.letterSpacing=style.letterSpacing;
+   ctx.fontKerning='normal';
+   const bounds=ctx.measureText(t.textContent);
+   const size=t.dataset.fit.split(' ').map(Number);
+   const sx=size[0]/(bounds.actualBoundingBoxRight+bounds.actualBoundingBoxLeft);
+   const sy=size[1]/(bounds.actualBoundingBoxAscent+bounds.actualBoundingBoxDescent);
+   if(Number.isFinite(sx)&&Number.isFinite(sy)){
+    t.setAttribute('transform','scale('+sx+' '+sy+') translate('+bounds.actualBoundingBoxLeft+' '+bounds.actualBoundingBoxAscent+')');
+   }
+ }
+}
+fitCover();
+document.fonts?.ready.then(fitCover);
+window.matchMedia('(max-width:740px)').addEventListener?.('change',fitCover);
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const draw=new IntersectionObserver((entries,observer)=>{
+   for(const e of entries)if(e.isIntersecting){
+     e.target.classList.add('drawn');observer.unobserve(e.target)
+   }
+ },{rootMargin:'0px 0px -12% 0px',threshold:0.01});
+ for(const target of $$('.atlas,.study'))draw.observe(target);
+}
+
+update();
+
+// Keep the two account codes on screen without covering the account being used.
+const channels=$$('#writing .channel');
+const desktopPointer=matchMedia('(hover:hover) and (pointer:fine)');
+let activeChannel=null,qrPending=false;
+function positionCode(){
+ qrPending=false;
+ const box=activeChannel;
+ if(!box)return;
+ const tip=$('.qr-hint',box), r=$('a',box).getBoundingClientRect();
+ const top=Math.max(0,mast.getBoundingClientRect().bottom)+10;
+ const margin=8, above=r.top-top-margin, below=innerHeight-r.bottom-margin-10;
+ const height=tip.offsetHeight;
+ const down=above<height&&below>above;
+ box.classList.toggle('below',down);
+ const center=r.left+r.width/2,half=tip.offsetWidth/2;
+ const x=Math.max(half+10,Math.min(innerWidth-10-half,center))-center;
+ tip.style.setProperty('--nudge',x+'px');
+}
+function scheduleCode(){
+ if(activeChannel&&!qrPending){qrPending=true;requestAnimationFrame(positionCode)}
+}
+function dismissCode(){
+ if(activeChannel)activeChannel.classList.remove('show-code');
+ activeChannel=null
+}
+function revealCode(box){
+ if(activeChannel===box)return;
+ dismissCode();activeChannel=box;
+ positionCode();box.classList.add('show-code')
+}
+channels.forEach((box,i)=>{
+ const link=$('a',box),tip=$('.qr-hint',box);
+ tip.id='account-code-'+i;
+ tip.setAttribute('role','tooltip');
+ link.setAttribute('aria-describedby',tip.id);
+ box.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'&&desktopPointer.matches)revealCode(box)});
+ box.addEventListener('pointerleave',()=>{if(activeChannel===box&&!link.matches(':focus-visible'))dismissCode()});
+ link.addEventListener('focus',()=>{if(link.matches(':focus-visible'))revealCode(box)});
+ link.addEventListener('blur',()=>{if(activeChannel===box)dismissCode()});
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')dismissCode()});
+window.addEventListener('resize',scheduleCode,{passive:true});
+window.addEventListener('scroll',scheduleCode,{passive:true});
+window.addEventListener('pagehide',dismissCode);
+
+const viewer=$('#viewer'),surface=$('.canvas',viewer),label=$('#detail-title',viewer);
+if(!viewer?.showModal)return;
+const closeBtn=$('.dismiss',viewer),sizeBtn=$('.size',viewer),pager=$('.paging',viewer),counter=$('output',viewer);
+let source=null,group=[],idx=0,savedTop=0,savedURL='',gesture=null;
+const elapsed=new Map();
+function currentPlayer(){return $('video,audio',surface)}
+function picture(){return $('img.large',surface)}
+function stopPlayer(){
+ const player=currentPlayer();
+ if(!player)return;
+ const t=player.currentTime;
+ if(Number.isFinite(t)&&t>0)elapsed.set(player.currentSrc,t);
+ player.pause();player.removeAttribute('src');player.load()
+}
+function clean(){
+ stopPlayer();
+ surface.replaceChildren();
+ surface.removeAttribute('data-fit');surface.removeAttribute('tabindex');surface.removeAttribute('aria-label');
+ sizeBtn.setAttribute('aria-pressed','false');
+ surface.style.removeProperty('--zoomw');
+ surface.scrollTo(0,0);gesture=null
+}
+function toggleSize(e){
+ const img=picture();
+ if(!img||!img.naturalWidth)return;
+ if(surface.dataset.fit==='detail'){
+  surface.dataset.fit='fit';surface.scrollTo(0,0);sizeBtn.setAttribute('aria-pressed','false');return
+ }
+ const {clientWidth:w,clientHeight:h}=surface;
+ const ratio=img.naturalWidth/img.naturalHeight;
+ const wFit=Math.min(w,h*ratio);
+ const box=img.getBoundingClientRect(), hFit=wFit/ratio;
+ let u=.5,v=0;
+ if(e && e.currentTarget===img && e.detail){
+  u=(e.clientX-box.left-(box.width-wFit)/2)/wFit;
+  v=(e.clientY-box.top-(box.height-hFit)/2)/hFit;
+  if(u<0||u>1||v<0||v>1){close();return}
+ }
+ let target=Math.max(Math.min(img.naturalWidth,Math.max(w,wFit*2.3)),wFit*1.5);
+ if(ratio<.78)target=Math.min(Math.max(w,1.7*wFit),Math.max(wFit*1.8,Math.min(760,w)));
+ if(ratio<.36&&w<=490)target=w;
+ if(img.naturalWidth<500&&w<=450&&ratio>=.4)target=Math.max(target,w*1.5);
+ const narrow=target<=w;
+ img.classList.toggle('narrow',narrow);
+ surface.style.setProperty('--zoomw',target+'px');
+ surface.dataset.fit='detail';sizeBtn.setAttribute('aria-pressed','true');
+ surface.scrollTop=Math.max(0,Math.round(v*target/ratio-h/2));
+ surface.scrollLeft=narrow?0:Math.max(0,Math.round(u*target-w/2))
+}
+function showPhoto(){
+ clean();
+ const a=group[idx];
+ label.textContent=a.dataset.caption;sizeBtn.hidden=false;pager.hidden=group.length<=1;
+ counter.textContent=(idx+1)+' / '+group.length;
+ const img=new Image(); img.className='large';img.alt=a.dataset.caption;img.draggable=false;
+ img.addEventListener('click',toggleSize);
+ img.addEventListener('error',()=>{if(img.isConnected){const link=document.createElement('a');link.textContent='查看原图';link.href=a.href;surface.replaceChildren(link);sizeBtn.hidden=true}});
+ // Itineraries are vertical documents. Open at a readable width and start at the top.
+ img.addEventListener('load',()=>{
+   if(picture()!==img||!viewer.open||surface.dataset.fit!=='fit')return;
+   if(img.naturalHeight>img.naturalWidth*2.85)toggleSize();
+ },{once:true});
+ surface.tabIndex=0;surface.setAttribute('aria-label',a.dataset.caption);surface.dataset.fit='fit';surface.append(img);img.src=a.href
+}
+function step(dir){
+ if(group.length<2)return;
+ idx=(idx+group.length+dir)%group.length;showPhoto()
+}
+function media(a){
+ clean();label.textContent=a.dataset.caption;sizeBtn.hidden=true;pager.hidden=true;
+ const isFilm=a.getAttribute('href').endsWith('.mp4');
+ const player=document.createElement(isFilm?'video':'audio');player.controls=true;player.preload='metadata';
+ player.setAttribute('aria-label',a.dataset.caption);player.src=a.href;
+ if(isFilm){
+  player.poster=$('img',a).src;player.playsInline=true;surface.append(player)
+ }else{
+  const frame=document.createElement('div');frame.className='audio-player';
+  const cover=$('img',a).cloneNode(false);cover.loading='eager';const art=document.createElement("div");
+  art.className="cover-art";
+  const sleeve=document.createElement("span");
+  sleeve.className="media-case";
+  sleeve.append(cover);
+  const disc=$(".vinyl",a)?.cloneNode(true);
+  if(disc)art.append(disc);
+  art.append(sleeve);frame.append(art,player);surface.append(frame);
+  player.addEventListener("playing",()=>frame.classList.add("spinning"));
+  for (const type of ["pause","waiting","ended","error"])
+    player.addEventListener(type,()=>frame.classList.remove("spinning"))
+ }
+ player.addEventListener('loadedmetadata',()=>{let t=elapsed.get(player.currentSrc);if(t&&t<player.duration-1)player.currentTime=t},{once:true});
+ player.addEventListener('error',()=>{
+  if(!player.isConnected||!player.hasAttribute('src'))return;
+  const action=document.createElement('a');action.href=a.href;action.textContent='打开'+a.dataset.caption;
+  action.style.margin='auto';surface.replaceChildren(action)
+ });
+ player.play().catch(()=>{})
+}
+document.addEventListener('click',e=>{
+ const trigger=e.target.closest('[data-gallery],[data-collection],[data-media]');
+ if(!trigger||viewer.open||e.defaultPrevented||e.ctrlKey||e.shiftKey||e.altKey||e.metaKey)return;
+ const a=trigger.dataset.collection?$$('[data-gallery]').find(x=>x.dataset.gallery===trigger.dataset.collection):trigger;
+ if(!a)return;
+ dismissCode();
+ e.preventDefault();source=trigger;savedTop=scrollY;savedURL=location.href;
+ group=a.dataset.gallery?$$('[data-gallery]').filter(m=>m.dataset.gallery===a.dataset.gallery):[];
+ idx=group.indexOf(a);
+ if(group.length)showPhoto();else media(a);
+ const scWidth=innerWidth-document.documentElement.clientWidth;
+ document.body.style.paddingRight=Math.max(scWidth,0)+'px';
+ document.body.classList.add('modal');viewer.showModal();closeBtn.focus({preventScroll:true})
+});
+function close(){if(viewer.open)viewer.close()}
+closeBtn.addEventListener('click',close);
+$('.back',viewer).addEventListener('click',()=>step(-1));$('.forward',viewer).addEventListener('click',()=>step(1));
+sizeBtn.addEventListener('click',toggleSize);
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target===surface||e.target.classList.contains('viewer-inner'))close()});
+viewer.addEventListener('cancel',e=>{e.preventDefault();close()});
+viewer.addEventListener('close',()=>{
+ if(viewer.open)return;
+ clean();document.body.classList.remove('modal');document.body.style.removeProperty('padding-right');
+ const a=source;source=null;group=[];
+ // A new section link takes precedence over restoring the previous scroll position.
+ if(savedURL!==location.href)return;
+ if(a?.isConnected)a.focus({preventScroll:true});
+ if(Math.abs(scrollY-savedTop)>1)scrollTo({top:savedTop,behavior:'instant'})
+});
+viewer.addEventListener('keydown',e=>{
+ if(!group.length)return;
+ if(surface.dataset.fit==='detail'&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&!e.shiftKey){
+   const delta={'PageDown':.88*surface.clientHeight,'PageUp':-.88*surface.clientHeight,ArrowDown:60,ArrowUp:-60,Home:-surface.scrollHeight,End:surface.scrollHeight}[e.key];
+   if(delta){e.preventDefault();surface.scrollTop+=delta;return}
+ }
+ if(surface.scrollWidth>surface.clientWidth+2)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+});
+surface.addEventListener('touchstart',e=>{
+ gesture=group.length>1&&surface.scrollWidth<=surface.clientWidth+2&&e.touches.length===1?e.touches[0]:null;
+},{passive:true});
+surface.addEventListener('touchend',e=>{
+ if(!gesture||!e.changedTouches.length)return;
+ const dx=e.changedTouches[0].clientX-gesture.clientX,dy=e.changedTouches[0].clientY-gesture.clientY;
+ gesture=null;if(Math.abs(dx)>48&&Math.abs(dx)>1.55*Math.abs(dy))step(dx<0?1:-1)
+},{passive:true});
+let viewerWidth=innerWidth;
+window.addEventListener('resize',()=>{
+ if(viewer.open && innerWidth!==viewerWidth && surface.dataset.fit==='detail'){
+   const pos=surface.scrollTop/Math.max(1,surface.scrollHeight);
+   toggleSize();toggleSize();
+   surface.scrollTop=pos*surface.scrollHeight;
+ }
+ viewerWidth=innerWidth
+});
+})();
+
+
+
+
+
+/* Let layout and the initial link colours paint before enabling transitions. */
+window.addEventListener('pageshow',()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.documentElement.classList.add('settled'))),{once:true});
+
 </script>
 
-</body>
-</html>
+
+</body></html>
