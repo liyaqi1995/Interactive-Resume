@@ -84,35 +84,16 @@
 @media print{#patch #freenote-cases.fn-duo{break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style>
 <style id="proof-ticket">
-.quote-crossing .pass{--fold:32%;background:linear-gradient(104deg,#e6e7ea 0%,#f3f3f5 27%,#d8d9df 60%,#e7e8ec calc(100% - var(--fold)))}
-.pass .ticket-copy{padding-left:6.2%;padding-right:4%}
-.pass .counterfoil{position:relative;isolation:isolate;background:#f4ba54}
-.pass .counterfoil::before{z-index:2}
-.pass .counterfoil .caravan{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:99% 53%;display:block}
-@media(max-width:1100px){.ticket-copy p{font-size:clamp(14px,1.48vw,19px)}}
-@media(max-width:740px){
-.quote-crossing .pass{--fold:32%}
-.pass .ticket-copy{padding:20px 12px 20px 7%}
-.pass .counterfoil .caravan{object-position:57.8% 53%}
-.ticket-copy p{font-size:clamp(13px,3.38vw,16px)}
-}
-.pass .counterfoil {container-type:size}
-@container (aspect-ratio < 0.90) { .pass .counterfoil .caravan{object-position:57.5% 50%} }
-@container (0.90 <= aspect-ratio < 1.26) { .pass .counterfoil .caravan{object-position:64.5% 50%} }
-@container (1.26 <= aspect-ratio < 1.61) { .pass .counterfoil .caravan{object-position:79.5% 50%} }
-@container (aspect-ratio >= 1.61) { .pass .counterfoil .caravan{object-position:98% 50%} }
 @media screen and (max-width:825px) {
  #contact .bottom address a, #human-moments .film-external {display:inline-flex;min-height:38px;align-items:center}
  #profile.portrait-summary .quick-read li>span, main #career.rail .job .story .bullets li, #business.rail .job .story .bullets li, #career #village-cases .study .field-notes p, #career #sicily .island-copy>p, #about.rail .answers p, #why .essay .byline-essay .opener {text-wrap:pretty!important}
 }
-@media print{.pass .counterfoil .caravan{print-color-adjust:exact}}
 
 main span.reading-unit {display:inline!important; margin:0!important; padding:0!important; font:inherit!important; line-height:inherit!important; letter-spacing:inherit!important; color:inherit!important}
 @media screen and (max-width:1260px){main .reading-unit{white-space:nowrap!important}}
-@media(max-width:355px){.quote-crossing .ticket-copy blockquote{font-size:18px;line-height:1.4}.quote-crossing .pass{--fold:30%}}
-@media (max-width:350px){.pass .counterfoil .caravan{object-position:55.3% 50%}}
 
 </style>
+<link rel="stylesheet" href="edition.css">
 </head>
 <body id="top">
 <a href="#career" class="skip">跳到工作经历</a>
@@ -336,12 +317,31 @@ main span.reading-unit {display:inline!important; margin:0!important; padding:0!
 <li>搭建<strong>团队共享知识库和AI工作流</strong>，复用历次行程、供应商报价与带团记录，支持<span class="unit">4人</span>团队独立完成线路研发、报价与履约。</li>
 </ul><figure class="evidence press"><div class="plate press-photo"><img src="a/thumb/snow.webp" width="4240" height="2384" class="mountain" alt="川西格聂雪山" loading="lazy" decoding="async"><a href="a/phoenix.png" class="zoom press-shot phoenix" data-gallery="press" aria-label="放大查看凤凰网 · 外国游客，涌向景区之外的中国" data-caption="凤凰网 · 外国游客，涌向景区之外的中国" aria-haspopup="dialog"><span class="metal"><img src="a/thumb/phone.webp" width="887" height="1774" class="shell" alt="" loading="lazy" decoding="async"><img src="a/phoenix.png" width="665" height="1355" class="newsprint" alt="凤凰网 · 外国游客，涌向景区之外的中国" loading="lazy" decoding="async"></span><span class="open" aria-hidden="true"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 4H20v6.6M10.6 20H4v-6.6M20 4l-6 6M4 20l6-6"/></svg></span></a><a href="a/ceweekly.png" class="zoom press-shot ceweekly" data-gallery="press" aria-label="放大查看财经天下 · 亚洲人次第一，入境游距离一流还有多远？" data-caption="财经天下 · 亚洲人次第一，入境游距离一流还有多远？" aria-haspopup="dialog"><span class="metal"><img src="a/thumb/phone.webp" width="887" height="1774" class="shell" alt="" loading="lazy" decoding="async"><img src="a/ceweekly.png" width="665" height="1355" class="newsprint" alt="财经天下 · 亚洲人次第一，入境游距离一流还有多远？" loading="lazy" decoding="async"></span><span class="open" aria-hidden="true"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 4H20v6.6M10.6 20H4v-6.6M20 4l-6 6M4 20l6-6"/></svg></span></a></div>
 <figcaption><span>凤凰网</span><span>《财经天下》</span></figcaption></figure></div>
+<figure class="tc-showcase" id="travel-design" aria-labelledby="tc-design-caption">
+  <figcaption id="tc-design-caption"><span lang="en">Trailblazer China</span><span aria-hidden="true"> · </span>官网设计稿</figcaption>
+  <div class="tc-takes">
+    <div class="tc-camera" id="palace-photo">
+      <img class="tc-photo" width="1440" height="810" src="art/tc-palace.webp" alt="故宫屋脊下的团员合影，粉色CHINA藏在人物身后" loading="lazy" decoding="async">
+      <img class="tc-photo tc-second" width="1440" height="810" src="art/tc-palace-alt.webp" alt="三位团员在故宫前举起手来" aria-hidden="true" loading="lazy" decoding="async">
+      <button class="tc-shutter" type="button" aria-label="切换故宫合影" aria-pressed="false" aria-controls="palace-photo" hidden>
+        <span class="tc-lens" aria-hidden="true"><svg width="21" height="21" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h5l2.2-3h5.6L17 7h5v13H2z"></path><circle cx="12" cy="13" r="4"></circle><path d="M18.5 10h.2"></path></svg></span>
+        <span class="tc-invitation" lang="en" aria-hidden="true">One more?</span>
+      </button>
+    </div>
+    <img src="art/tc-portrait.webp" alt="Meet China. 白底持扇肖像版首页" width="1440" height="810" loading="lazy" decoding="async">
+    <img src="art/tc-chongqing.webp" alt="全景中国第7天，重庆李子坝的单轨穿楼而过" width="1440" height="810" loading="lazy" decoding="async">
+    <img src="art/tc-yangshuo.webp" alt="第9天，月夜山水插画中的阳朔竹筏" width="1440" height="810" loading="lazy" decoding="async">
+    <img src="art/tc-shenzhen.webp" alt="第12天，深圳天际线前的飞天伸手接过无人机送来的茶" width="1440" height="810" loading="lazy" decoding="async">
+  </div>
+</figure>
+
 <section class="case-book trip study" id="human-moments" aria-labelledby="genie-title"><div class="trip-top"><h4 id="genie-title">川西格聂<span class="title-dot"> · </span><em lang="en">Human Moments</em></h4>
  <a class="film-external" href="https://www.youtube.com/watch?v=YaH84d62Pxw" target="_blank" rel="noopener noreferrer" aria-label="在 YouTube 观看 Trailblazer China 首团纪录片"><svg width="19" height="14" viewBox="0 0 21 15" fill="currentColor" aria-hidden="true"><rect x=".2" y=".2" width="20.6" height="14.6" rx="4"></rect><path d="M8.4 4.2v6.6L14 7.5Z" fill="white"/></svg> YouTube 首团纪录片 <svg width="14" height="14" viewbox="0 0 16 16" stroke="currentColor" stroke-width="1.55" fill="none" aria-hidden="true"><path d="M2 14 14 2M2.7 2H14v11.3"></path></svg></a></div>
  <div class="trip-pair">
     <a href="a/genie-valley.jpg" class="zoom " data-gallery="genie" aria-label="放大查看川西格聂 · 山谷里的骑马合影" data-caption="川西格聂 · 山谷里的骑马合影" aria-haspopup="dialog"><i aria-hidden="true" class="frame-id">01</i><img loading="lazy" decoding="async" src="a/thumb/genie-valley.webp" alt="川西格聂 · 山谷里的骑马合影"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
     <a href="a/genie-home.jpg" class="zoom " data-gallery="genie" aria-label="放大查看川西格聂 · 在藏族朋友家中合影" data-caption="川西格聂 · 在藏族朋友家中合影" aria-haspopup="dialog"><i aria-hidden="true" class="frame-id">02</i><img loading="lazy" decoding="async" src="a/thumb/genie-home.webp" alt="川西格聂 · 在藏族朋友家中合影"><span class="open" aria-hidden="true"><svg class="ico" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg></span></a>
   </div>
+ <figure class="tc-motto" lang="en"><blockquote>We believe the best way to get to know China is to get to know its people.</blockquote><figcaption>Trailblazer China</figcaption></figure>
  <div class="travel-pages">
    <div class="local-voice"><p>在“格聂舞王”多吉家里，大家换上藏式长袍，围成一圈跳起锅庄。波兰老哥用刚学会的“扎西德勒”祝福藏族朋友。藏族朋友拿出手机，用翻译软件现学了一句“Thank you and see you tomorrow”<span class="reading-unit">回应他</span>。</p></div>
    <div class="host"><h5>多吉家的「文化客厅」</h5><p>团队认识多吉时，他<span class="unit">17岁</span>。此后<strong>几乎每季回访</strong>。如今，这位藏族牧民兼向导在家接待远道而来的客人，带他们骑马、包藏式饺子、<span class="reading-unit">围炉夜话</span>。</p></div>
@@ -357,7 +357,7 @@ main span.reading-unit {display:inline!important; margin:0!important; padding:0!
 </article></section><aside class="quote-crossing" id="passage">
  <div class="rail"><div class="pass">
  <div class="ticket-copy"><blockquote>做旅行本身就是<span class="flight-ink">抵抗AI</span>的一种方式。</blockquote>
- <p lang="en">We believe the best way to get to know China is to get to know its people.</p></div><div class="counterfoil" aria-hidden="true"><img class="caravan" src="art/caravan.webp" width="2172" height="724" alt="" loading="lazy" decoding="async" fetchpriority="low"></div>
+</div><div class="counterfoil" aria-hidden="true"><img class="wall-deer" src="art/deer-wall.webp" width="1672" height="941" alt="" loading="lazy" decoding="async" fetchpriority="low"></div>
  </div></div></aside>
 <section id="why" class="feature" aria-labelledby="question"><div class="rail"><div class="section-head"><h2 id="question"><span class="tabno" aria-hidden="true">04</span>为什么做AI</h2></div><div class="essay">
  <div class="byline-essay"><p class="thesis">AI越强大，<br><em>理解人<svg class="ring" viewBox="0 0 246 92" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><path d="M223 15C167-4 50 2 17 30S24 87 98 86C170 86 232 73 237 48S165-3 23 21" stroke="#ffed00" stroke-width="4.3" vector-effect="non-scaling-stroke"/></svg></em>就越重要。</p>
@@ -380,6 +380,20 @@ main span.reading-unit {display:inline!important; margin:0!important; padding:0!
  <div class="films-lead"><div class="folio-text"><h3>Agent Skills与个人AI工作流<small>2025–至今</small></h3><p>构建<strong><span class="unit">20余项</span>可复用的Agent Skills</strong>，覆盖视频制作、播客剪辑、自媒体运营和个人知识库管理。制作内蒙自驾Vlog时，借助AI从几十GB素材中筛选镜头、摘取音乐人对谈片段，完成剪辑与<span class="reading-unit">配乐卡点</span>。</p></div></div>
  <figure class="breath"><figcaption><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" opacity=".5"/><path d="M10 11 15 16 10 21 M17 21H23" stroke-width="2"/></svg><span>站桩时，差点给真气下了条指令</span></figcaption><blockquote>“<em>你是我身体里的真气，</em><span class="keep">自己去走个周天</span><span class="keep">看看哪里不通</span><span class="keep">帮我顺一下....</span>”</blockquote></figure>
  <div class="originals"><h3 id="originals-heading">原创视频</h3></div>
+ <div class="featured-films" id="featured-films" role="group" aria-label="原创视频封面">
+  <figure class="feature-cover">
+   <a class="feature-screen" href="art/intro-anthro.webp" data-gallery="video-covers" data-caption="什么是人类学？ · 视频封面" aria-label="放大查看视频封面，什么是人类学？" aria-haspopup="dialog">
+    <img src="art/intro-anthro.webp" width="1440" height="1080" loading="lazy" decoding="async" alt="什么是人类学？">
+   </a>
+   <figcaption class="feature-question">同样是人，我们为什么活得如此不同？</figcaption>
+  </figure>
+  <figure class="feature-cover">
+   <a class="feature-screen" href="art/durkheim.webp" data-gallery="video-covers" data-caption="读涂尔干《自杀论》 · 视频封面" aria-label="放大查看视频封面，读涂尔干《自杀论》" aria-haspopup="dialog">
+    <img src="art/durkheim.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="读涂尔干《自杀论》">
+   </a>
+   <figcaption class="feature-question">我们用谁的标准衡量自己？</figcaption>
+  </figure>
+ </div>
  <div class="film-shelf" role="group" aria-labelledby="originals-heading">
  <figure class="short cinema"><a href="media/machu.mp4" data-media="播放视频" data-caption="云上之城 · 马丘比丘是怎么建成的" title="播放视频《云上之城 · 马丘比丘是怎么建成的》" aria-label="播放视频《云上之城 · 马丘比丘是怎么建成的》，01:21" aria-haspopup="dialog">
   <span class="cover-art"><span class="media-case"><img src="a/machu.webp" alt="云上之城 · 马丘比丘是怎么建成的" loading="lazy" decoding="async"></span></span>
@@ -396,11 +410,11 @@ main span.reading-unit {display:inline!important; margin:0!important; padding:0!
   </a></figure>
  </div>
  <div class="local-studio">
- <section id="podcast" class="studio-unit pod-unit"><div class="pod-prints"><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看甲骨文盲 · 漫步东伦敦" aria-haspopup="dialog" data-caption="甲骨文盲 · 漫步东伦敦" href="a/east.webp"><img src="a/east.webp" alt="甲骨文盲 · 漫步东伦敦" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看甲骨文盲 · 剥开粗野主义，一窥战后英国的社会剧变" aria-haspopup="dialog" data-caption="甲骨文盲 · 剥开粗野主义，一窥战后英国的社会剧变" href="a/brutalism.webp"><img src="a/brutalism.webp" alt="甲骨文盲 · 剥开粗野主义，一窥战后英国的社会剧变" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看甲骨文盲 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" aria-haspopup="dialog" data-caption="甲骨文盲 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" href="a/bedouin-v26.png"><img src="a/thumb/bedouin-v26.webp" width="2400" height="3200" alt="甲骨文盲 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" loading="lazy" decoding="async"></a></div><div class="folio-text"><h3>独立播客《甲骨文盲》</h3><p>负责选题、主持与剪辑。从东伦敦的街区、战后英国的建筑，聊到埃及达哈卜的贝都因人与<span class="reading-unit">数字游民</span>。</p></div></section>
+ <section id="podcast" class="studio-unit pod-unit"><div class="pod-prints"><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看人类学本无归 · 漫步东伦敦" aria-haspopup="dialog" data-caption="人类学本无归 · 漫步东伦敦" href="a/east.webp"><img src="a/east.webp" alt="人类学本无归 · 漫步东伦敦" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看人类学本无归 · 剥开粗野主义，一窥战后英国的社会剧变" aria-haspopup="dialog" data-caption="人类学本无归 · 剥开粗野主义，一窥战后英国的社会剧变" href="a/brutalism.webp"><img src="a/brutalism.webp" alt="人类学本无归 · 剥开粗野主义，一窥战后英国的社会剧变" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="podcasts" aria-label="放大查看人类学本无归 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" aria-haspopup="dialog" data-caption="人类学本无归 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" href="a/bedouin-v26.png"><img src="a/thumb/bedouin-v26.webp" width="2400" height="3200" alt="人类学本无归 · 贝都因人 vs 数字游民｜游牧精神在埃及达哈卜被再定义" loading="lazy" decoding="async"></a></div><div class="folio-text"><h3>独立播客《人类学本无归》</h3><p>负责选题、主持与剪辑。从东伦敦的街区、战后英国的建筑，聊到埃及达哈卜的贝都因人与<span class="reading-unit">数字游民</span>。</p></div></section>
  <section class="studio-unit meetup"><a class="zoom plate-pic" data-gallery="salon" aria-label="放大查看伦敦706青年社群 · 沙龙现场" aria-haspopup="dialog" data-caption="伦敦706青年社群 · 沙龙现场" href="a/london.webp"><img src="a/london.webp" alt="伦敦706青年社群 · 沙龙现场" loading="lazy" decoding="async"></a><div class="folio-text"><h3>伦敦706青年社群主理人<small>2021–2022</small></h3><p>负责线上社群运营，组织<strong><span class="unit">30余场</span>跨文化沙龙</strong>，推动社群规模从<span class="unit">300人</span>增长至<mark class="result"><span class="unit">1,000余人</span></mark>。</p></div></section>
  </div></section>
 <section id="writing" class="rail writing" aria-labelledby="writing-title">
-<div class="section-head"><h2 id="writing-title"><span class="tabno" aria-hidden="true">06</span>田野与写作</h2><div class="channels"><div class="channel"><a class="channel-link" href="https://www.xiaohongshu.com/user/profile/672dd2e0000000001d02d7e2" target="_blank" rel="noopener noreferrer" aria-label="小红书 · 人类学本无归，在新标签页打开"><span>小红书</span><b>人类学本无归</b><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a><div class="qr-hint"><img width="134" height="134" src="a/code-xhs.png" alt="扫码打开人类学本无归"><span>小红书扫码</span></div></div><div class="channel"><a class="channel-link" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzU2NTA0OTA0Ng==#wechat_redirect" target="_blank" rel="noopener noreferrer" aria-label="公众号 · 甲骨文盲，在新标签页打开"><span>公众号</span><b>甲骨文盲</b><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a><div class="qr-hint"><img width="134" height="134" src="a/code-wx.png" alt="扫码打开甲骨文盲"><span>微信扫码</span></div></div></div></div><div class="writing-intro">
+<div class="section-head"><h2 id="writing-title"><span class="tabno" aria-hidden="true">06</span>田野与写作</h2><div class="channels"><div class="channel"><a class="channel-link" href="https://www.xiaohongshu.com/user/profile/672dd2e0000000001d02d7e2" target="_blank" rel="noopener noreferrer" aria-label="小红书 · 人类学本无归，在新标签页打开"><span>小红书</span><b>人类学本无归</b><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a><div class="qr-hint"><img width="134" height="134" src="a/code-xhs.png" alt="扫码打开人类学本无归"><span>小红书扫码</span></div></div><div class="channel"><a class="channel-link" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzU2NTA0OTA0Ng==#wechat_redirect" target="_blank" rel="noopener noreferrer" aria-label="公众号 · 人类学本无归，在新标签页打开"><span>公众号</span><b>人类学本无归</b><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a><div class="qr-hint"><img width="134" height="134" src="a/code-wx.png" alt="扫码打开人类学本无归"><span>微信扫码</span></div></div></div></div><div class="writing-intro">
  <div class="writing-text"><p>长期运营小红书与微信公众号，单篇笔记观看<mark class="result">8万+</mark>。结合人类学阅读与田野访谈，撰写民族志书单、人物故事<span class="reading-unit">和游记</span>。</p></div>
  <div class="note-art"><a class="zoom plate-pic" data-gallery="notes" aria-label="放大查看人类学本无归 · 巫术 神秘学 灵魂 魔法" aria-haspopup="dialog" data-caption="人类学本无归 · 巫术 神秘学 灵魂 魔法" href="a/magic.webp"><img src="a/magic.webp" alt="人类学本无归 · 巫术 神秘学 灵魂 魔法" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="notes" aria-label="放大查看人类学本无归 · 读了「Bullshit Jobs」我辞去美国高薪咨询工作，流浪世界，并转行读人类学" aria-haspopup="dialog" data-caption="人类学本无归 · 读了「Bullshit Jobs」我辞去美国高薪咨询工作，流浪世界，并转行读人类学" href="a/book.webp"><img src="a/book.webp" alt="人类学本无归 · 读了「Bullshit Jobs」我辞去美国高薪咨询工作，流浪世界，并转行读人类学" loading="lazy" decoding="async"></a><a class="zoom plate-pic" data-gallery="notes" aria-label="放大查看人类学本无归 · 巫术 附体 亡灵 萨满" aria-haspopup="dialog" data-caption="人类学本无归 · 巫术 附体 亡灵 萨满" href="a/spirit.webp"><img src="a/spirit.webp" alt="人类学本无归 · 巫术 附体 亡灵 萨满" loading="lazy" decoding="async"></a></div>
  </div>
@@ -564,6 +578,35 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')dismissCode()});
 window.addEventListener('resize',scheduleCode,{passive:true});
 window.addEventListener('scroll',scheduleCode,{passive:true});
 window.addEventListener('pagehide',dismissCode);
+
+// Only the palace photo changes. Its frame and its keyboard focus stay put.
+const camera = document.querySelector('.tc-camera');
+if (camera) {
+ const button = camera.querySelector('button');
+ const label = button.querySelector('.tc-invitation');
+ const [first,second] = camera.querySelectorAll('img');
+ const show = alternate => {
+   camera.classList.toggle('is-second',alternate);
+   first.setAttribute('aria-hidden',String(alternate));
+   second.setAttribute('aria-hidden',String(!alternate));
+   button.setAttribute('aria-pressed',String(alternate));
+   label.textContent = alternate ? 'Back again' : 'One more?';
+ };
+ const failed = () => { show(false); button.hidden = true; };
+ const ready = () => { button.hidden = false; };
+ if (second.complete) second.naturalWidth ? ready() : failed();
+ else {
+   second.addEventListener('load', ready, {once:true});
+   second.addEventListener('error', failed, {once:true});
+ }
+ button.addEventListener('click',() => {
+   show(!camera.classList.contains('is-second'));
+   if (camera.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+     camera.animate([{opacity:.6},{opacity:1}],{duration:240,easing:'ease-out'});
+   }
+ });
+}
+
 
 const viewer=$('#viewer'),surface=$('.canvas',viewer),label=$('#detail-title',viewer);
 if(!viewer?.showModal)return;

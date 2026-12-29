@@ -6,7 +6,7 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const out = path.resolve(__dirname, 'public');
 fs.mkdirSync(out, {recursive: true});
-for (const entry of ['index.html', 'main.css', 'objects.css', 'editorial.css', 'resume.css', 'folio.css', 'a', 'art', 'read', 'media']) {
+for (const entry of ['index.html', 'main.css', 'objects.css', 'editorial.css', 'resume.css', 'folio.css', 'edition.css', 'a', 'art', 'read', 'media']) {
   fs.cpSync(path.join(__dirname, entry), path.join(out, entry), {recursive: true});
 }
 for (const {name, parts, bytes, sha256} of require('./media-source/videos.json')) {

@@ -1,0 +1,117 @@
+/* Work samples, 03. Original desktop compositions stay intact. */
+#trail .tc-showcase{
+  display:block; width:100%; padding:clamp(22px,2vw,30px) 0 0; margin:clamp(28px,2.7vw,42px) 0 0;
+  border-block-start:1px solid var(--fine); break-inside:avoid;
+}
+#tc-design-caption{
+  padding:0; margin:0 0 17px; text-align:start; font:590 19px/1.4 var(--display); letter-spacing:-.02em; color:var(--ink);
+}
+#tc-design-caption [lang]{font-weight:630;letter-spacing:-.034em}
+#tc-design-caption [aria-hidden]{margin-inline:.13em}
+.tc-takes{
+  --space:clamp(7px,.86vw,10px);
+  display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:var(--space);
+}
+.tc-takes > *{grid-column:span 2; width:100%; height:auto; aspect-ratio:16/9; display:block; min-width:0; background:#eeeef1}
+.tc-takes > :nth-child(-n+2){grid-column:span 3}
+.tc-camera{position:relative; isolation:isolate; container-type:inline-size}
+.tc-camera .tc-photo{position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:contain}
+.tc-camera .tc-second{visibility:hidden}
+.tc-camera.is-second .tc-photo:first-child{visibility:hidden}
+.tc-camera.is-second .tc-second{visibility:visible}
+.tc-camera .tc-shutter{
+  position:absolute; inset:0; padding:0; margin:0; width:100%; height:100%; z-index:1; display:block; color:#fff;
+  -webkit-tap-highlight-color:transparent; cursor:pointer; touch-action:manipulation;
+}
+.tc-camera .tc-shutter[hidden]{display:none}
+.tc-camera .tc-shutter:focus-visible,.featured-films .feature-screen:focus-visible{
+  outline:2px solid #141416; outline-offset:4px; box-shadow:0 0 0 4px var(--acid)
+}
+.tc-lens,.tc-invitation{position:absolute;right:8.1%;transform:translateX(50%) rotate(-9deg)}
+.tc-lens{
+  display:grid;place-items:center; top:12.5%; width:clamp(29px,6.2cqw,40px);aspect-ratio:1;
+  border-radius:50%; background:#ffabc9; color:#27161b;
+  box-shadow:0 1px 4px #27182425,inset 0 1px #ffffff42;
+}
+.tc-lens svg{display:block; width:56%; height:auto}
+.tc-invitation{
+  top:calc(12.5% + clamp(29px,6.2cqw,40px) + 3px);
+  text-shadow:0 1px 4px #170916b0; font:italic 500 clamp(10px,2.4cqw,15px)/1 Georgia,serif;
+  letter-spacing:-.04em;white-space:nowrap
+}
+#human-moments .tc-motto{
+  margin:15px 0 0; display:flex; justify-content:center; align-items:baseline; gap:16px; color:#37373e; width:100%
+}
+#human-moments .tc-motto blockquote{
+  margin:0; text-align:center; letter-spacing:-.016em; font:italic 400 clamp(16px,1.38vw,20px)/1.45 Georgia,"Times New Roman",serif;
+}
+#human-moments .tc-motto figcaption{
+  display:flex;align-items:center;gap:11px;margin:0;padding:0;white-space:nowrap;
+  font:510 13px/1.5 var(--font); letter-spacing:-.012em; color:var(--book-gray)
+}
+#human-moments .tc-motto figcaption::before{content:""; height:1px; width:23px; background:currentColor}
+/* The quotation belongs to the author. The English brand line stays with the photos above. */
+.quote-crossing .pass{
+  --fold:32%; background:linear-gradient(104deg,#e6e7ea 0%,#f3f3f5 27%,#d8d9df 60%,#e7e8ec calc(100% - var(--fold)));
+}
+.pass .ticket-copy{display:flex;align-items:center;padding:3% 4% 3% 6.2%}
+.pass .counterfoil{isolation:isolate;background:#a74028;position:relative;aspect-ratio:1672/941; width:100%;align-self:stretch}
+.pass .counterfoil::before{z-index:1}
+.pass .counterfoil .wall-deer{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+/* 05. Two covers at the same height, 4:3 next to 16:9. */
+#works .featured-films{
+  display:grid; grid-template-columns:minmax(0,3fr) minmax(0,4fr); gap:clamp(15px,1.85vw,25px);
+  align-items:start; margin:0 0 clamp(27px,2.55vw,39px); padding:0; break-inside:avoid;
+}
+.featured-films .feature-cover{display:block;margin:0;min-width:0}
+.featured-films .feature-screen{display:block;width:100%;cursor:zoom-in;background:#e9e9ed;box-shadow:0 1px 3px #17171a13,0 9px 16px -11px #14141c30}
+.feature-screen img{display:block;width:100%;height:auto}
+.featured-films .feature-question{margin:13px 0 0;text-align:left;letter-spacing:0;color:var(--ink);font:550 clamp(15px,1.25vw,18px)/1.55 var(--display);text-wrap:balance}
+#travel-design{scroll-margin-top:4px}
+#featured-films{scroll-margin-top:50px}
+@media (hover:hover){
+ .tc-shutter:hover .tc-lens{transform:translateX(50%) rotate(0) scale(1.08)}
+ .featured-films .feature-screen:hover{box-shadow:0 2px 4px #17171a16,0 12px 20px -10px #14141c47}
+}
+@media (prefers-reduced-motion:no-preference){
+ .tc-lens{transition:transform .22s ease-out}
+ .featured-films .feature-screen{transition:box-shadow .2s ease-out}
+}
+@media (max-width:930px){
+ #human-moments .tc-motto{flex-direction:column;align-items:center;gap:4px}
+ .tc-invitation,.tc-lens{right:9%}
+}
+
+@media (min-width:671px) and (max-width:740px){
+ .quote-crossing .ticket-copy blockquote{font-size:3.05vw}
+}
+@media (max-width:740px){
+ #tc-design-caption{font-size:17px;margin:0 0 13px}
+ #trail .tc-showcase{margin-top:27px;padding-top:20px}
+ .tc-takes{display:flex;flex-direction:column;gap:10px}
+ #human-moments .tc-motto{padding:0 3%;gap:5px;margin-top:16px}
+ #human-moments .tc-motto blockquote{font-size:17px;text-wrap:balance}
+ #human-moments .tc-motto figcaption{font-size:12px;gap:8px}
+ #works .featured-films{grid-template-columns:1fr;gap:24px;margin-bottom:29px}
+ .featured-films .feature-question{margin-top:9px;font-size:15px}
+}
+@media(max-width:380px){
+ .tc-invitation,.tc-lens{right:10%}
+}
+@media(max-width:670px){
+ .quote-crossing .pass{display:flex;flex-direction:column;--punch:9px;background:linear-gradient(110deg,#dfe0e4,#f6f6f8 48%,#dedfe4)}
+ .pass .ticket-copy{padding:26px 3%;justify-content:center}
+ .quote-crossing .ticket-copy blockquote{font-size:clamp(17px,5.25vw,30px);text-align:center;letter-spacing:-.045em}
+ .pass .counterfoil{width:100%;flex:none}
+ .pass .counterfoil:before{inset:-1px 9px auto;width:auto;height:2px;background:repeating-linear-gradient(90deg,#16161966 0 5px,transparent 5px 10px)}
+ .pass{container-type:inline-size}
+ .pass::before,.pass::after{top:auto;bottom:calc(56.28cqw - var(--punch));transform:none;background:var(--paper)}
+ .pass::before{left:calc(-1 * var(--punch));right:auto}
+ .pass::after{right:calc(-1 * var(--punch));left:auto}
+}
+@media print{
+ #travel-design,#featured-films,.tc-motto,.tc-takes>*,.feature-cover,.pass{break-inside:avoid}
+ .tc-lens,.tc-invitation{display:none!important}
+ .pass .counterfoil .wall-deer{print-color-adjust:exact}
+}
+
